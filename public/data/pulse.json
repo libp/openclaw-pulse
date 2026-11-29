@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-11-28T16:51:15.582Z",
+  "generatedAt": "2026-11-29T03:44:07.723Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2261,6 +2261,23 @@
       "contributors": 3862,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-11-29",
+      "capturedAt": "2026-11-29T03:44:07.723Z",
+      "issueOpen": 5466,
+      "issueClosed": 60990,
+      "prOpen": 3981,
+      "prClosed": 134967,
+      "prMerged": 77062,
+      "workflowRuns": 40000,
+      "stars": 395409,
+      "forks": 83025,
+      "subscribers": 1691,
+      "commits": 133815,
+      "contributors": 3862,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3223,74 +3240,127 @@
       "subscribers": 1691,
       "commits": 133667,
       "contributors": 3862
+    },
+    {
+      "capturedOn": "2026-11-29",
+      "stars": 395409,
+      "forks": 83025,
+      "subscribers": 1691,
+      "commits": 133815,
+      "contributors": 3862
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 207608,
-        "title": "[Bug]: normalizeUsage double-counts cache for cache_read* keys, inflating context ratio ~2x",
-        "url": "https://github.com/openclaw/openclaw/issues/207608",
+        "number": 207933,
+        "title": "Issue on docs-retained-ownership-meaning?_affected-party-requests-demands-true-standing-must-be-absolute(no contact)",
+        "url": "https://github.com/openclaw/openclaw/issues/207933",
+        "state": "closed",
+        "author": "conrathchad3-netizen",
+        "updatedAt": "2026-11-29T03:43:35Z"
+      },
+      {
+        "kind": "issue",
+        "number": 187350,
+        "title": "Plugin metadata snapshot rescans the entire plugin tree on every startup: runtimePluginMs 58s on a 6,495-file tree, 7× per-file cost on Docker/NAS",
+        "url": "https://github.com/openclaw/openclaw/issues/187350",
         "state": "open",
-        "author": "xingkongxia1988",
-        "updatedAt": "2026-11-28T16:49:29Z"
+        "author": "bianyuxia-commits",
+        "updatedAt": "2026-11-29T03:42:30Z"
+      },
+      {
+        "kind": "issue",
+        "number": 207941,
+        "title": "feishu plugin: stale reply target sent as open_message_id (internal UUID) -> 400/99992354 dead-letter",
+        "url": "https://github.com/openclaw/openclaw/issues/207941",
+        "state": "closed",
+        "author": "wjl1004",
+        "updatedAt": "2026-11-29T03:42:09Z"
+      },
+      {
+        "kind": "issue",
+        "number": 186088,
+        "title": "[Bug]: Session-import archives remain protected/blocked with zero cleanup candidates despite healthy live stores",
+        "url": "https://github.com/openclaw/openclaw/issues/186088",
+        "state": "open",
+        "author": "najef1979-code",
+        "updatedAt": "2026-11-29T03:42:04Z"
+      },
+      {
+        "kind": "issue",
+        "number": 190978,
+        "title": "[Feature]: Make delegated work easier to follow in the Control UI",
+        "url": "https://github.com/openclaw/openclaw/issues/190978",
+        "state": "closed",
+        "author": "copystring",
+        "updatedAt": "2026-11-29T03:42:03Z"
+      },
+      {
+        "kind": "issue",
+        "number": 190966,
+        "title": "Update failure: runtime-artifact-publication (2026.10.1)",
+        "url": "https://github.com/openclaw/openclaw/issues/190966",
+        "state": "closed",
+        "author": "CountofGlamorgan",
+        "updatedAt": "2026-11-29T03:41:48Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 207604,
-        "title": "test(infra): remove unused approval fixture options",
-        "url": "https://github.com/openclaw/openclaw/pull/207604",
+        "number": 207789,
+        "title": "docs: show annotated screenshots first in UI pull requests",
+        "url": "https://github.com/openclaw/openclaw/pull/207789",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-11-29T03:43:55Z"
+      },
+      {
+        "kind": "pr",
+        "number": 207940,
+        "title": "fix: keep the Task progress options button inside the Details header",
+        "url": "https://github.com/openclaw/openclaw/pull/207940",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-11-29T03:43:53Z"
+      },
+      {
+        "kind": "pr",
+        "number": 207939,
+        "title": "test(gateway): remove unused boot and call fixture defaults",
+        "url": "https://github.com/openclaw/openclaw/pull/207939",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-11-28T16:51:02Z"
+        "updatedAt": "2026-11-29T03:43:44Z"
       },
       {
         "kind": "pr",
-        "number": 207585,
-        "title": "refactor(update): remove native post-activation Doctor subprocess",
-        "url": "https://github.com/openclaw/openclaw/pull/207585",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-11-28T16:51:01Z"
-      },
-      {
-        "kind": "pr",
-        "number": 207605,
-        "title": "test(infra): isolate traceparent size rejection",
-        "url": "https://github.com/openclaw/openclaw/pull/207605",
+        "number": 207788,
+        "title": "test(reply): remove unused block reply fixture default",
+        "url": "https://github.com/openclaw/openclaw/pull/207788",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-11-28T16:50:58Z"
+        "updatedAt": "2026-11-29T03:43:39Z"
       },
       {
         "kind": "pr",
-        "number": 207578,
-        "title": "fix(codex): stop detached children during forced Linux shutdown",
-        "url": "https://github.com/openclaw/openclaw/pull/207578",
+        "number": 197807,
+        "title": "fix: recover longer session history text within response bounds",
+        "url": "https://github.com/openclaw/openclaw/pull/197807",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-11-28T16:50:37Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-11-29T03:43:32Z"
       },
       {
         "kind": "pr",
-        "number": 205753,
-        "title": "docs: add 2026.11.11 patch release notes",
-        "url": "https://github.com/openclaw/openclaw/pull/205753",
+        "number": 201277,
+        "title": "refactor: remove automation reasoning and reminder context options",
+        "url": "https://github.com/openclaw/openclaw/pull/201277",
         "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-11-28T16:50:30Z"
-      },
-      {
-        "kind": "pr",
-        "number": 207511,
-        "title": "test(agents): remove unused private fixture branches",
-        "url": "https://github.com/openclaw/openclaw/pull/207511",
-        "state": "closed",
-        "author": "vincentkoc",
-        "updatedAt": "2026-11-28T16:49:58Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-11-29T03:43:30Z"
       }
     ]
   }

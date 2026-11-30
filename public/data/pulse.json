@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-11-29T03:44:07.723Z",
+  "generatedAt": "2026-11-30T15:21:34.245Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2278,6 +2278,23 @@
       "contributors": 3862,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-11-30",
+      "capturedAt": "2026-11-30T15:21:34.245Z",
+      "issueOpen": 5470,
+      "issueClosed": 61149,
+      "prOpen": 4049,
+      "prClosed": 135919,
+      "prMerged": 78075,
+      "workflowRuns": 40000,
+      "stars": 395462,
+      "forks": 83030,
+      "subscribers": 1690,
+      "commits": 134848,
+      "contributors": 3864,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3248,119 +3265,91 @@
       "subscribers": 1691,
       "commits": 133815,
       "contributors": 3862
+    },
+    {
+      "capturedOn": "2026-11-30",
+      "stars": 395462,
+      "forks": 83030,
+      "subscribers": 1690,
+      "commits": 134848,
+      "contributors": 3864
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 207933,
-        "title": "Issue on docs-retained-ownership-meaning?_affected-party-requests-demands-true-standing-must-be-absolute(no contact)",
-        "url": "https://github.com/openclaw/openclaw/issues/207933",
-        "state": "closed",
-        "author": "conrathchad3-netizen",
-        "updatedAt": "2026-11-29T03:43:35Z"
-      },
-      {
-        "kind": "issue",
-        "number": 187350,
-        "title": "Plugin metadata snapshot rescans the entire plugin tree on every startup: runtimePluginMs 58s on a 6,495-file tree, 7× per-file cost on Docker/NAS",
-        "url": "https://github.com/openclaw/openclaw/issues/187350",
+        "number": 209352,
+        "title": "[Bug]: The role summary incorrectly says administrators can’t see other people’s sessions",
+        "url": "https://github.com/openclaw/openclaw/issues/209352",
         "state": "open",
-        "author": "bianyuxia-commits",
-        "updatedAt": "2026-11-29T03:42:30Z"
+        "author": "miguelbranco80",
+        "updatedAt": "2026-11-30T15:20:47Z"
       },
       {
         "kind": "issue",
-        "number": 207941,
-        "title": "feishu plugin: stale reply target sent as open_message_id (internal UUID) -> 400/99992354 dead-letter",
-        "url": "https://github.com/openclaw/openclaw/issues/207941",
-        "state": "closed",
-        "author": "wjl1004",
-        "updatedAt": "2026-11-29T03:42:09Z"
-      },
-      {
-        "kind": "issue",
-        "number": 186088,
-        "title": "[Bug]: Session-import archives remain protected/blocked with zero cleanup candidates despite healthy live stores",
-        "url": "https://github.com/openclaw/openclaw/issues/186088",
+        "number": 209354,
+        "title": "[Bug]: The role summary says a read-only role can work in other people’s sessions",
+        "url": "https://github.com/openclaw/openclaw/issues/209354",
         "state": "open",
-        "author": "najef1979-code",
-        "updatedAt": "2026-11-29T03:42:04Z"
-      },
-      {
-        "kind": "issue",
-        "number": 190978,
-        "title": "[Feature]: Make delegated work easier to follow in the Control UI",
-        "url": "https://github.com/openclaw/openclaw/issues/190978",
-        "state": "closed",
-        "author": "copystring",
-        "updatedAt": "2026-11-29T03:42:03Z"
-      },
-      {
-        "kind": "issue",
-        "number": 190966,
-        "title": "Update failure: runtime-artifact-publication (2026.10.1)",
-        "url": "https://github.com/openclaw/openclaw/issues/190966",
-        "state": "closed",
-        "author": "CountofGlamorgan",
-        "updatedAt": "2026-11-29T03:41:48Z"
+        "author": "miguelbranco80",
+        "updatedAt": "2026-11-30T15:20:25Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 207789,
-        "title": "docs: show annotated screenshots first in UI pull requests",
-        "url": "https://github.com/openclaw/openclaw/pull/207789",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-11-29T03:43:55Z"
+        "number": 209195,
+        "title": "revert: hidden follow-up after child runs settle (2026.12.1)",
+        "url": "https://github.com/openclaw/openclaw/pull/209195",
+        "state": "closed",
+        "author": "obviyus",
+        "updatedAt": "2026-11-30T15:21:27Z"
       },
       {
         "kind": "pr",
-        "number": 207940,
-        "title": "fix: keep the Task progress options button inside the Details header",
-        "url": "https://github.com/openclaw/openclaw/pull/207940",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-11-29T03:43:53Z"
-      },
-      {
-        "kind": "pr",
-        "number": 207939,
-        "title": "test(gateway): remove unused boot and call fixture defaults",
-        "url": "https://github.com/openclaw/openclaw/pull/207939",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-11-29T03:43:44Z"
-      },
-      {
-        "kind": "pr",
-        "number": 207788,
-        "title": "test(reply): remove unused block reply fixture default",
-        "url": "https://github.com/openclaw/openclaw/pull/207788",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-11-29T03:43:39Z"
-      },
-      {
-        "kind": "pr",
-        "number": 197807,
-        "title": "fix: recover longer session history text within response bounds",
-        "url": "https://github.com/openclaw/openclaw/pull/197807",
+        "number": 209346,
+        "title": "fix: keep the Rewind confirmation reachable after resizing chat",
+        "url": "https://github.com/openclaw/openclaw/pull/209346",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-11-29T03:43:32Z"
+        "updatedAt": "2026-11-30T15:21:12Z"
       },
       {
         "kind": "pr",
-        "number": 201277,
-        "title": "refactor: remove automation reasoning and reminder context options",
-        "url": "https://github.com/openclaw/openclaw/pull/201277",
+        "number": 209358,
+        "title": "fix(acp): report a stopped prompt as cancelled after reconnect",
+        "url": "https://github.com/openclaw/openclaw/pull/209358",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-11-29T03:43:30Z"
+        "updatedAt": "2026-11-30T15:21:04Z"
+      },
+      {
+        "kind": "pr",
+        "number": 194275,
+        "title": "fix: skip inert terminal subagents during session abort",
+        "url": "https://github.com/openclaw/openclaw/pull/194275",
+        "state": "open",
+        "author": "sunlit-deng",
+        "updatedAt": "2026-11-30T15:21:25Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209321,
+        "title": "fix: include final command output after an interrupted poll",
+        "url": "https://github.com/openclaw/openclaw/pull/209321",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-11-30T15:20:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209295,
+        "title": "fix: show when SQLite maintenance temporarily hides update progress",
+        "url": "https://github.com/openclaw/openclaw/pull/209295",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-11-30T15:20:57Z"
       }
     ]
   }

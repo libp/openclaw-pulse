@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-11-30T15:21:34.245Z",
+  "generatedAt": "2026-12-02T04:25:12.871Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2295,6 +2295,23 @@
       "contributors": 3864,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-02",
+      "capturedAt": "2026-12-02T04:25:12.871Z",
+      "issueOpen": 5489,
+      "issueClosed": 61342,
+      "prOpen": 4103,
+      "prClosed": 136745,
+      "prMerged": 78777,
+      "workflowRuns": 40000,
+      "stars": 395532,
+      "forks": 83060,
+      "subscribers": 1691,
+      "commits": 135543,
+      "contributors": 3868,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3273,83 +3290,109 @@
       "subscribers": 1690,
       "commits": 134848,
       "contributors": 3864
+    },
+    {
+      "capturedOn": "2026-12-02",
+      "stars": 395532,
+      "forks": 83060,
+      "subscribers": 1691,
+      "commits": 135543,
+      "contributors": 3868
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 209352,
-        "title": "[Bug]: The role summary incorrectly says administrators can’t see other people’s sessions",
-        "url": "https://github.com/openclaw/openclaw/issues/209352",
+        "number": 210453,
+        "title": "macOS app 2026.11.x: 'client credentials need recovery' loop; node pairs once then disconnects",
+        "url": "https://github.com/openclaw/openclaw/issues/210453",
         "state": "open",
-        "author": "miguelbranco80",
-        "updatedAt": "2026-11-30T15:20:47Z"
+        "author": "hburn421",
+        "updatedAt": "2026-12-02T04:23:19Z"
       },
       {
         "kind": "issue",
-        "number": 209354,
-        "title": "[Bug]: The role summary says a read-only role can work in other people’s sessions",
-        "url": "https://github.com/openclaw/openclaw/issues/209354",
+        "number": 210454,
+        "title": "[Bug]: R2 offsite backup reported as failed after a complete upload (409/412 on CompleteMultipartUpload with If-None-Match), so backup status and retention never advance",
+        "url": "https://github.com/openclaw/openclaw/issues/210454",
         "state": "open",
-        "author": "miguelbranco80",
-        "updatedAt": "2026-11-30T15:20:25Z"
+        "author": "fray-ai",
+        "updatedAt": "2026-12-02T04:23:03Z"
+      },
+      {
+        "kind": "issue",
+        "number": 164965,
+        "title": "[Feature]: voice-call: call language setting (classic calls always use en-US speech recognition and <Say>)",
+        "url": "https://github.com/openclaw/openclaw/issues/164965",
+        "state": "open",
+        "author": "saftall",
+        "updatedAt": "2026-12-02T04:22:49Z"
+      },
+      {
+        "kind": "issue",
+        "number": 161158,
+        "title": "[Bug]: `gateway restart` reports failure and exits 0 on restarts that succeed — 60s readiness budget is hardcoded and not configurable",
+        "url": "https://github.com/openclaw/openclaw/issues/161158",
+        "state": "open",
+        "author": "Angelojiang11",
+        "updatedAt": "2026-12-02T04:22:47Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 209195,
-        "title": "revert: hidden follow-up after child runs settle (2026.12.1)",
-        "url": "https://github.com/openclaw/openclaw/pull/209195",
+        "number": 210450,
+        "title": "fix(qa): avoid loading session storage for onboarding coverage checks",
+        "url": "https://github.com/openclaw/openclaw/pull/210450",
+        "state": "open",
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-02T04:24:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 208862,
+        "title": "fix: preserve event date precision in Knowledge claims",
+        "url": "https://github.com/openclaw/openclaw/pull/208862",
+        "state": "open",
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-02T04:24:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 210409,
+        "title": "feat: observe tool execution attempts and automatic exec reviews",
+        "url": "https://github.com/openclaw/openclaw/pull/210409",
+        "state": "open",
+        "author": "freeqaz",
+        "updatedAt": "2026-12-02T04:24:49Z"
+      },
+      {
+        "kind": "pr",
+        "number": 210419,
+        "title": "feat: report worker-local model calls and HTTP attempts to Gateway observers",
+        "url": "https://github.com/openclaw/openclaw/pull/210419",
+        "state": "open",
+        "author": "freeqaz",
+        "updatedAt": "2026-12-02T04:24:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209861,
+        "title": "feat: show provider icons beside subagent models",
+        "url": "https://github.com/openclaw/openclaw/pull/209861",
         "state": "closed",
-        "author": "obviyus",
-        "updatedAt": "2026-11-30T15:21:27Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-02T04:24:14Z"
       },
       {
         "kind": "pr",
-        "number": 209346,
-        "title": "fix: keep the Rewind confirmation reachable after resizing chat",
-        "url": "https://github.com/openclaw/openclaw/pull/209346",
+        "number": 209979,
+        "title": "fix(android): refresh older Claude Code chat messages in batches",
+        "url": "https://github.com/openclaw/openclaw/pull/209979",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-11-30T15:21:12Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209358,
-        "title": "fix(acp): report a stopped prompt as cancelled after reconnect",
-        "url": "https://github.com/openclaw/openclaw/pull/209358",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-11-30T15:21:04Z"
-      },
-      {
-        "kind": "pr",
-        "number": 194275,
-        "title": "fix: skip inert terminal subagents during session abort",
-        "url": "https://github.com/openclaw/openclaw/pull/194275",
-        "state": "open",
-        "author": "sunlit-deng",
-        "updatedAt": "2026-11-30T15:21:25Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209321,
-        "title": "fix: include final command output after an interrupted poll",
-        "url": "https://github.com/openclaw/openclaw/pull/209321",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-11-30T15:20:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209295,
-        "title": "fix: show when SQLite maintenance temporarily hides update progress",
-        "url": "https://github.com/openclaw/openclaw/pull/209295",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-11-30T15:20:57Z"
+        "updatedAt": "2026-12-02T04:24:02Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-02T04:25:12.871Z",
+  "generatedAt": "2026-12-03T04:57:41.476Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2312,6 +2312,23 @@
       "contributors": 3868,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-03",
+      "capturedAt": "2026-12-03T04:57:41.476Z",
+      "issueOpen": 5527,
+      "issueClosed": 61474,
+      "prOpen": 4106,
+      "prClosed": 137335,
+      "prMerged": 79303,
+      "workflowRuns": 40000,
+      "stars": 395588,
+      "forks": 83072,
+      "subscribers": 1690,
+      "commits": 136059,
+      "contributors": 3873,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3298,101 +3315,127 @@
       "subscribers": 1691,
       "commits": 135543,
       "contributors": 3868
+    },
+    {
+      "capturedOn": "2026-12-03",
+      "stars": 395588,
+      "forks": 83072,
+      "subscribers": 1690,
+      "commits": 136059,
+      "contributors": 3873
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 210453,
-        "title": "macOS app 2026.11.x: 'client credentials need recovery' loop; node pairs once then disconnects",
-        "url": "https://github.com/openclaw/openclaw/issues/210453",
+        "number": 211218,
+        "title": "[Bug]: GitHub publication fails after 2026.12.1 upgrade: missing verified_email_json column",
+        "url": "https://github.com/openclaw/openclaw/issues/211218",
         "state": "open",
-        "author": "hburn421",
-        "updatedAt": "2026-12-02T04:23:19Z"
+        "author": "howard588",
+        "updatedAt": "2026-12-03T04:57:10Z"
       },
       {
         "kind": "issue",
-        "number": 210454,
-        "title": "[Bug]: R2 offsite backup reported as failed after a complete upload (409/412 on CompleteMultipartUpload with If-None-Match), so backup status and retention never advance",
-        "url": "https://github.com/openclaw/openclaw/issues/210454",
+        "number": 197878,
+        "title": "[Feature]: Guarded previous/next session shortcuts in Control UI",
+        "url": "https://github.com/openclaw/openclaw/issues/197878",
         "state": "open",
-        "author": "fray-ai",
-        "updatedAt": "2026-12-02T04:23:03Z"
+        "author": "fatherkam",
+        "updatedAt": "2026-12-03T04:56:14Z"
       },
       {
         "kind": "issue",
-        "number": 164965,
-        "title": "[Feature]: voice-call: call language setting (classic calls always use en-US speech recognition and <Say>)",
-        "url": "https://github.com/openclaw/openclaw/issues/164965",
+        "number": 197741,
+        "title": "[Bug]: macOS orphaned SSH git-upload-pack processes consume GBs of bandwidth; originating caller unknown",
+        "url": "https://github.com/openclaw/openclaw/issues/197741",
         "state": "open",
-        "author": "saftall",
-        "updatedAt": "2026-12-02T04:22:49Z"
+        "author": "zhanghui026",
+        "updatedAt": "2026-12-03T04:56:08Z"
       },
       {
         "kind": "issue",
-        "number": 161158,
-        "title": "[Bug]: `gateway restart` reports failure and exits 0 on restarts that succeed — 60s readiness budget is hardcoded and not configurable",
-        "url": "https://github.com/openclaw/openclaw/issues/161158",
+        "number": 197838,
+        "title": "[Feature]: Per-group/room override for messages.groupChat.unmentionedInbound",
+        "url": "https://github.com/openclaw/openclaw/issues/197838",
         "state": "open",
-        "author": "Angelojiang11",
-        "updatedAt": "2026-12-02T04:22:47Z"
+        "author": "alexph-dev",
+        "updatedAt": "2026-12-03T04:56:05Z"
+      },
+      {
+        "kind": "issue",
+        "number": 197871,
+        "title": "[Bug]: Nostr profile save rejects blank optional fields",
+        "url": "https://github.com/openclaw/openclaw/issues/197871",
+        "state": "open",
+        "author": "HermanZeng",
+        "updatedAt": "2026-12-03T04:56:04Z"
+      },
+      {
+        "kind": "issue",
+        "number": 197847,
+        "title": "[Feature]: ask_user — open-ended questions (no options), per-question required, batch context block, and user supplement note",
+        "url": "https://github.com/openclaw/openclaw/issues/197847",
+        "state": "open",
+        "author": "Andy-Xie-1145",
+        "updatedAt": "2026-12-03T04:56:04Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 210450,
-        "title": "fix(qa): avoid loading session storage for onboarding coverage checks",
-        "url": "https://github.com/openclaw/openclaw/pull/210450",
+        "number": 211054,
+        "title": "fix: show which step failed during memory dreaming",
+        "url": "https://github.com/openclaw/openclaw/pull/211054",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-03T04:57:34Z"
+      },
+      {
+        "kind": "pr",
+        "number": 204149,
+        "title": "fix(agents): treat a message send batched with other tool calls as progress",
+        "url": "https://github.com/openclaw/openclaw/pull/204149",
+        "state": "open",
+        "author": "651juan",
+        "updatedAt": "2026-12-03T04:57:32Z"
+      },
+      {
+        "kind": "pr",
+        "number": 211216,
+        "title": "fix(telegram): remove leftover progress drafts after a failed delete",
+        "url": "https://github.com/openclaw/openclaw/pull/211216",
+        "state": "open",
+        "author": "semanym",
+        "updatedAt": "2026-12-03T04:57:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209678,
+        "title": "improve: explain what continuing a chat in a project does",
+        "url": "https://github.com/openclaw/openclaw/pull/209678",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-02T04:24:57Z"
+        "updatedAt": "2026-12-03T04:57:02Z"
       },
       {
         "kind": "pr",
-        "number": 208862,
-        "title": "fix: preserve event date precision in Knowledge claims",
-        "url": "https://github.com/openclaw/openclaw/pull/208862",
+        "number": 211210,
+        "title": "fix: check which chat models remain visible after a role change",
+        "url": "https://github.com/openclaw/openclaw/pull/211210",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-02T04:24:57Z"
+        "author": "freeqaz-openai",
+        "updatedAt": "2026-12-03T04:56:18Z"
       },
       {
         "kind": "pr",
-        "number": 210409,
-        "title": "feat: observe tool execution attempts and automatic exec reviews",
-        "url": "https://github.com/openclaw/openclaw/pull/210409",
+        "number": 211193,
+        "title": "fix(acp): keep ACP turns alive during long quiet tool calls",
+        "url": "https://github.com/openclaw/openclaw/pull/211193",
         "state": "open",
-        "author": "freeqaz",
-        "updatedAt": "2026-12-02T04:24:49Z"
-      },
-      {
-        "kind": "pr",
-        "number": 210419,
-        "title": "feat: report worker-local model calls and HTTP attempts to Gateway observers",
-        "url": "https://github.com/openclaw/openclaw/pull/210419",
-        "state": "open",
-        "author": "freeqaz",
-        "updatedAt": "2026-12-02T04:24:16Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209861,
-        "title": "feat: show provider icons beside subagent models",
-        "url": "https://github.com/openclaw/openclaw/pull/209861",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-02T04:24:14Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209979,
-        "title": "fix(android): refresh older Claude Code chat messages in batches",
-        "url": "https://github.com/openclaw/openclaw/pull/209979",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-02T04:24:02Z"
+        "author": "semanym",
+        "updatedAt": "2026-12-03T04:55:31Z"
       }
     ]
   }

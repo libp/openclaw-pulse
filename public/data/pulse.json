@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-03T04:57:41.476Z",
+  "generatedAt": "2026-12-04T05:55:09.679Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2329,6 +2329,23 @@
       "contributors": 3873,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-04",
+      "capturedAt": "2026-12-04T05:55:09.679Z",
+      "issueOpen": 5638,
+      "issueClosed": 61600,
+      "prOpen": 4153,
+      "prClosed": 137788,
+      "prMerged": 79708,
+      "workflowRuns": 40000,
+      "stars": 395634,
+      "forks": 83074,
+      "subscribers": 1687,
+      "commits": 136480,
+      "contributors": 3875,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3323,119 +3340,127 @@
       "subscribers": 1690,
       "commits": 136059,
       "contributors": 3873
+    },
+    {
+      "capturedOn": "2026-12-04",
+      "stars": 395634,
+      "forks": 83074,
+      "subscribers": 1687,
+      "commits": 136480,
+      "contributors": 3875
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 211218,
-        "title": "[Bug]: GitHub publication fails after 2026.12.1 upgrade: missing verified_email_json column",
-        "url": "https://github.com/openclaw/openclaw/issues/211218",
+        "number": 212049,
+        "title": "session_status reports the session's stored thinking level during a run that has a per-run override",
+        "url": "https://github.com/openclaw/openclaw/issues/212049",
         "state": "open",
-        "author": "howard588",
-        "updatedAt": "2026-12-03T04:57:10Z"
+        "author": "garyholmgren",
+        "updatedAt": "2026-12-04T05:54:43Z"
       },
       {
         "kind": "issue",
-        "number": 197878,
-        "title": "[Feature]: Guarded previous/next session shortcuts in Control UI",
-        "url": "https://github.com/openclaw/openclaw/issues/197878",
+        "number": 212048,
+        "title": "Google Interactions: a tool result with empty text makes every Gemini turn fail with HTTP 400",
+        "url": "https://github.com/openclaw/openclaw/issues/212048",
         "state": "open",
-        "author": "fatherkam",
-        "updatedAt": "2026-12-03T04:56:14Z"
+        "author": "garyholmgren",
+        "updatedAt": "2026-12-04T05:54:42Z"
       },
       {
         "kind": "issue",
-        "number": 197741,
-        "title": "[Bug]: macOS orphaned SSH git-upload-pack processes consume GBs of bandwidth; originating caller unknown",
-        "url": "https://github.com/openclaw/openclaw/issues/197741",
+        "number": 139468,
+        "title": "[Bug]: Windows + Norton 360: task-launched gateway killed at start — PowerShell Add-Type ACL step flagged as IDP.HELU.PSE90 (2026.9.1 and 2026.9.2; 2026.7.1-2 unaffected)",
+        "url": "https://github.com/openclaw/openclaw/issues/139468",
         "state": "open",
-        "author": "zhanghui026",
-        "updatedAt": "2026-12-03T04:56:08Z"
+        "author": "LegendaryAdventures",
+        "updatedAt": "2026-12-04T05:54:37Z"
       },
       {
         "kind": "issue",
-        "number": 197838,
-        "title": "[Feature]: Per-group/room override for messages.groupChat.unmentionedInbound",
-        "url": "https://github.com/openclaw/openclaw/issues/197838",
+        "number": 139274,
+        "title": "[Bug]: Native /codex bind drops voice-note attachments and skips configured STT",
+        "url": "https://github.com/openclaw/openclaw/issues/139274",
         "state": "open",
-        "author": "alexph-dev",
-        "updatedAt": "2026-12-03T04:56:05Z"
+        "author": "ChuLaiTheGreat",
+        "updatedAt": "2026-12-04T05:54:18Z"
       },
       {
         "kind": "issue",
-        "number": 197871,
-        "title": "[Bug]: Nostr profile save rejects blank optional fields",
-        "url": "https://github.com/openclaw/openclaw/issues/197871",
+        "number": 139214,
+        "title": "SQLite state DB corrupts reliably on Docker Desktop macOS overlayfs (broken WAL locking); message send --presentation silently ignored",
+        "url": "https://github.com/openclaw/openclaw/issues/139214",
         "state": "open",
-        "author": "HermanZeng",
-        "updatedAt": "2026-12-03T04:56:04Z"
+        "author": "jordanhubbard",
+        "updatedAt": "2026-12-04T05:54:12Z"
       },
       {
         "kind": "issue",
-        "number": 197847,
-        "title": "[Feature]: ask_user — open-ended questions (no options), per-question required, batch context block, and user supplement note",
-        "url": "https://github.com/openclaw/openclaw/issues/197847",
-        "state": "open",
-        "author": "Andy-Xie-1145",
-        "updatedAt": "2026-12-03T04:56:04Z"
+        "number": 211996,
+        "title": "[Bug]: Gateway accepts an incomplete CA bundle during renewal and new clients cannot connect",
+        "url": "https://github.com/openclaw/openclaw/issues/211996",
+        "state": "closed",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T05:53:11Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 211054,
-        "title": "fix: show which step failed during memory dreaming",
-        "url": "https://github.com/openclaw/openclaw/pull/211054",
+        "number": 212041,
+        "title": "fix: resume archived checkout cleanup without waiting for the next hourly sweep",
+        "url": "https://github.com/openclaw/openclaw/pull/212041",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-03T04:57:34Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T05:54:54Z"
       },
       {
         "kind": "pr",
-        "number": 204149,
-        "title": "fix(agents): treat a message send batched with other tool calls as progress",
-        "url": "https://github.com/openclaw/openclaw/pull/204149",
+        "number": 212038,
+        "title": "fix(worktrees): remove temporary packs left by failed managed fetches",
+        "url": "https://github.com/openclaw/openclaw/pull/212038",
         "state": "open",
-        "author": "651juan",
-        "updatedAt": "2026-12-03T04:57:32Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-04T05:54:51Z"
       },
       {
         "kind": "pr",
-        "number": 211216,
-        "title": "fix(telegram): remove leftover progress drafts after a failed delete",
-        "url": "https://github.com/openclaw/openclaw/pull/211216",
+        "number": 211433,
+        "title": "fix(doctor): continue scanning older backups when a newer backup is unreadable (#211346)",
+        "url": "https://github.com/openclaw/openclaw/pull/211433",
         "state": "open",
-        "author": "semanym",
-        "updatedAt": "2026-12-03T04:57:16Z"
+        "author": "thomsjack",
+        "updatedAt": "2026-12-04T05:54:45Z"
       },
       {
         "kind": "pr",
-        "number": 209678,
-        "title": "improve: explain what continuing a chat in a project does",
-        "url": "https://github.com/openclaw/openclaw/pull/209678",
+        "number": 211997,
+        "title": "fix: mark forwarded phone notifications as untrusted content",
+        "url": "https://github.com/openclaw/openclaw/pull/211997",
+        "state": "open",
+        "author": "kitiyeung",
+        "updatedAt": "2026-12-04T05:54:35Z"
+      },
+      {
+        "kind": "pr",
+        "number": 212037,
+        "title": "fix(wear): let the next message send after a stopped retry",
+        "url": "https://github.com/openclaw/openclaw/pull/212037",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T05:54:32Z"
+      },
+      {
+        "kind": "pr",
+        "number": 212029,
+        "title": "fix(android): bring back the notification destination control",
+        "url": "https://github.com/openclaw/openclaw/pull/212029",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-03T04:57:02Z"
-      },
-      {
-        "kind": "pr",
-        "number": 211210,
-        "title": "fix: check which chat models remain visible after a role change",
-        "url": "https://github.com/openclaw/openclaw/pull/211210",
-        "state": "open",
-        "author": "freeqaz-openai",
-        "updatedAt": "2026-12-03T04:56:18Z"
-      },
-      {
-        "kind": "pr",
-        "number": 211193,
-        "title": "fix(acp): keep ACP turns alive during long quiet tool calls",
-        "url": "https://github.com/openclaw/openclaw/pull/211193",
-        "state": "open",
-        "author": "semanym",
-        "updatedAt": "2026-12-03T04:55:31Z"
+        "updatedAt": "2026-12-04T05:53:33Z"
       }
     ]
   }

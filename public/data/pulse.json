@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-04T05:55:09.679Z",
+  "generatedAt": "2026-12-04T22:29:19.699Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2332,18 +2332,18 @@
     },
     {
       "capturedOn": "2026-12-04",
-      "capturedAt": "2026-12-04T05:55:09.679Z",
-      "issueOpen": 5638,
-      "issueClosed": 61600,
-      "prOpen": 4153,
-      "prClosed": 137788,
-      "prMerged": 79708,
+      "capturedAt": "2026-12-04T22:29:19.699Z",
+      "issueOpen": 5678,
+      "issueClosed": 61746,
+      "prOpen": 4160,
+      "prClosed": 138209,
+      "prMerged": 80070,
       "workflowRuns": 40000,
-      "stars": 395634,
-      "forks": 83074,
-      "subscribers": 1687,
-      "commits": 136480,
-      "contributors": 3875,
+      "stars": 395642,
+      "forks": 83076,
+      "subscribers": 1688,
+      "commits": 136842,
+      "contributors": 3876,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3343,124 +3343,106 @@
     },
     {
       "capturedOn": "2026-12-04",
-      "stars": 395634,
-      "forks": 83074,
-      "subscribers": 1687,
-      "commits": 136480,
-      "contributors": 3875
+      "stars": 395642,
+      "forks": 83076,
+      "subscribers": 1688,
+      "commits": 136842,
+      "contributors": 3876
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 212049,
-        "title": "session_status reports the session's stored thinking level during a run that has a per-run override",
-        "url": "https://github.com/openclaw/openclaw/issues/212049",
+        "number": 212474,
+        "title": "bug(doctor): WSL2 cannot enable agent exec cgroup isolation (io controller not delegated); fixHint suggests a service drop-in that cannot help",
+        "url": "https://github.com/openclaw/openclaw/issues/212474",
         "state": "open",
-        "author": "garyholmgren",
-        "updatedAt": "2026-12-04T05:54:43Z"
+        "author": "xiyu-test",
+        "updatedAt": "2026-12-04T22:29:11Z"
       },
       {
         "kind": "issue",
-        "number": 212048,
-        "title": "Google Interactions: a tool result with empty text makes every Gemini turn fail with HTTP 400",
-        "url": "https://github.com/openclaw/openclaw/issues/212048",
-        "state": "open",
-        "author": "garyholmgren",
-        "updatedAt": "2026-12-04T05:54:42Z"
-      },
-      {
-        "kind": "issue",
-        "number": 139468,
-        "title": "[Bug]: Windows + Norton 360: task-launched gateway killed at start — PowerShell Add-Type ACL step flagged as IDP.HELU.PSE90 (2026.9.1 and 2026.9.2; 2026.7.1-2 unaffected)",
-        "url": "https://github.com/openclaw/openclaw/issues/139468",
-        "state": "open",
-        "author": "LegendaryAdventures",
-        "updatedAt": "2026-12-04T05:54:37Z"
-      },
-      {
-        "kind": "issue",
-        "number": 139274,
-        "title": "[Bug]: Native /codex bind drops voice-note attachments and skips configured STT",
-        "url": "https://github.com/openclaw/openclaw/issues/139274",
-        "state": "open",
-        "author": "ChuLaiTheGreat",
-        "updatedAt": "2026-12-04T05:54:18Z"
-      },
-      {
-        "kind": "issue",
-        "number": 139214,
-        "title": "SQLite state DB corrupts reliably on Docker Desktop macOS overlayfs (broken WAL locking); message send --presentation silently ignored",
-        "url": "https://github.com/openclaw/openclaw/issues/139214",
-        "state": "open",
-        "author": "jordanhubbard",
-        "updatedAt": "2026-12-04T05:54:12Z"
-      },
-      {
-        "kind": "issue",
-        "number": 211996,
-        "title": "[Bug]: Gateway accepts an incomplete CA bundle during renewal and new clients cannot connect",
-        "url": "https://github.com/openclaw/openclaw/issues/211996",
+        "number": 212471,
+        "title": "[Bug]: openclaw status reports the global gateway from an isolated state dir while the session's model endpoint is down",
+        "url": "https://github.com/openclaw/openclaw/issues/212471",
         "state": "closed",
+        "author": "IsaiahStapleton",
+        "updatedAt": "2026-12-04T22:28:48Z"
+      },
+      {
+        "kind": "issue",
+        "number": 212660,
+        "title": "[Bug]: Commands fail before they start on portable cloud workers",
+        "url": "https://github.com/openclaw/openclaw/issues/212660",
+        "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-04T05:53:11Z"
+        "updatedAt": "2026-12-04T22:28:45Z"
+      },
+      {
+        "kind": "issue",
+        "number": 212661,
+        "title": "[Bug]: Memory backfill misses older SQLite chat messages after Dreaming first scans a session",
+        "url": "https://github.com/openclaw/openclaw/issues/212661",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T22:28:39Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 212041,
-        "title": "fix: resume archived checkout cleanup without waiting for the next hourly sweep",
-        "url": "https://github.com/openclaw/openclaw/pull/212041",
+        "number": 212662,
+        "title": "fix: explain when a Gateway service drop-in cannot enable agent command isolation",
+        "url": "https://github.com/openclaw/openclaw/pull/212662",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-04T05:54:54Z"
+        "updatedAt": "2026-12-04T22:29:10Z"
       },
       {
         "kind": "pr",
-        "number": 212038,
-        "title": "fix(worktrees): remove temporary packs left by failed managed fetches",
-        "url": "https://github.com/openclaw/openclaw/pull/212038",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-04T05:54:51Z"
-      },
-      {
-        "kind": "pr",
-        "number": 211433,
-        "title": "fix(doctor): continue scanning older backups when a newer backup is unreadable (#211346)",
-        "url": "https://github.com/openclaw/openclaw/pull/211433",
-        "state": "open",
-        "author": "thomsjack",
-        "updatedAt": "2026-12-04T05:54:45Z"
-      },
-      {
-        "kind": "pr",
-        "number": 211997,
-        "title": "fix: mark forwarded phone notifications as untrusted content",
-        "url": "https://github.com/openclaw/openclaw/pull/211997",
-        "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2026-12-04T05:54:35Z"
-      },
-      {
-        "kind": "pr",
-        "number": 212037,
-        "title": "fix(wear): let the next message send after a stopped retry",
-        "url": "https://github.com/openclaw/openclaw/pull/212037",
+        "number": 212534,
+        "title": "fix: let sessions open while their shared database is first created",
+        "url": "https://github.com/openclaw/openclaw/pull/212534",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-04T05:54:32Z"
+        "updatedAt": "2026-12-04T22:29:10Z"
       },
       {
         "kind": "pr",
-        "number": 212029,
-        "title": "fix(android): bring back the notification destination control",
-        "url": "https://github.com/openclaw/openclaw/pull/212029",
+        "number": 212391,
+        "title": "fix: finish the first switch to dev on the new release",
+        "url": "https://github.com/openclaw/openclaw/pull/212391",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-04T05:53:33Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T22:28:53Z"
+      },
+      {
+        "kind": "pr",
+        "number": 211434,
+        "title": "fix: let operators move saved automations to a model's new runtime",
+        "url": "https://github.com/openclaw/openclaw/pull/211434",
+        "state": "open",
+        "author": "brandon-julio-t",
+        "updatedAt": "2026-12-04T22:28:51Z"
+      },
+      {
+        "kind": "pr",
+        "number": 212591,
+        "title": "fix: warn when status reaches another setup’s Gateway",
+        "url": "https://github.com/openclaw/openclaw/pull/212591",
+        "state": "closed",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T22:28:49Z"
+      },
+      {
+        "kind": "pr",
+        "number": 212663,
+        "title": "fix(slack): keep replies under progress cards with the running task",
+        "url": "https://github.com/openclaw/openclaw/pull/212663",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-04T22:28:43Z"
       }
     ]
   }

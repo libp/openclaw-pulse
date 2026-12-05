@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-05T04:19:31.684Z",
+  "generatedAt": "2026-12-05T14:18:30.562Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2349,17 +2349,17 @@
     },
     {
       "capturedOn": "2026-12-05",
-      "capturedAt": "2026-12-05T04:19:31.684Z",
-      "issueOpen": 5665,
-      "issueClosed": 61821,
-      "prOpen": 4075,
-      "prClosed": 138454,
-      "prMerged": 80245,
+      "capturedAt": "2026-12-05T14:18:30.562Z",
+      "issueOpen": 5704,
+      "issueClosed": 61878,
+      "prOpen": 4115,
+      "prClosed": 138662,
+      "prMerged": 80423,
       "workflowRuns": 40000,
-      "stars": 395659,
-      "forks": 83077,
-      "subscribers": 1687,
-      "commits": 137019,
+      "stars": 395661,
+      "forks": 83090,
+      "subscribers": 1689,
+      "commits": 137198,
       "contributors": 3879,
       "source": "github-actions",
       "approximateDate": false
@@ -3368,10 +3368,10 @@
     },
     {
       "capturedOn": "2026-12-05",
-      "stars": 395659,
-      "forks": 83077,
-      "subscribers": 1687,
-      "commits": 137019,
+      "stars": 395661,
+      "forks": 83090,
+      "subscribers": 1689,
+      "commits": 137198,
       "contributors": 3879
     }
   ],
@@ -3379,95 +3379,95 @@
     "issues": [
       {
         "kind": "issue",
-        "number": 212881,
-        "title": "[Bug]: Reviewer-deferred exec approval cards omit Allow always despite allowedDecisions (2026.12.1)",
-        "url": "https://github.com/openclaw/openclaw/issues/212881",
+        "number": 213225,
+        "title": "[Bug]: Windows onboarding reports success before the replacement Gateway is ready",
+        "url": "https://github.com/openclaw/openclaw/issues/213225",
         "state": "open",
-        "author": "CdeNxt",
-        "updatedAt": "2026-12-05T04:17:25Z"
+        "author": "DonnieFi",
+        "updatedAt": "2026-12-05T14:18:17Z"
       },
       {
         "kind": "issue",
-        "number": 212880,
-        "title": "[Bug]: Hand-authored argPattern allowlist entry never matches for node-host exec on darwin (2026.12.1)",
-        "url": "https://github.com/openclaw/openclaw/issues/212880",
-        "state": "open",
-        "author": "CdeNxt",
-        "updatedAt": "2026-12-05T04:16:31Z"
-      },
-      {
-        "kind": "issue",
-        "number": 212879,
-        "title": "Enabling an overdue one-shot runs the command again after Disable stopped a manual run",
-        "url": "https://github.com/openclaw/openclaw/issues/212879",
+        "number": 213222,
+        "title": "Installing a local Git plugin at a tag containing @ targets the wrong repository",
+        "url": "https://github.com/openclaw/openclaw/issues/213222",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:16:31Z"
+        "updatedAt": "2026-12-05T14:16:29Z"
       },
       {
         "kind": "issue",
-        "number": 212852,
-        "title": "Paired Linux nodes disconnect after 30 seconds even with a 60-second Gateway handshake timeout",
-        "url": "https://github.com/openclaw/openclaw/issues/212852",
-        "state": "closed",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:15:20Z"
+        "number": 213228,
+        "title": "[Bug]: exec mode auto: reviewer denies routine commands because of GitHub env variables that OpenClaw sets itself",
+        "url": "https://github.com/openclaw/openclaw/issues/213228",
+        "state": "open",
+        "author": "mightyx",
+        "updatedAt": "2026-12-05T14:15:41Z"
+      },
+      {
+        "kind": "issue",
+        "number": 213219,
+        "title": "[Feature]: Let external plugins unit-test defineFeaturePlugin registration without casting OpenClawPluginApi",
+        "url": "https://github.com/openclaw/openclaw/issues/213219",
+        "state": "open",
+        "author": "TheAngryPit",
+        "updatedAt": "2026-12-05T14:13:49Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 212871,
-        "title": "fix(gateway): tools.invoke waits for Gateway startup like chat does",
-        "url": "https://github.com/openclaw/openclaw/pull/212871",
+        "number": 213232,
+        "title": "fix(queue): read queued sandbox policy rows after every store is admitted",
+        "url": "https://github.com/openclaw/openclaw/pull/213232",
         "state": "open",
         "author": "obviyus",
-        "updatedAt": "2026-12-05T04:19:20Z"
+        "updatedAt": "2026-12-05T14:18:23Z"
       },
       {
         "kind": "pr",
-        "number": 212877,
-        "title": "feat: let plugins discover and call only their own OAuth MCP tools",
-        "url": "https://github.com/openclaw/openclaw/pull/212877",
+        "number": 213233,
+        "title": "fix(auth): warn when saving an API key changes billing",
+        "url": "https://github.com/openclaw/openclaw/pull/213233",
         "state": "open",
-        "author": "Patrick-Erichsen",
-        "updatedAt": "2026-12-05T04:19:19Z"
+        "author": "MertBasar0",
+        "updatedAt": "2026-12-05T14:18:16Z"
       },
       {
         "kind": "pr",
-        "number": 212575,
-        "title": "fix: stop Git installs from reporting success for the wrong commit",
-        "url": "https://github.com/openclaw/openclaw/pull/212575",
+        "number": 210272,
+        "title": "fix: stop Gemini 3.8 Live Talk from taking an empty or repeated turn while a consult runs",
+        "url": "https://github.com/openclaw/openclaw/pull/210272",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:19:16Z"
+        "author": "mcdax",
+        "updatedAt": "2026-12-05T14:17:16Z"
       },
       {
         "kind": "pr",
-        "number": 212866,
-        "title": "fix: make offline memory indexing use the account saved during setup",
-        "url": "https://github.com/openclaw/openclaw/pull/212866",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:19:14Z"
-      },
-      {
-        "kind": "pr",
-        "number": 212875,
-        "title": "fix: open pinned Dashboards without leaving the new-session screen behind",
-        "url": "https://github.com/openclaw/openclaw/pull/212875",
+        "number": 213220,
+        "title": "fix: count Claude CLI usage that arrives after the reply is sent",
+        "url": "https://github.com/openclaw/openclaw/pull/213220",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:19:08Z"
+        "updatedAt": "2026-12-05T14:16:58Z"
       },
       {
         "kind": "pr",
-        "number": 212876,
-        "title": "fix: send image request headers to the configured Ollama vision server",
-        "url": "https://github.com/openclaw/openclaw/pull/212876",
+        "number": 213208,
+        "title": "fix: test listed worker tools separately from delegation permission",
+        "url": "https://github.com/openclaw/openclaw/pull/213208",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T04:19:04Z"
+        "updatedAt": "2026-12-05T14:16:41Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213231,
+        "title": "fix: include internal Agent calls in Claude CLI turn costs",
+        "url": "https://github.com/openclaw/openclaw/pull/213231",
+        "state": "open",
+        "author": "RealBhupesh",
+        "updatedAt": "2026-12-05T14:16:29Z"
       }
     ]
   }

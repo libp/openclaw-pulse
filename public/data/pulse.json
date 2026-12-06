@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-05T14:18:30.562Z",
+  "generatedAt": "2026-12-06T03:16:40.523Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2363,6 +2363,23 @@
       "contributors": 3879,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-06",
+      "capturedAt": "2026-12-06T03:16:40.523Z",
+      "issueOpen": 5754,
+      "issueClosed": 61976,
+      "prOpen": 4069,
+      "prClosed": 139030,
+      "prMerged": 80743,
+      "workflowRuns": 40000,
+      "stars": 395705,
+      "forks": 83098,
+      "subscribers": 1690,
+      "commits": 137519,
+      "contributors": 3879,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3373,101 +3390,82 @@
       "subscribers": 1689,
       "commits": 137198,
       "contributors": 3879
+    },
+    {
+      "capturedOn": "2026-12-06",
+      "stars": 395705,
+      "forks": 83098,
+      "subscribers": 1690,
+      "commits": 137519,
+      "contributors": 3879
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 213225,
-        "title": "[Bug]: Windows onboarding reports success before the replacement Gateway is ready",
-        "url": "https://github.com/openclaw/openclaw/issues/213225",
-        "state": "open",
-        "author": "DonnieFi",
-        "updatedAt": "2026-12-05T14:18:17Z"
-      },
-      {
-        "kind": "issue",
-        "number": 213222,
-        "title": "Installing a local Git plugin at a tag containing @ targets the wrong repository",
-        "url": "https://github.com/openclaw/openclaw/issues/213222",
+        "number": 213680,
+        "title": "Audio transcription skips audio-only WebM recordings before contacting the provider",
+        "url": "https://github.com/openclaw/openclaw/issues/213680",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T14:16:29Z"
-      },
-      {
-        "kind": "issue",
-        "number": 213228,
-        "title": "[Bug]: exec mode auto: reviewer denies routine commands because of GitHub env variables that OpenClaw sets itself",
-        "url": "https://github.com/openclaw/openclaw/issues/213228",
-        "state": "open",
-        "author": "mightyx",
-        "updatedAt": "2026-12-05T14:15:41Z"
-      },
-      {
-        "kind": "issue",
-        "number": 213219,
-        "title": "[Feature]: Let external plugins unit-test defineFeaturePlugin registration without casting OpenClawPluginApi",
-        "url": "https://github.com/openclaw/openclaw/issues/213219",
-        "state": "open",
-        "author": "TheAngryPit",
-        "updatedAt": "2026-12-05T14:13:49Z"
+        "updatedAt": "2026-12-06T03:13:18Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 213232,
-        "title": "fix(queue): read queued sandbox policy rows after every store is admitted",
-        "url": "https://github.com/openclaw/openclaw/pull/213232",
+        "number": 213656,
+        "title": "fix: keep debug capture redaction consistent with request redaction",
+        "url": "https://github.com/openclaw/openclaw/pull/213656",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T03:16:12Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213658,
+        "title": "fix(codex): project plugin bundle MCP servers through the native tool policy",
+        "url": "https://github.com/openclaw/openclaw/pull/213658",
         "state": "open",
         "author": "obviyus",
-        "updatedAt": "2026-12-05T14:18:23Z"
+        "updatedAt": "2026-12-06T03:16:11Z"
       },
       {
         "kind": "pr",
-        "number": 213233,
-        "title": "fix(auth): warn when saving an API key changes billing",
-        "url": "https://github.com/openclaw/openclaw/pull/213233",
-        "state": "open",
-        "author": "MertBasar0",
-        "updatedAt": "2026-12-05T14:18:16Z"
-      },
-      {
-        "kind": "pr",
-        "number": 210272,
-        "title": "fix: stop Gemini 3.8 Live Talk from taking an empty or repeated turn while a consult runs",
-        "url": "https://github.com/openclaw/openclaw/pull/210272",
-        "state": "open",
-        "author": "mcdax",
-        "updatedAt": "2026-12-05T14:17:16Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213220,
-        "title": "fix: count Claude CLI usage that arrives after the reply is sent",
-        "url": "https://github.com/openclaw/openclaw/pull/213220",
+        "number": 213695,
+        "title": "fix: keep the screenshot when Codex forks a Claude CLI agent",
+        "url": "https://github.com/openclaw/openclaw/pull/213695",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T14:16:58Z"
+        "updatedAt": "2026-12-06T03:16:05Z"
       },
       {
         "kind": "pr",
-        "number": 213208,
-        "title": "fix: test listed worker tools separately from delegation permission",
-        "url": "https://github.com/openclaw/openclaw/pull/213208",
+        "number": 213694,
+        "title": "fix: keep the open Workboard card across reloads and reconnects",
+        "url": "https://github.com/openclaw/openclaw/pull/213694",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-05T14:16:41Z"
+        "updatedAt": "2026-12-06T03:15:57Z"
       },
       {
         "kind": "pr",
-        "number": 213231,
-        "title": "fix: include internal Agent calls in Claude CLI turn costs",
-        "url": "https://github.com/openclaw/openclaw/pull/213231",
+        "number": 213631,
+        "title": "fix: keep Gateway login and restart settings when reinstalling on macOS",
+        "url": "https://github.com/openclaw/openclaw/pull/213631",
         "state": "open",
-        "author": "RealBhupesh",
-        "updatedAt": "2026-12-05T14:16:29Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-06T03:15:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213437,
+        "title": "fix(compaction): keep goals, decisions and your messages across compactions",
+        "url": "https://github.com/openclaw/openclaw/pull/213437",
+        "state": "open",
+        "author": "obviyus",
+        "updatedAt": "2026-12-06T03:15:52Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-06T03:16:40.523Z",
+  "generatedAt": "2026-12-06T12:00:25.327Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2366,18 +2366,18 @@
     },
     {
       "capturedOn": "2026-12-06",
-      "capturedAt": "2026-12-06T03:16:40.523Z",
-      "issueOpen": 5754,
-      "issueClosed": 61976,
-      "prOpen": 4069,
-      "prClosed": 139030,
-      "prMerged": 80743,
+      "capturedAt": "2026-12-06T12:00:25.327Z",
+      "issueOpen": 5500,
+      "issueClosed": 62318,
+      "prOpen": 4094,
+      "prClosed": 139202,
+      "prMerged": 80891,
       "workflowRuns": 40000,
-      "stars": 395705,
-      "forks": 83098,
-      "subscribers": 1690,
-      "commits": 137519,
-      "contributors": 3879,
+      "stars": 395728,
+      "forks": 83103,
+      "subscribers": 1689,
+      "commits": 137666,
+      "contributors": 3883,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3393,79 +3393,106 @@
     },
     {
       "capturedOn": "2026-12-06",
-      "stars": 395705,
-      "forks": 83098,
-      "subscribers": 1690,
-      "commits": 137519,
-      "contributors": 3879
+      "stars": 395728,
+      "forks": 83103,
+      "subscribers": 1689,
+      "commits": 137666,
+      "contributors": 3883
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 213680,
-        "title": "Audio transcription skips audio-only WebM recordings before contacting the provider",
-        "url": "https://github.com/openclaw/openclaw/issues/213680",
+        "number": 213984,
+        "title": "Linux installer reports a successful upgrade while the Gateway is in a systemd restart loop",
+        "url": "https://github.com/openclaw/openclaw/issues/213984",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T03:13:18Z"
+        "updatedAt": "2026-12-06T11:59:38Z"
+      },
+      {
+        "kind": "issue",
+        "number": 213987,
+        "title": "Usage JSON reports a 95th-percentile turn latency below its minimum",
+        "url": "https://github.com/openclaw/openclaw/issues/213987",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T11:59:00Z"
+      },
+      {
+        "kind": "issue",
+        "number": 213979,
+        "title": "[Bug]: Expanding an old pinned chat in Show all agents hides its grouped child",
+        "url": "https://github.com/openclaw/openclaw/issues/213979",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T11:58:56Z"
+      },
+      {
+        "kind": "issue",
+        "number": 213951,
+        "title": "A revoked saved Anthropic key blocks chat with a replacement provider API key",
+        "url": "https://github.com/openclaw/openclaw/issues/213951",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T11:55:26Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 213656,
-        "title": "fix: keep debug capture redaction consistent with request redaction",
-        "url": "https://github.com/openclaw/openclaw/pull/213656",
+        "number": 213591,
+        "title": "fix(ci): make package acceptance read-only on the shared cache",
+        "url": "https://github.com/openclaw/openclaw/pull/213591",
+        "state": "closed",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T12:00:08Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213980,
+        "title": "fix: keep the screenshot when a fallback model forks Claude CLI",
+        "url": "https://github.com/openclaw/openclaw/pull/213980",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T03:16:12Z"
+        "updatedAt": "2026-12-06T12:00:04Z"
       },
       {
         "kind": "pr",
-        "number": 213658,
-        "title": "fix(codex): project plugin bundle MCP servers through the native tool policy",
-        "url": "https://github.com/openclaw/openclaw/pull/213658",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-06T03:16:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213695,
-        "title": "fix: keep the screenshot when Codex forks a Claude CLI agent",
-        "url": "https://github.com/openclaw/openclaw/pull/213695",
+        "number": 213988,
+        "title": "fix: verify Linux Gateways that keep restarting during an upgrade",
+        "url": "https://github.com/openclaw/openclaw/pull/213988",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T03:16:05Z"
+        "updatedAt": "2026-12-06T11:59:57Z"
       },
       {
         "kind": "pr",
-        "number": 213694,
-        "title": "fix: keep the open Workboard card across reloads and reconnects",
-        "url": "https://github.com/openclaw/openclaw/pull/213694",
+        "number": 213974,
+        "title": "fix: keep existing-session browser actions within URL policy",
+        "url": "https://github.com/openclaw/openclaw/pull/213974",
+        "state": "open",
+        "author": "joshavant",
+        "updatedAt": "2026-12-06T11:59:42Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213943,
+        "title": "fix: don’t rerun saved reminders when delivery times out",
+        "url": "https://github.com/openclaw/openclaw/pull/213943",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T03:15:57Z"
+        "updatedAt": "2026-12-06T11:59:40Z"
       },
       {
         "kind": "pr",
-        "number": 213631,
-        "title": "fix: keep Gateway login and restart settings when reinstalling on macOS",
-        "url": "https://github.com/openclaw/openclaw/pull/213631",
+        "number": 213977,
+        "title": "fix: test LINE and Slack question taps against the hosted resolver",
+        "url": "https://github.com/openclaw/openclaw/pull/213977",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-06T03:15:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213437,
-        "title": "fix(compaction): keep goals, decisions and your messages across compactions",
-        "url": "https://github.com/openclaw/openclaw/pull/213437",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-06T03:15:52Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-06T11:59:04Z"
       }
     ]
   }

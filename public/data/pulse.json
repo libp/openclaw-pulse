@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-07T02:31:16.686Z",
+  "generatedAt": "2026-12-07T13:14:56.657Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2383,18 +2383,18 @@
     },
     {
       "capturedOn": "2026-12-07",
-      "capturedAt": "2026-12-07T02:31:16.686Z",
-      "issueOpen": 5526,
-      "issueClosed": 62448,
-      "prOpen": 4031,
-      "prClosed": 139552,
-      "prMerged": 81178,
+      "capturedAt": "2026-12-07T13:14:56.657Z",
+      "issueOpen": 5579,
+      "issueClosed": 62537,
+      "prOpen": 4055,
+      "prClosed": 139790,
+      "prMerged": 81365,
       "workflowRuns": 40000,
-      "stars": 395746,
-      "forks": 83100,
-      "subscribers": 1688,
-      "commits": 137954,
-      "contributors": 3884,
+      "stars": 395770,
+      "forks": 83107,
+      "subscribers": 1689,
+      "commits": 138141,
+      "contributors": 3889,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3418,88 +3418,124 @@
     },
     {
       "capturedOn": "2026-12-07",
-      "stars": 395746,
-      "forks": 83100,
-      "subscribers": 1688,
-      "commits": 137954,
-      "contributors": 3884
+      "stars": 395770,
+      "forks": 83107,
+      "subscribers": 1689,
+      "commits": 138141,
+      "contributors": 3889
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 214430,
-        "title": "[Bug]: Codex Knowledge import routes knowledge_status to setup helper instead of native tools",
-        "url": "https://github.com/openclaw/openclaw/issues/214430",
+        "number": 214821,
+        "title": "[Bug]: Grok Imagine Video 1.5 rejects prompt-only generation",
+        "url": "https://github.com/openclaw/openclaw/issues/214821",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-07T02:30:35Z"
+        "updatedAt": "2026-12-07T13:14:49Z"
       },
       {
         "kind": "issue",
-        "number": 214431,
-        "title": "[Feature]: Make the Sessions page a scannable list with bulk archive and group/person filters",
-        "url": "https://github.com/openclaw/openclaw/issues/214431",
+        "number": 214822,
+        "title": "[Bug]: WhatsApp drops unread group context after a blocked reply",
+        "url": "https://github.com/openclaw/openclaw/issues/214822",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-07T02:29:00Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-07T13:14:19Z"
+      },
+      {
+        "kind": "issue",
+        "number": 214678,
+        "title": "[Bug]: Dreaming consolidation can fall back to append-only when the session store is briefly unavailable (no model call at all)",
+        "url": "https://github.com/openclaw/openclaw/issues/214678",
+        "state": "open",
+        "author": "spacenet-Pop-OS",
+        "updatedAt": "2026-12-07T13:13:24Z"
+      },
+      {
+        "kind": "issue",
+        "number": 214823,
+        "title": "[Bug]: Overlapping health polls prevent reconnecting a silently stalled Gateway connection",
+        "url": "https://github.com/openclaw/openclaw/issues/214823",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-07T13:10:39Z"
+      },
+      {
+        "kind": "issue",
+        "number": 214820,
+        "title": "[Bug]: Control UI shows inbound image attachment as Unavailable (404) although the agent received it",
+        "url": "https://github.com/openclaw/openclaw/issues/214820",
+        "state": "open",
+        "author": "tobony",
+        "updatedAt": "2026-12-07T13:10:28Z"
+      },
+      {
+        "kind": "issue",
+        "number": 213572,
+        "title": "[Bug]: MCP “failed to start server” warning logs the server URL’s full path, although `mcp.servers.*.url` is tagged `url-secret`",
+        "url": "https://github.com/openclaw/openclaw/issues/213572",
+        "state": "closed",
+        "author": "kitiyeung",
+        "updatedAt": "2026-12-07T13:10:26Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 214303,
-        "title": "fix(ui): run the bare slash command when Enter confirms a fresh argument menu",
-        "url": "https://github.com/openclaw/openclaw/pull/214303",
+        "number": 214826,
+        "title": "fix: explain secret provider failures when reading Gateway credentials",
+        "url": "https://github.com/openclaw/openclaw/pull/214826",
         "state": "open",
-        "author": "rogerallen1",
-        "updatedAt": "2026-12-07T02:31:03Z"
+        "author": "Satoshi-Kusumoto",
+        "updatedAt": "2026-12-07T13:14:48Z"
       },
       {
         "kind": "pr",
-        "number": 214269,
-        "title": "fix(sessions): retry session-entry patch conflicts once on voice consult and command ingress",
-        "url": "https://github.com/openclaw/openclaw/pull/214269",
+        "number": 214813,
+        "title": "fix: reply to accepted follow-ups after Gateway restarts",
+        "url": "https://github.com/openclaw/openclaw/pull/214813",
+        "state": "open",
+        "author": "MertBasar0",
+        "updatedAt": "2026-12-07T13:14:41Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214774,
+        "title": "fix: name the Gateway blocking an update and explain recovery",
+        "url": "https://github.com/openclaw/openclaw/pull/214774",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-07T13:14:02Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214827,
+        "title": "fix(slack): include forwarded images in thread replies",
+        "url": "https://github.com/openclaw/openclaw/pull/214827",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-07T13:13:43Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214788,
+        "title": "fix(ui): keep avatar and timestamp on completed chat replies",
+        "url": "https://github.com/openclaw/openclaw/pull/214788",
         "state": "open",
         "author": "SunnyShu0925",
-        "updatedAt": "2026-12-07T02:30:24Z"
+        "updatedAt": "2026-12-07T13:14:47Z"
       },
       {
         "kind": "pr",
-        "number": 214428,
-        "title": "fix: restore draft focus after searching mobile models",
-        "url": "https://github.com/openclaw/openclaw/pull/214428",
+        "number": 214551,
+        "title": "chore: cover Telegram preview ordering when tool notices are delayed",
+        "url": "https://github.com/openclaw/openclaw/pull/214551",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-07T02:30:16Z"
-      },
-      {
-        "kind": "pr",
-        "number": 214427,
-        "title": "chore(i18n): refresh native locales",
-        "url": "https://github.com/openclaw/openclaw/pull/214427",
-        "state": "open",
-        "author": "openclaw-mantis[bot]",
-        "updatedAt": "2026-12-07T02:29:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 195077,
-        "title": "fix(xai): video_generate downgrades 21:9 and 5:2 to 16:9",
-        "url": "https://github.com/openclaw/openclaw/pull/195077",
-        "state": "closed",
-        "author": "saariuslystoned",
-        "updatedAt": "2026-12-07T02:29:44Z"
-      },
-      {
-        "kind": "pr",
-        "number": 214371,
-        "title": "fix: let Crabbox hydration recover from slow fetches",
-        "url": "https://github.com/openclaw/openclaw/pull/214371",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-07T02:29:42Z"
+        "author": "MertBasar0",
+        "updatedAt": "2026-12-07T13:12:46Z"
       }
     ]
   }

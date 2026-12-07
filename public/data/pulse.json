@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-06T12:00:25.327Z",
+  "generatedAt": "2026-12-07T02:31:16.686Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2380,6 +2380,23 @@
       "contributors": 3883,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-07",
+      "capturedAt": "2026-12-07T02:31:16.686Z",
+      "issueOpen": 5526,
+      "issueClosed": 62448,
+      "prOpen": 4031,
+      "prClosed": 139552,
+      "prMerged": 81178,
+      "workflowRuns": 40000,
+      "stars": 395746,
+      "forks": 83100,
+      "subscribers": 1688,
+      "commits": 137954,
+      "contributors": 3884,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3398,101 +3415,91 @@
       "subscribers": 1689,
       "commits": 137666,
       "contributors": 3883
+    },
+    {
+      "capturedOn": "2026-12-07",
+      "stars": 395746,
+      "forks": 83100,
+      "subscribers": 1688,
+      "commits": 137954,
+      "contributors": 3884
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 213984,
-        "title": "Linux installer reports a successful upgrade while the Gateway is in a systemd restart loop",
-        "url": "https://github.com/openclaw/openclaw/issues/213984",
+        "number": 214430,
+        "title": "[Bug]: Codex Knowledge import routes knowledge_status to setup helper instead of native tools",
+        "url": "https://github.com/openclaw/openclaw/issues/214430",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:59:38Z"
+        "updatedAt": "2026-12-07T02:30:35Z"
       },
       {
         "kind": "issue",
-        "number": 213987,
-        "title": "Usage JSON reports a 95th-percentile turn latency below its minimum",
-        "url": "https://github.com/openclaw/openclaw/issues/213987",
+        "number": 214431,
+        "title": "[Feature]: Make the Sessions page a scannable list with bulk archive and group/person filters",
+        "url": "https://github.com/openclaw/openclaw/issues/214431",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:59:00Z"
-      },
-      {
-        "kind": "issue",
-        "number": 213979,
-        "title": "[Bug]: Expanding an old pinned chat in Show all agents hides its grouped child",
-        "url": "https://github.com/openclaw/openclaw/issues/213979",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:58:56Z"
-      },
-      {
-        "kind": "issue",
-        "number": 213951,
-        "title": "A revoked saved Anthropic key blocks chat with a replacement provider API key",
-        "url": "https://github.com/openclaw/openclaw/issues/213951",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:55:26Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-07T02:29:00Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 213591,
-        "title": "fix(ci): make package acceptance read-only on the shared cache",
-        "url": "https://github.com/openclaw/openclaw/pull/213591",
+        "number": 214303,
+        "title": "fix(ui): run the bare slash command when Enter confirms a fresh argument menu",
+        "url": "https://github.com/openclaw/openclaw/pull/214303",
+        "state": "open",
+        "author": "rogerallen1",
+        "updatedAt": "2026-12-07T02:31:03Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214269,
+        "title": "fix(sessions): retry session-entry patch conflicts once on voice consult and command ingress",
+        "url": "https://github.com/openclaw/openclaw/pull/214269",
+        "state": "open",
+        "author": "SunnyShu0925",
+        "updatedAt": "2026-12-07T02:30:24Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214428,
+        "title": "fix: restore draft focus after searching mobile models",
+        "url": "https://github.com/openclaw/openclaw/pull/214428",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-07T02:30:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214427,
+        "title": "chore(i18n): refresh native locales",
+        "url": "https://github.com/openclaw/openclaw/pull/214427",
+        "state": "open",
+        "author": "openclaw-mantis[bot]",
+        "updatedAt": "2026-12-07T02:29:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 195077,
+        "title": "fix(xai): video_generate downgrades 21:9 and 5:2 to 16:9",
+        "url": "https://github.com/openclaw/openclaw/pull/195077",
         "state": "closed",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T12:00:08Z"
+        "author": "saariuslystoned",
+        "updatedAt": "2026-12-07T02:29:44Z"
       },
       {
         "kind": "pr",
-        "number": 213980,
-        "title": "fix: keep the screenshot when a fallback model forks Claude CLI",
-        "url": "https://github.com/openclaw/openclaw/pull/213980",
+        "number": 214371,
+        "title": "fix: let Crabbox hydration recover from slow fetches",
+        "url": "https://github.com/openclaw/openclaw/pull/214371",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T12:00:04Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213988,
-        "title": "fix: verify Linux Gateways that keep restarting during an upgrade",
-        "url": "https://github.com/openclaw/openclaw/pull/213988",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:59:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213974,
-        "title": "fix: keep existing-session browser actions within URL policy",
-        "url": "https://github.com/openclaw/openclaw/pull/213974",
-        "state": "open",
-        "author": "joshavant",
-        "updatedAt": "2026-12-06T11:59:42Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213943,
-        "title": "fix: don’t rerun saved reminders when delivery times out",
-        "url": "https://github.com/openclaw/openclaw/pull/213943",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:59:40Z"
-      },
-      {
-        "kind": "pr",
-        "number": 213977,
-        "title": "fix: test LINE and Slack question taps against the hosted resolver",
-        "url": "https://github.com/openclaw/openclaw/pull/213977",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-06T11:59:04Z"
+        "updatedAt": "2026-12-07T02:29:42Z"
       }
     ]
   }

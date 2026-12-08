@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-08T02:59:03.009Z",
+  "generatedAt": "2026-12-08T14:18:59.377Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2400,18 +2400,18 @@
     },
     {
       "capturedOn": "2026-12-08",
-      "capturedAt": "2026-12-08T02:59:03.009Z",
-      "issueOpen": 5648,
-      "issueClosed": 62657,
-      "prOpen": 4142,
-      "prClosed": 140047,
-      "prMerged": 81588,
+      "capturedAt": "2026-12-08T14:18:59.377Z",
+      "issueOpen": 5743,
+      "issueClosed": 62779,
+      "prOpen": 4208,
+      "prClosed": 140329,
+      "prMerged": 81801,
       "workflowRuns": 40000,
-      "stars": 395820,
-      "forks": 83119,
-      "subscribers": 1689,
-      "commits": 138364,
-      "contributors": 3891,
+      "stars": 395851,
+      "forks": 83120,
+      "subscribers": 1688,
+      "commits": 138577,
+      "contributors": 3894,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3443,106 +3443,124 @@
     },
     {
       "capturedOn": "2026-12-08",
-      "stars": 395820,
-      "forks": 83119,
-      "subscribers": 1689,
-      "commits": 138364,
-      "contributors": 3891
+      "stars": 395851,
+      "forks": 83120,
+      "subscribers": 1688,
+      "commits": 138577,
+      "contributors": 3894
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 215113,
-        "title": "Switching a watcher to run once replays its last observation and disables it",
-        "url": "https://github.com/openclaw/openclaw/issues/215113",
+        "number": 215886,
+        "title": "[Feature]: Opt-in age-based cleanup for staged inbound copies in agent workspaces (media/inbound/openclaw-staged-*)",
+        "url": "https://github.com/openclaw/openclaw/issues/215886",
+        "state": "open",
+        "author": "xilopaint",
+        "updatedAt": "2026-12-08T14:18:24Z"
+      },
+      {
+        "kind": "issue",
+        "number": 215931,
+        "title": "[Bug]: Sidebar archive exit browser test can miss the native animation",
+        "url": "https://github.com/openclaw/openclaw/issues/215931",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T02:56:58Z"
+        "updatedAt": "2026-12-08T14:17:42Z"
       },
       {
         "kind": "issue",
-        "number": 215360,
-        "title": "[Bug]: Discord channels fail to start: host SDK prewarm in plugin-sdk-native-resolver rethrows ERR_REQUIRE_ESM_RACE_CONDITION",
-        "url": "https://github.com/openclaw/openclaw/issues/215360",
+        "number": 215926,
+        "title": "iOS source previews notify readers for replies without cards",
+        "url": "https://github.com/openclaw/openclaw/issues/215926",
         "state": "open",
-        "author": "ace50740-sketch",
-        "updatedAt": "2026-12-08T02:56:12Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-08T14:17:40Z"
       },
       {
         "kind": "issue",
-        "number": 215358,
-        "title": "Control UI: the chat transcript request waits behind off-screen calls on load",
-        "url": "https://github.com/openclaw/openclaw/issues/215358",
+        "number": 215930,
+        "title": "iOS scroll anchoring builds an unnecessary intermediate row dictionary",
+        "url": "https://github.com/openclaw/openclaw/issues/215930",
         "state": "open",
-        "author": "azuretek",
-        "updatedAt": "2026-12-08T02:56:05Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-08T14:17:38Z"
       },
       {
         "kind": "issue",
-        "number": 215219,
-        "title": "Node auto-update hides database inspection errors behind a migration warning",
-        "url": "https://github.com/openclaw/openclaw/issues/215219",
-        "state": "closed",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T02:55:39Z"
+        "number": 214782,
+        "title": "iOS: typing resumes late after closing the Add menu",
+        "url": "https://github.com/openclaw/openclaw/issues/214782",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-08T14:17:08Z"
+      },
+      {
+        "kind": "issue",
+        "number": 215601,
+        "title": "[Bug]: iOS rewrites unchanged chat sidebar sessions in its local cache",
+        "url": "https://github.com/openclaw/openclaw/issues/215601",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-08T14:17:02Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 215270,
-        "title": "fix: keep exit-triggered automations armed after Run now",
-        "url": "https://github.com/openclaw/openclaw/pull/215270",
-        "state": "closed",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T02:58:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215357,
-        "title": "fix(ui): keep identity and timestamp on completed run frames",
-        "url": "https://github.com/openclaw/openclaw/pull/215357",
-        "state": "open",
-        "author": "cxwithyxy",
-        "updatedAt": "2026-12-08T02:58:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215353,
-        "title": "improve: speed up chat switching with an expanded sidebar",
-        "url": "https://github.com/openclaw/openclaw/pull/215353",
-        "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-12-08T02:58:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215368,
-        "title": "docs: clarify contribution counts in the 2026.12.4 patch notes",
-        "url": "https://github.com/openclaw/openclaw/pull/215368",
-        "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-12-08T02:57:22Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215355,
-        "title": "fix: align Daybreak browser checks with the recovery switch",
-        "url": "https://github.com/openclaw/openclaw/pull/215355",
+        "number": 215939,
+        "title": "docs: disclose shared model sign-ins in full backups",
+        "url": "https://github.com/openclaw/openclaw/pull/215939",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T02:57:11Z"
+        "updatedAt": "2026-12-08T14:18:47Z"
       },
       {
         "kind": "pr",
-        "number": 215200,
-        "title": "fix: stop Control UI tabs freezing by upgrading to stable Solid 2.0.5",
-        "url": "https://github.com/openclaw/openclaw/pull/215200",
+        "number": 194350,
+        "title": "fix(exec): handle unsupported shell control characters consistently",
+        "url": "https://github.com/openclaw/openclaw/pull/194350",
         "state": "open",
-        "author": "jalehman",
-        "updatedAt": "2026-12-08T02:57:09Z"
+        "author": "mmaps",
+        "updatedAt": "2026-12-08T14:18:29Z"
+      },
+      {
+        "kind": "pr",
+        "number": 215745,
+        "title": "feat: start live Talk from New Session",
+        "url": "https://github.com/openclaw/openclaw/pull/215745",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-08T14:17:35Z"
+      },
+      {
+        "kind": "pr",
+        "number": 204090,
+        "title": "fix: preserve gateway-routed WhatsApp replies in chat history",
+        "url": "https://github.com/openclaw/openclaw/pull/204090",
+        "state": "open",
+        "author": "brandon-julio-t",
+        "updatedAt": "2026-12-08T14:17:33Z"
+      },
+      {
+        "kind": "pr",
+        "number": 215550,
+        "title": "fix: show snoozed chats beyond the first sidebar page",
+        "url": "https://github.com/openclaw/openclaw/pull/215550",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-08T14:17:27Z"
+      },
+      {
+        "kind": "pr",
+        "number": 214877,
+        "title": "feat: Notion Scribe - let Knowledge learn from your Notion pages",
+        "url": "https://github.com/openclaw/openclaw/pull/214877",
+        "state": "open",
+        "author": "gisk0",
+        "updatedAt": "2026-12-08T14:17:22Z"
       }
     ]
   }

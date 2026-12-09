@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-08T14:18:59.377Z",
+  "generatedAt": "2026-12-09T01:17:57.555Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2414,6 +2414,23 @@
       "contributors": 3894,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-09",
+      "capturedAt": "2026-12-09T01:17:57.555Z",
+      "issueOpen": 5862,
+      "issueClosed": 62886,
+      "prOpen": 4321,
+      "prClosed": 140534,
+      "prMerged": 81987,
+      "workflowRuns": 40000,
+      "stars": 395876,
+      "forks": 83128,
+      "subscribers": 1692,
+      "commits": 138763,
+      "contributors": 3897,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3448,119 +3465,91 @@
       "subscribers": 1688,
       "commits": 138577,
       "contributors": 3894
+    },
+    {
+      "capturedOn": "2026-12-09",
+      "stars": 395876,
+      "forks": 83128,
+      "subscribers": 1692,
+      "commits": 138763,
+      "contributors": 3897
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 215886,
-        "title": "[Feature]: Opt-in age-based cleanup for staged inbound copies in agent workspaces (media/inbound/openclaw-staged-*)",
-        "url": "https://github.com/openclaw/openclaw/issues/215886",
-        "state": "open",
-        "author": "xilopaint",
-        "updatedAt": "2026-12-08T14:18:24Z"
-      },
-      {
-        "kind": "issue",
-        "number": 215931,
-        "title": "[Bug]: Sidebar archive exit browser test can miss the native animation",
-        "url": "https://github.com/openclaw/openclaw/issues/215931",
+        "number": 214065,
+        "title": "[Feature]: Offer matching saved secrets when connecting a model or service in the Control UI",
+        "url": "https://github.com/openclaw/openclaw/issues/214065",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T14:17:42Z"
+        "updatedAt": "2026-12-09T01:16:40Z"
       },
       {
         "kind": "issue",
-        "number": 215926,
-        "title": "iOS source previews notify readers for replies without cards",
-        "url": "https://github.com/openclaw/openclaw/issues/215926",
+        "number": 216469,
+        "title": "[Bug]: LINE sends images over 1 MB as their own preview",
+        "url": "https://github.com/openclaw/openclaw/issues/216469",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-08T14:17:40Z"
-      },
-      {
-        "kind": "issue",
-        "number": 215930,
-        "title": "iOS scroll anchoring builds an unnecessary intermediate row dictionary",
-        "url": "https://github.com/openclaw/openclaw/issues/215930",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-08T14:17:38Z"
-      },
-      {
-        "kind": "issue",
-        "number": 214782,
-        "title": "iOS: typing resumes late after closing the Add menu",
-        "url": "https://github.com/openclaw/openclaw/issues/214782",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-08T14:17:08Z"
-      },
-      {
-        "kind": "issue",
-        "number": 215601,
-        "title": "[Bug]: iOS rewrites unchanged chat sidebar sessions in its local cache",
-        "url": "https://github.com/openclaw/openclaw/issues/215601",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-08T14:17:02Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-09T01:15:57Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 215939,
-        "title": "docs: disclose shared model sign-ins in full backups",
-        "url": "https://github.com/openclaw/openclaw/pull/215939",
+        "number": 216477,
+        "title": "fix(ui): stop the catalog resize browser test from flaking",
+        "url": "https://github.com/openclaw/openclaw/pull/216477",
+        "state": "open",
+        "author": "Patrick-Erichsen",
+        "updatedAt": "2026-12-09T01:17:48Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216467,
+        "title": "fix(gateway): reduce work while long chat replies stream",
+        "url": "https://github.com/openclaw/openclaw/pull/216467",
+        "state": "closed",
+        "author": "steipete",
+        "updatedAt": "2026-12-09T01:17:48Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216466,
+        "title": "improve: reduce SQLite worker admission allocation",
+        "url": "https://github.com/openclaw/openclaw/pull/216466",
+        "state": "open",
+        "author": "steipete",
+        "updatedAt": "2026-12-09T01:17:43Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216474,
+        "title": "fix: keep native Codex model routes working after startup",
+        "url": "https://github.com/openclaw/openclaw/pull/216474",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T14:18:47Z"
+        "updatedAt": "2026-12-09T01:17:36Z"
       },
       {
         "kind": "pr",
-        "number": 194350,
-        "title": "fix(exec): handle unsupported shell control characters consistently",
-        "url": "https://github.com/openclaw/openclaw/pull/194350",
-        "state": "open",
-        "author": "mmaps",
-        "updatedAt": "2026-12-08T14:18:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215745,
-        "title": "feat: start live Talk from New Session",
-        "url": "https://github.com/openclaw/openclaw/pull/215745",
+        "number": 215411,
+        "title": "feat: reuse saved secrets when connecting models and SMS",
+        "url": "https://github.com/openclaw/openclaw/pull/215411",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T14:17:35Z"
+        "updatedAt": "2026-12-09T01:17:35Z"
       },
       {
         "kind": "pr",
-        "number": 204090,
-        "title": "fix: preserve gateway-routed WhatsApp replies in chat history",
-        "url": "https://github.com/openclaw/openclaw/pull/204090",
-        "state": "open",
-        "author": "brandon-julio-t",
-        "updatedAt": "2026-12-08T14:17:33Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215550,
-        "title": "fix: show snoozed chats beyond the first sidebar page",
-        "url": "https://github.com/openclaw/openclaw/pull/215550",
+        "number": 215562,
+        "title": "fix: keep PostgreSQL recovery checks within their startup budget",
+        "url": "https://github.com/openclaw/openclaw/pull/215562",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-08T14:17:27Z"
-      },
-      {
-        "kind": "pr",
-        "number": 214877,
-        "title": "feat: Notion Scribe - let Knowledge learn from your Notion pages",
-        "url": "https://github.com/openclaw/openclaw/pull/214877",
-        "state": "open",
-        "author": "gisk0",
-        "updatedAt": "2026-12-08T14:17:22Z"
+        "updatedAt": "2026-12-09T01:17:34Z"
       }
     ]
   }

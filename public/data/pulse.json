@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-09T01:17:57.555Z",
+  "generatedAt": "2026-12-09T14:46:49.034Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2417,18 +2417,18 @@
     },
     {
       "capturedOn": "2026-12-09",
-      "capturedAt": "2026-12-09T01:17:57.555Z",
-      "issueOpen": 5862,
-      "issueClosed": 62886,
-      "prOpen": 4321,
-      "prClosed": 140534,
-      "prMerged": 81987,
+      "capturedAt": "2026-12-09T14:46:49.034Z",
+      "issueOpen": 5829,
+      "issueClosed": 63060,
+      "prOpen": 4296,
+      "prClosed": 141128,
+      "prMerged": 82335,
       "workflowRuns": 40000,
-      "stars": 395876,
-      "forks": 83128,
+      "stars": 395911,
+      "forks": 83131,
       "subscribers": 1692,
-      "commits": 138763,
-      "contributors": 3897,
+      "commits": 139089,
+      "contributors": 3898,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3468,88 +3468,106 @@
     },
     {
       "capturedOn": "2026-12-09",
-      "stars": 395876,
-      "forks": 83128,
+      "stars": 395911,
+      "forks": 83131,
       "subscribers": 1692,
-      "commits": 138763,
-      "contributors": 3897
+      "commits": 139089,
+      "contributors": 3898
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 214065,
-        "title": "[Feature]: Offer matching saved secrets when connecting a model or service in the Control UI",
-        "url": "https://github.com/openclaw/openclaw/issues/214065",
+        "number": 216962,
+        "title": "docs: distinguish Control UI Markdown downloads from server-side /export-session",
+        "url": "https://github.com/openclaw/openclaw/issues/216962",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T01:16:40Z"
+        "updatedAt": "2026-12-09T14:44:02Z"
       },
       {
         "kind": "issue",
-        "number": 216469,
-        "title": "[Bug]: LINE sends images over 1 MB as their own preview",
-        "url": "https://github.com/openclaw/openclaw/issues/216469",
+        "number": 216967,
+        "title": "Durable processes lose their names after a Gateway restart",
+        "url": "https://github.com/openclaw/openclaw/issues/216967",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-09T01:15:57Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-09T14:43:43Z"
+      },
+      {
+        "kind": "issue",
+        "number": 216037,
+        "title": "Local Control UI asks to re-approve a paired browser after a platform change, but a new browser key on the same host pairs without asking",
+        "url": "https://github.com/openclaw/openclaw/issues/216037",
+        "state": "closed",
+        "author": "anmol0b",
+        "updatedAt": "2026-12-09T14:43:21Z"
+      },
+      {
+        "kind": "issue",
+        "number": 216482,
+        "title": "`approvals allowlist add` accepts a pattern with arguments that can never match, and marks new entries \"used just now\"",
+        "url": "https://github.com/openclaw/openclaw/issues/216482",
+        "state": "closed",
+        "author": "anmol0b",
+        "updatedAt": "2026-12-09T14:43:04Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 216477,
-        "title": "fix(ui): stop the catalog resize browser test from flaking",
-        "url": "https://github.com/openclaw/openclaw/pull/216477",
+        "number": 216964,
+        "title": "fix: show full branch names in the New Session checkout picker",
+        "url": "https://github.com/openclaw/openclaw/pull/216964",
         "state": "open",
-        "author": "Patrick-Erichsen",
-        "updatedAt": "2026-12-09T01:17:48Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-09T14:46:40Z"
       },
       {
         "kind": "pr",
-        "number": 216467,
-        "title": "fix(gateway): reduce work while long chat replies stream",
-        "url": "https://github.com/openclaw/openclaw/pull/216467",
-        "state": "closed",
+        "number": 216950,
+        "title": "fix: keep the current model when adding a local provider",
+        "url": "https://github.com/openclaw/openclaw/pull/216950",
+        "state": "open",
+        "author": "DonnieFi",
+        "updatedAt": "2026-12-09T14:46:32Z"
+      },
+      {
+        "kind": "pr",
+        "number": 215320,
+        "title": "feat(knowledge): import saved LanceDB memories for the selected agent",
+        "url": "https://github.com/openclaw/openclaw/pull/215320",
+        "state": "open",
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-09T14:46:12Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216914,
+        "title": "fix: include plugin node commands in security audit findings",
+        "url": "https://github.com/openclaw/openclaw/pull/216914",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-09T14:46:05Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216958,
+        "title": "fix: say why a session was reported as changed while starting work",
+        "url": "https://github.com/openclaw/openclaw/pull/216958",
+        "state": "open",
+        "author": "abacha",
+        "updatedAt": "2026-12-09T14:45:55Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216972,
+        "title": "improve: reduce Gateway work when loading long conversations",
+        "url": "https://github.com/openclaw/openclaw/pull/216972",
+        "state": "open",
         "author": "steipete",
-        "updatedAt": "2026-12-09T01:17:48Z"
-      },
-      {
-        "kind": "pr",
-        "number": 216466,
-        "title": "improve: reduce SQLite worker admission allocation",
-        "url": "https://github.com/openclaw/openclaw/pull/216466",
-        "state": "open",
-        "author": "steipete",
-        "updatedAt": "2026-12-09T01:17:43Z"
-      },
-      {
-        "kind": "pr",
-        "number": 216474,
-        "title": "fix: keep native Codex model routes working after startup",
-        "url": "https://github.com/openclaw/openclaw/pull/216474",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T01:17:36Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215411,
-        "title": "feat: reuse saved secrets when connecting models and SMS",
-        "url": "https://github.com/openclaw/openclaw/pull/215411",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T01:17:35Z"
-      },
-      {
-        "kind": "pr",
-        "number": 215562,
-        "title": "fix: keep PostgreSQL recovery checks within their startup budget",
-        "url": "https://github.com/openclaw/openclaw/pull/215562",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T01:17:34Z"
+        "updatedAt": "2026-12-09T14:45:53Z"
       }
     ]
   }

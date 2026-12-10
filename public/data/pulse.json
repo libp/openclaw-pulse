@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-09T14:46:49.034Z",
+  "generatedAt": "2026-12-10T05:41:00.309Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2431,6 +2431,23 @@
       "contributors": 3898,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-10",
+      "capturedAt": "2026-12-10T05:41:00.309Z",
+      "issueOpen": 5926,
+      "issueClosed": 63132,
+      "prOpen": 4326,
+      "prClosed": 141404,
+      "prMerged": 82537,
+      "workflowRuns": 40000,
+      "stars": 395947,
+      "forks": 83134,
+      "subscribers": 1691,
+      "commits": 139292,
+      "contributors": 3899,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3473,101 +3490,91 @@
       "subscribers": 1692,
       "commits": 139089,
       "contributors": 3898
+    },
+    {
+      "capturedOn": "2026-12-10",
+      "stars": 395947,
+      "forks": 83134,
+      "subscribers": 1691,
+      "commits": 139292,
+      "contributors": 3899
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 216962,
-        "title": "docs: distinguish Control UI Markdown downloads from server-side /export-session",
-        "url": "https://github.com/openclaw/openclaw/issues/216962",
+        "number": 217439,
+        "title": "Control UI suppresses chat media (mediaReadAllowed gate / failing availability probe) while text and avatars render; gateway serves identical bytes successfully",
+        "url": "https://github.com/openclaw/openclaw/issues/217439",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T14:44:02Z"
+        "author": "weumxy",
+        "updatedAt": "2026-12-10T05:40:43Z"
       },
       {
         "kind": "issue",
-        "number": 216967,
-        "title": "Durable processes lose their names after a Gateway restart",
-        "url": "https://github.com/openclaw/openclaw/issues/216967",
+        "number": 217411,
+        "title": "[Bug]: prepareAgentRuntimeAuth throws plain \"not configured\" Error instead of FailoverError for failed-refresh/expired locked OAuth profiles",
+        "url": "https://github.com/openclaw/openclaw/issues/217411",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-09T14:43:43Z"
-      },
-      {
-        "kind": "issue",
-        "number": 216037,
-        "title": "Local Control UI asks to re-approve a paired browser after a platform change, but a new browser key on the same host pairs without asking",
-        "url": "https://github.com/openclaw/openclaw/issues/216037",
-        "state": "closed",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-09T14:43:21Z"
-      },
-      {
-        "kind": "issue",
-        "number": 216482,
-        "title": "`approvals allowlist add` accepts a pattern with arguments that can never match, and marks new entries \"used just now\"",
-        "url": "https://github.com/openclaw/openclaw/issues/216482",
-        "state": "closed",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-09T14:43:04Z"
+        "author": "alexph-dev",
+        "updatedAt": "2026-12-10T05:37:25Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 216964,
-        "title": "fix: show full branch names in the New Session checkout picker",
-        "url": "https://github.com/openclaw/openclaw/pull/216964",
+        "number": 217398,
+        "title": "fix(spawn-broker): report the configured temp directory when the /tmp socket fallback fails",
+        "url": "https://github.com/openclaw/openclaw/pull/217398",
+        "state": "open",
+        "author": "LiuwqGit",
+        "updatedAt": "2026-12-10T05:40:47Z"
+      },
+      {
+        "kind": "pr",
+        "number": 217441,
+        "title": "fix(node-host): pass --system-prompt-file for paired-node Claude turns",
+        "url": "https://github.com/openclaw/openclaw/pull/217441",
+        "state": "open",
+        "author": "Alix-007",
+        "updatedAt": "2026-12-10T05:40:40Z"
+      },
+      {
+        "kind": "pr",
+        "number": 217428,
+        "title": "fix: stop leftover command processes when you cancel a turn",
+        "url": "https://github.com/openclaw/openclaw/pull/217428",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T14:46:40Z"
+        "updatedAt": "2026-12-10T05:40:36Z"
       },
       {
         "kind": "pr",
-        "number": 216950,
-        "title": "fix: keep the current model when adding a local provider",
-        "url": "https://github.com/openclaw/openclaw/pull/216950",
+        "number": 216969,
+        "title": "fix: keep rejected Codex drafts out of revised replies",
+        "url": "https://github.com/openclaw/openclaw/pull/216969",
         "state": "open",
-        "author": "DonnieFi",
-        "updatedAt": "2026-12-09T14:46:32Z"
+        "author": "KevinAndrewDong",
+        "updatedAt": "2026-12-10T05:40:29Z"
       },
       {
         "kind": "pr",
-        "number": 215320,
-        "title": "feat(knowledge): import saved LanceDB memories for the selected agent",
-        "url": "https://github.com/openclaw/openclaw/pull/215320",
+        "number": 217437,
+        "title": "test: drop the obsolete plugin cohort rollback scenario",
+        "url": "https://github.com/openclaw/openclaw/pull/217437",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-09T14:46:12Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-10T05:40:22Z"
       },
       {
         "kind": "pr",
-        "number": 216914,
-        "title": "fix: include plugin node commands in security audit findings",
-        "url": "https://github.com/openclaw/openclaw/pull/216914",
+        "number": 216959,
+        "title": "fix(usage): keep the usage tables current and read the overview from them",
+        "url": "https://github.com/openclaw/openclaw/pull/216959",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-09T14:46:05Z"
-      },
-      {
-        "kind": "pr",
-        "number": 216958,
-        "title": "fix: say why a session was reported as changed while starting work",
-        "url": "https://github.com/openclaw/openclaw/pull/216958",
-        "state": "open",
-        "author": "abacha",
-        "updatedAt": "2026-12-09T14:45:55Z"
-      },
-      {
-        "kind": "pr",
-        "number": 216972,
-        "title": "improve: reduce Gateway work when loading long conversations",
-        "url": "https://github.com/openclaw/openclaw/pull/216972",
-        "state": "open",
-        "author": "steipete",
-        "updatedAt": "2026-12-09T14:45:53Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-10T05:40:19Z"
       }
     ]
   }

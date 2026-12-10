@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-10T05:41:00.309Z",
+  "generatedAt": "2026-12-10T22:33:32.266Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2434,18 +2434,18 @@
     },
     {
       "capturedOn": "2026-12-10",
-      "capturedAt": "2026-12-10T05:41:00.309Z",
-      "issueOpen": 5926,
-      "issueClosed": 63132,
-      "prOpen": 4326,
-      "prClosed": 141404,
-      "prMerged": 82537,
+      "capturedAt": "2026-12-10T22:33:32.266Z",
+      "issueOpen": 5998,
+      "issueClosed": 63231,
+      "prOpen": 4425,
+      "prClosed": 141676,
+      "prMerged": 82744,
       "workflowRuns": 40000,
-      "stars": 395947,
-      "forks": 83134,
-      "subscribers": 1691,
-      "commits": 139292,
-      "contributors": 3899,
+      "stars": 395979,
+      "forks": 83146,
+      "subscribers": 1690,
+      "commits": 139499,
+      "contributors": 3900,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3493,88 +3493,79 @@
     },
     {
       "capturedOn": "2026-12-10",
-      "stars": 395947,
-      "forks": 83134,
-      "subscribers": 1691,
-      "commits": 139292,
-      "contributors": 3899
+      "stars": 395979,
+      "forks": 83146,
+      "subscribers": 1690,
+      "commits": 139499,
+      "contributors": 3900
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 217439,
-        "title": "Control UI suppresses chat media (mediaReadAllowed gate / failing availability probe) while text and avatars render; gateway serves identical bytes successfully",
-        "url": "https://github.com/openclaw/openclaw/issues/217439",
+        "number": 217963,
+        "title": "[Feature]: Support AirPods press-to-mute in iOS Live Voice",
+        "url": "https://github.com/openclaw/openclaw/issues/217963",
         "state": "open",
-        "author": "weumxy",
-        "updatedAt": "2026-12-10T05:40:43Z"
-      },
-      {
-        "kind": "issue",
-        "number": 217411,
-        "title": "[Bug]: prepareAgentRuntimeAuth throws plain \"not configured\" Error instead of FailoverError for failed-refresh/expired locked OAuth profiles",
-        "url": "https://github.com/openclaw/openclaw/issues/217411",
-        "state": "open",
-        "author": "alexph-dev",
-        "updatedAt": "2026-12-10T05:37:25Z"
+        "author": "sudo-eugene",
+        "updatedAt": "2026-12-10T22:32:14Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 217398,
-        "title": "fix(spawn-broker): report the configured temp directory when the /tmp socket fallback fails",
-        "url": "https://github.com/openclaw/openclaw/pull/217398",
-        "state": "open",
-        "author": "LiuwqGit",
-        "updatedAt": "2026-12-10T05:40:47Z"
-      },
-      {
-        "kind": "pr",
-        "number": 217441,
-        "title": "fix(node-host): pass --system-prompt-file for paired-node Claude turns",
-        "url": "https://github.com/openclaw/openclaw/pull/217441",
-        "state": "open",
-        "author": "Alix-007",
-        "updatedAt": "2026-12-10T05:40:40Z"
-      },
-      {
-        "kind": "pr",
-        "number": 217428,
-        "title": "fix: stop leftover command processes when you cancel a turn",
-        "url": "https://github.com/openclaw/openclaw/pull/217428",
+        "number": 216815,
+        "title": "fix: keep personal-profile media working through Tailscale",
+        "url": "https://github.com/openclaw/openclaw/pull/216815",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-10T05:40:36Z"
+        "updatedAt": "2026-12-10T22:33:22Z"
       },
       {
         "kind": "pr",
-        "number": 216969,
-        "title": "fix: keep rejected Codex drafts out of revised replies",
-        "url": "https://github.com/openclaw/openclaw/pull/216969",
+        "number": 217972,
+        "title": "improve: reuse Gemini prompt prefixes across new chats",
+        "url": "https://github.com/openclaw/openclaw/pull/217972",
         "state": "open",
-        "author": "KevinAndrewDong",
-        "updatedAt": "2026-12-10T05:40:29Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-10T22:33:19Z"
       },
       {
         "kind": "pr",
-        "number": 217437,
-        "title": "test: drop the obsolete plugin cohort rollback scenario",
-        "url": "https://github.com/openclaw/openclaw/pull/217437",
+        "number": 200305,
+        "title": "fix(parallel): migrate free web search to the unified MCP",
+        "url": "https://github.com/openclaw/openclaw/pull/200305",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-10T05:40:22Z"
+        "author": "georgeatparallel",
+        "updatedAt": "2026-12-10T22:33:19Z"
       },
       {
         "kind": "pr",
-        "number": 216959,
-        "title": "fix(usage): keep the usage tables current and read the overview from them",
-        "url": "https://github.com/openclaw/openclaw/pull/216959",
+        "number": 217957,
+        "title": "fix(knowledge): clarify failed session activity reads",
+        "url": "https://github.com/openclaw/openclaw/pull/217957",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-10T05:40:19Z"
+        "author": "Patrick-Erichsen",
+        "updatedAt": "2026-12-10T22:33:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 216150,
+        "title": "fix: load large local llama.cpp models several times faster on Linux GPU servers",
+        "url": "https://github.com/openclaw/openclaw/pull/216150",
+        "state": "open",
+        "author": "turutupa",
+        "updatedAt": "2026-12-10T22:33:14Z"
+      },
+      {
+        "kind": "pr",
+        "number": 213327,
+        "title": "fix(memory): prune irrelevant extraPaths directories during watch scans",
+        "url": "https://github.com/openclaw/openclaw/pull/213327",
+        "state": "open",
+        "author": "zhangguiping-xydt",
+        "updatedAt": "2026-12-10T22:33:11Z"
       }
     ]
   }

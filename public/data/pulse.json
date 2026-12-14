@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-10T22:33:32.266Z",
+  "generatedAt": "2026-12-14T17:19:49.546Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2448,6 +2448,23 @@
       "contributors": 3900,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-14",
+      "capturedAt": "2026-12-14T17:19:49.546Z",
+      "issueOpen": 6170,
+      "issueClosed": 64174,
+      "prOpen": 4398,
+      "prClosed": 145136,
+      "prMerged": 85737,
+      "workflowRuns": 40000,
+      "stars": 396162,
+      "forks": 83256,
+      "subscribers": 1689,
+      "commits": 142494,
+      "contributors": 3923,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3498,74 +3515,91 @@
       "subscribers": 1690,
       "commits": 139499,
       "contributors": 3900
+    },
+    {
+      "capturedOn": "2026-12-14",
+      "stars": 396162,
+      "forks": 83256,
+      "subscribers": 1689,
+      "commits": 142494,
+      "contributors": 3923
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 217963,
-        "title": "[Feature]: Support AirPods press-to-mute in iOS Live Voice",
-        "url": "https://github.com/openclaw/openclaw/issues/217963",
+        "number": 222537,
+        "title": "[Bug]: PR root lookup tests capture output after closing stdout on macOS",
+        "url": "https://github.com/openclaw/openclaw/issues/222537",
         "state": "open",
-        "author": "sudo-eugene",
-        "updatedAt": "2026-12-10T22:32:14Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-14T17:19:35Z"
+      },
+      {
+        "kind": "issue",
+        "number": 222535,
+        "title": "Corrections wait behind a resumed subagent reply in the default workspace",
+        "url": "https://github.com/openclaw/openclaw/issues/222535",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-14T17:18:44Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 216815,
-        "title": "fix: keep personal-profile media working through Tailscale",
-        "url": "https://github.com/openclaw/openclaw/pull/216815",
+        "number": 221857,
+        "title": "fix: keep scheduled readers within the approved source",
+        "url": "https://github.com/openclaw/openclaw/pull/221857",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-10T22:33:22Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-14T17:19:39Z"
       },
       {
         "kind": "pr",
-        "number": 217972,
-        "title": "improve: reuse Gemini prompt prefixes across new chats",
-        "url": "https://github.com/openclaw/openclaw/pull/217972",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-10T22:33:19Z"
+        "number": 222518,
+        "title": "fix: keep the Gateway responsive during cold transcript archiving",
+        "url": "https://github.com/openclaw/openclaw/pull/222518",
+        "state": "closed",
+        "author": "steipete",
+        "updatedAt": "2026-12-14T17:19:34Z"
       },
       {
         "kind": "pr",
-        "number": 200305,
-        "title": "fix(parallel): migrate free web search to the unified MCP",
-        "url": "https://github.com/openclaw/openclaw/pull/200305",
+        "number": 221329,
+        "title": "fix: stop repeated compaction when a short chat still fits with its tools",
+        "url": "https://github.com/openclaw/openclaw/pull/221329",
         "state": "open",
-        "author": "georgeatparallel",
-        "updatedAt": "2026-12-10T22:33:19Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-14T17:19:33Z"
       },
       {
         "kind": "pr",
-        "number": 217957,
-        "title": "fix(knowledge): clarify failed session activity reads",
-        "url": "https://github.com/openclaw/openclaw/pull/217957",
+        "number": 222526,
+        "title": "fix(codex): share one listening port across turns in a local sandbox",
+        "url": "https://github.com/openclaw/openclaw/pull/222526",
         "state": "open",
-        "author": "Patrick-Erichsen",
-        "updatedAt": "2026-12-10T22:33:16Z"
+        "author": "mmaps",
+        "updatedAt": "2026-12-14T17:19:31Z"
       },
       {
         "kind": "pr",
-        "number": 216150,
-        "title": "fix: load large local llama.cpp models several times faster on Linux GPU servers",
-        "url": "https://github.com/openclaw/openclaw/pull/216150",
+        "number": 222528,
+        "title": "fix: tell the agent how long a slow shell command took",
+        "url": "https://github.com/openclaw/openclaw/pull/222528",
         "state": "open",
-        "author": "turutupa",
-        "updatedAt": "2026-12-10T22:33:14Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-14T17:19:30Z"
       },
       {
         "kind": "pr",
-        "number": 213327,
-        "title": "fix(memory): prune irrelevant extraPaths directories during watch scans",
-        "url": "https://github.com/openclaw/openclaw/pull/213327",
+        "number": 222533,
+        "title": "fix: let account owners reconnect each failed model sign-in from Notifications",
+        "url": "https://github.com/openclaw/openclaw/pull/222533",
         "state": "open",
-        "author": "zhangguiping-xydt",
-        "updatedAt": "2026-12-10T22:33:11Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-14T17:19:15Z"
       }
     ]
   }

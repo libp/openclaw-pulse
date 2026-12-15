@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-14T17:19:49.546Z",
+  "generatedAt": "2026-12-15T13:52:41.809Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2465,6 +2465,23 @@
       "contributors": 3923,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-15",
+      "capturedAt": "2026-12-15T13:52:41.809Z",
+      "issueOpen": 6257,
+      "issueClosed": 64314,
+      "prOpen": 4380,
+      "prClosed": 145622,
+      "prMerged": 86177,
+      "workflowRuns": 40000,
+      "stars": 396214,
+      "forks": 83199,
+      "subscribers": 1687,
+      "commits": 142934,
+      "contributors": 3926,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3523,83 +3540,72 @@
       "subscribers": 1689,
       "commits": 142494,
       "contributors": 3923
+    },
+    {
+      "capturedOn": "2026-12-15",
+      "stars": 396214,
+      "forks": 83199,
+      "subscribers": 1687,
+      "commits": 142934,
+      "contributors": 3926
     }
   ],
   "activity": {
-    "issues": [
-      {
-        "kind": "issue",
-        "number": 222537,
-        "title": "[Bug]: PR root lookup tests capture output after closing stdout on macOS",
-        "url": "https://github.com/openclaw/openclaw/issues/222537",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-14T17:19:35Z"
-      },
-      {
-        "kind": "issue",
-        "number": 222535,
-        "title": "Corrections wait behind a resumed subagent reply in the default workspace",
-        "url": "https://github.com/openclaw/openclaw/issues/222535",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-14T17:18:44Z"
-      }
-    ],
+    "issues": [],
     "prs": [
       {
         "kind": "pr",
-        "number": 221857,
-        "title": "fix: keep scheduled readers within the approved source",
-        "url": "https://github.com/openclaw/openclaw/pull/221857",
+        "number": 223213,
+        "title": "improve(ci): avoid unrelated extension lint for core test changes",
+        "url": "https://github.com/openclaw/openclaw/pull/223213",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-14T17:19:39Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-15T13:52:33Z"
       },
       {
         "kind": "pr",
-        "number": 222518,
-        "title": "fix: keep the Gateway responsive during cold transcript archiving",
-        "url": "https://github.com/openclaw/openclaw/pull/222518",
-        "state": "closed",
-        "author": "steipete",
-        "updatedAt": "2026-12-14T17:19:34Z"
+        "number": 223216,
+        "title": "fix(whatsapp): show setup server errors instead of suggesting a relink",
+        "url": "https://github.com/openclaw/openclaw/pull/223216",
+        "state": "open",
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-15T13:52:32Z"
       },
       {
         "kind": "pr",
-        "number": 221329,
-        "title": "fix: stop repeated compaction when a short chat still fits with its tools",
-        "url": "https://github.com/openclaw/openclaw/pull/221329",
+        "number": 223238,
+        "title": "refactor: share Slack dispatch test assertions",
+        "url": "https://github.com/openclaw/openclaw/pull/223238",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-14T17:19:33Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-15T13:52:31Z"
       },
       {
         "kind": "pr",
-        "number": 222526,
-        "title": "fix(codex): share one listening port across turns in a local sandbox",
-        "url": "https://github.com/openclaw/openclaw/pull/222526",
+        "number": 223224,
+        "title": "refactor(ui): remove repeated chat style declarations",
+        "url": "https://github.com/openclaw/openclaw/pull/223224",
         "state": "open",
-        "author": "mmaps",
-        "updatedAt": "2026-12-14T17:19:31Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-15T13:52:26Z"
       },
       {
         "kind": "pr",
-        "number": 222528,
-        "title": "fix: tell the agent how long a slow shell command took",
-        "url": "https://github.com/openclaw/openclaw/pull/222528",
+        "number": 223220,
+        "title": "fix: show subdirectories and truncation accurately in large session folders",
+        "url": "https://github.com/openclaw/openclaw/pull/223220",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-14T17:19:30Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-15T13:52:36Z"
       },
       {
         "kind": "pr",
-        "number": 222533,
-        "title": "fix: let account owners reconnect each failed model sign-in from Notifications",
-        "url": "https://github.com/openclaw/openclaw/pull/222533",
+        "number": 222923,
+        "title": "fix: show the provider's reason when a reply fails",
+        "url": "https://github.com/openclaw/openclaw/pull/222923",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-14T17:19:15Z"
+        "author": "VACInc",
+        "updatedAt": "2026-12-15T13:52:18Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-15T13:52:41.809Z",
+  "generatedAt": "2026-12-16T06:57:49.090Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2482,6 +2482,23 @@
       "contributors": 3926,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-16",
+      "capturedAt": "2026-12-16T06:57:49.090Z",
+      "issueOpen": 6244,
+      "issueClosed": 64541,
+      "prOpen": 4416,
+      "prClosed": 146488,
+      "prMerged": 86947,
+      "workflowRuns": 40000,
+      "stars": 396272,
+      "forks": 83215,
+      "subscribers": 1686,
+      "commits": 143705,
+      "contributors": 3928,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3548,64 +3565,109 @@
       "subscribers": 1687,
       "commits": 142934,
       "contributors": 3926
+    },
+    {
+      "capturedOn": "2026-12-16",
+      "stars": 396272,
+      "forks": 83215,
+      "subscribers": 1686,
+      "commits": 143705,
+      "contributors": 3928
     }
   ],
   "activity": {
-    "issues": [],
+    "issues": [
+      {
+        "kind": "issue",
+        "number": 224338,
+        "title": "Skip inactive legacy-config import scans",
+        "url": "https://github.com/openclaw/openclaw/issues/224338",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-16T06:57:24Z"
+      },
+      {
+        "kind": "issue",
+        "number": 224350,
+        "title": "Imported chats show only the first 500 characters of a tool result",
+        "url": "https://github.com/openclaw/openclaw/issues/224350",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-16T06:56:11Z"
+      },
+      {
+        "kind": "issue",
+        "number": 208896,
+        "title": "[Bug]: Agent database write holds of 6-12 s (database.domain.publish) after scheduled runs on a 3 GB agent database",
+        "url": "https://github.com/openclaw/openclaw/issues/208896",
+        "state": "open",
+        "author": "Atlas-crete",
+        "updatedAt": "2026-12-16T06:56:09Z"
+      },
+      {
+        "kind": "issue",
+        "number": 192688,
+        "title": "[Bug]: Empty final in a group turn posts \"OpenClaw couldn't finish this request\" to the group instead of staying silent",
+        "url": "https://github.com/openclaw/openclaw/issues/192688",
+        "state": "open",
+        "author": "alexph-dev",
+        "updatedAt": "2026-12-16T06:56:05Z"
+      }
+    ],
     "prs": [
       {
         "kind": "pr",
-        "number": 223213,
-        "title": "improve(ci): avoid unrelated extension lint for core test changes",
-        "url": "https://github.com/openclaw/openclaw/pull/223213",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-15T13:52:33Z"
-      },
-      {
-        "kind": "pr",
-        "number": 223216,
-        "title": "fix(whatsapp): show setup server errors instead of suggesting a relink",
-        "url": "https://github.com/openclaw/openclaw/pull/223216",
-        "state": "open",
+        "number": 224285,
+        "title": "fix: keep restore ownership when checking a missing workspace with protected files",
+        "url": "https://github.com/openclaw/openclaw/pull/224285",
+        "state": "closed",
         "author": "tideclaw-bot",
-        "updatedAt": "2026-12-15T13:52:32Z"
+        "updatedAt": "2026-12-16T06:57:37Z"
       },
       {
         "kind": "pr",
-        "number": 223238,
-        "title": "refactor: share Slack dispatch test assertions",
-        "url": "https://github.com/openclaw/openclaw/pull/223238",
+        "number": 224283,
+        "title": "fix: clear stale worker routes when Gateway model catalogs retire",
+        "url": "https://github.com/openclaw/openclaw/pull/224283",
+        "state": "closed",
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-16T06:57:31Z"
+      },
+      {
+        "kind": "pr",
+        "number": 224331,
+        "title": "fix(test): exercise Agent Exec timeout with a supported Claude fixture",
+        "url": "https://github.com/openclaw/openclaw/pull/224331",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-16T06:57:27Z"
+      },
+      {
+        "kind": "pr",
+        "number": 224282,
+        "title": "fix: keep bundled plugin workers running after reload and recovery",
+        "url": "https://github.com/openclaw/openclaw/pull/224282",
+        "state": "closed",
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-16T06:57:25Z"
+      },
+      {
+        "kind": "pr",
+        "number": 224279,
+        "title": "fix(gateway): report lost state locks when the heartbeat worker exits",
+        "url": "https://github.com/openclaw/openclaw/pull/224279",
+        "state": "closed",
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-16T06:57:21Z"
+      },
+      {
+        "kind": "pr",
+        "number": 224353,
+        "title": "docs: move release validation and review flow off the public docs site",
+        "url": "https://github.com/openclaw/openclaw/pull/224353",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-15T13:52:31Z"
-      },
-      {
-        "kind": "pr",
-        "number": 223224,
-        "title": "refactor(ui): remove repeated chat style declarations",
-        "url": "https://github.com/openclaw/openclaw/pull/223224",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-15T13:52:26Z"
-      },
-      {
-        "kind": "pr",
-        "number": 223220,
-        "title": "fix: show subdirectories and truncation accurately in large session folders",
-        "url": "https://github.com/openclaw/openclaw/pull/223220",
-        "state": "open",
-        "author": "Alix-007",
-        "updatedAt": "2026-12-15T13:52:36Z"
-      },
-      {
-        "kind": "pr",
-        "number": 222923,
-        "title": "fix: show the provider's reason when a reply fails",
-        "url": "https://github.com/openclaw/openclaw/pull/222923",
-        "state": "open",
-        "author": "VACInc",
-        "updatedAt": "2026-12-15T13:52:18Z"
+        "updatedAt": "2026-12-16T06:57:07Z"
       }
     ]
   }

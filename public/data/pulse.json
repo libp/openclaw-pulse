@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-17T00:01:00.876Z",
+  "generatedAt": "2026-12-17T12:57:05.791Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2502,18 +2502,18 @@
     },
     {
       "capturedOn": "2026-12-17",
-      "capturedAt": "2026-12-17T00:01:00.876Z",
-      "issueOpen": 6206,
-      "issueClosed": 64759,
-      "prOpen": 4487,
-      "prClosed": 147292,
-      "prMerged": 87656,
+      "capturedAt": "2026-12-17T12:57:05.791Z",
+      "issueOpen": 6161,
+      "issueClosed": 64926,
+      "prOpen": 4404,
+      "prClosed": 147873,
+      "prMerged": 88170,
       "workflowRuns": 40000,
-      "stars": 396327,
-      "forks": 83230,
+      "stars": 396346,
+      "forks": 83235,
       "subscribers": 1686,
-      "commits": 144411,
-      "contributors": 3933,
+      "commits": 144924,
+      "contributors": 3936,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3593,97 +3593,124 @@
     },
     {
       "capturedOn": "2026-12-17",
-      "stars": 396327,
-      "forks": 83230,
+      "stars": 396346,
+      "forks": 83235,
       "subscribers": 1686,
-      "commits": 144411,
-      "contributors": 3933
+      "commits": 144924,
+      "contributors": 3936
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 225398,
-        "title": "Avoid duplicate compiler alias resolution in SQLite CI",
-        "url": "https://github.com/openclaw/openclaw/issues/225398",
+        "number": 225996,
+        "title": "[Bug]: Feishu group tool and mention policies ignore per-account and defaultAccount configuration",
+        "url": "https://github.com/openclaw/openclaw/issues/225996",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-16T23:59:19Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-17T12:56:39Z"
       },
       {
         "kind": "issue",
-        "number": 206611,
-        "title": "[Feature]: Opt-in semantic search for Knowledge, using the shared memory embedding settings and falling back to keyword search",
-        "url": "https://github.com/openclaw/openclaw/issues/206611",
+        "number": 226009,
+        "title": "[Bug]: MS Teams group tool policy fallback leaks another team's channels[\"*\"] wildcard across teams",
+        "url": "https://github.com/openclaw/openclaw/issues/226009",
         "state": "open",
-        "author": "TheAngryPit",
-        "updatedAt": "2026-12-16T23:56:20Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-17T12:56:27Z"
       },
       {
         "kind": "issue",
-        "number": 225408,
-        "title": "Reduce repeated compiler startup during CI planning",
-        "url": "https://github.com/openclaw/openclaw/issues/225408",
+        "number": 226004,
+        "title": "[Feature]: Let PDF and image tools download public files through a dedicated proxy",
+        "url": "https://github.com/openclaw/openclaw/issues/226004",
+        "state": "open",
+        "author": "uPagge",
+        "updatedAt": "2026-12-17T12:56:15Z"
+      },
+      {
+        "kind": "issue",
+        "number": 226010,
+        "title": "[Bug]: session.sendPolicy deny rules and fail-closed peer-shape guard are bypassed by session key casing or leading whitespace",
+        "url": "https://github.com/openclaw/openclaw/issues/226010",
+        "state": "open",
+        "author": "Alix-007",
+        "updatedAt": "2026-12-17T12:55:56Z"
+      },
+      {
+        "kind": "issue",
+        "number": 217984,
+        "title": "Session fork rejects its captured prompt checkpoint when the parent appends a message",
+        "url": "https://github.com/openclaw/openclaw/issues/217984",
         "state": "closed",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-16T23:55:55Z"
+        "updatedAt": "2026-12-17T12:52:49Z"
+      },
+      {
+        "kind": "issue",
+        "number": 221816,
+        "title": "Gateway: dashboard session title normalization saves fullwidth-colon CJK preamble lines as displayName",
+        "url": "https://github.com/openclaw/openclaw/issues/221816",
+        "state": "closed",
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-17T12:51:51Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 225404,
-        "title": "improve(ui): avoid parsing live session updates twice per list check",
-        "url": "https://github.com/openclaw/openclaw/pull/225404",
+        "number": 225994,
+        "title": "fix(agents): recommend only callable Code Mode bindings",
+        "url": "https://github.com/openclaw/openclaw/pull/225994",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-17T00:00:41Z"
+        "updatedAt": "2026-12-17T12:56:48Z"
       },
       {
         "kind": "pr",
-        "number": 225403,
-        "title": "fix(models): keep discovery metadata out of provider setup config",
-        "url": "https://github.com/openclaw/openclaw/pull/225403",
+        "number": 225998,
+        "title": "improve(gateway): reduce work when paging and refreshing sessions",
+        "url": "https://github.com/openclaw/openclaw/pull/225998",
+        "state": "open",
+        "author": "steipete",
+        "updatedAt": "2026-12-17T12:56:41Z"
+      },
+      {
+        "kind": "pr",
+        "number": 226000,
+        "title": "fix: give CLI startup tests complete config snapshots",
+        "url": "https://github.com/openclaw/openclaw/pull/226000",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-17T00:00:38Z"
+        "updatedAt": "2026-12-17T12:56:33Z"
       },
       {
         "kind": "pr",
-        "number": 225406,
-        "title": "test(ui): drop assertions on selectors removed from the Control UI",
-        "url": "https://github.com/openclaw/openclaw/pull/225406",
+        "number": 226002,
+        "title": "test(update): reuse package publication fixtures at recovery boundaries",
+        "url": "https://github.com/openclaw/openclaw/pull/226002",
+        "state": "closed",
+        "author": "hannesrudolph",
+        "updatedAt": "2026-12-17T12:56:23Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225999,
+        "title": "test(state): allow worker startup before forcing lease loss",
+        "url": "https://github.com/openclaw/openclaw/pull/225999",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-17T00:00:19Z"
+        "updatedAt": "2026-12-17T12:56:17Z"
       },
       {
         "kind": "pr",
-        "number": 222786,
-        "title": "feat(chat): keep chatting while a workflow finishes in the background",
-        "url": "https://github.com/openclaw/openclaw/pull/222786",
+        "number": 225963,
+        "title": "refactor(memory): restore ordinary workspace memory reads",
+        "url": "https://github.com/openclaw/openclaw/pull/225963",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-17T00:00:18Z"
-      },
-      {
-        "kind": "pr",
-        "number": 225402,
-        "title": "fix(trajectory): let finished turns release memory during background cleanup",
-        "url": "https://github.com/openclaw/openclaw/pull/225402",
-        "state": "open",
-        "author": "jalehman",
-        "updatedAt": "2026-12-16T23:59:54Z"
-      },
-      {
-        "kind": "pr",
-        "number": 225407,
-        "title": "fix(microsoft-foundry): preserve explicit backing models across selection",
-        "url": "https://github.com/openclaw/openclaw/pull/225407",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-16T23:59:42Z"
+        "author": "joshavant",
+        "updatedAt": "2026-12-17T12:56:07Z"
       }
     ]
   }

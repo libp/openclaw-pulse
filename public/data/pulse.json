@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-16T06:57:49.090Z",
+  "generatedAt": "2026-12-17T00:01:00.876Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2499,6 +2499,23 @@
       "contributors": 3928,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-17",
+      "capturedAt": "2026-12-17T00:01:00.876Z",
+      "issueOpen": 6206,
+      "issueClosed": 64759,
+      "prOpen": 4487,
+      "prClosed": 147292,
+      "prMerged": 87656,
+      "workflowRuns": 40000,
+      "stars": 396327,
+      "forks": 83230,
+      "subscribers": 1686,
+      "commits": 144411,
+      "contributors": 3933,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3573,101 +3590,100 @@
       "subscribers": 1686,
       "commits": 143705,
       "contributors": 3928
+    },
+    {
+      "capturedOn": "2026-12-17",
+      "stars": 396327,
+      "forks": 83230,
+      "subscribers": 1686,
+      "commits": 144411,
+      "contributors": 3933
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 224338,
-        "title": "Skip inactive legacy-config import scans",
-        "url": "https://github.com/openclaw/openclaw/issues/224338",
+        "number": 225398,
+        "title": "Avoid duplicate compiler alias resolution in SQLite CI",
+        "url": "https://github.com/openclaw/openclaw/issues/225398",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-16T06:57:24Z"
+        "updatedAt": "2026-12-16T23:59:19Z"
       },
       {
         "kind": "issue",
-        "number": 224350,
-        "title": "Imported chats show only the first 500 characters of a tool result",
-        "url": "https://github.com/openclaw/openclaw/issues/224350",
+        "number": 206611,
+        "title": "[Feature]: Opt-in semantic search for Knowledge, using the shared memory embedding settings and falling back to keyword search",
+        "url": "https://github.com/openclaw/openclaw/issues/206611",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-16T06:56:11Z"
+        "author": "TheAngryPit",
+        "updatedAt": "2026-12-16T23:56:20Z"
       },
       {
         "kind": "issue",
-        "number": 208896,
-        "title": "[Bug]: Agent database write holds of 6-12 s (database.domain.publish) after scheduled runs on a 3 GB agent database",
-        "url": "https://github.com/openclaw/openclaw/issues/208896",
-        "state": "open",
-        "author": "Atlas-crete",
-        "updatedAt": "2026-12-16T06:56:09Z"
-      },
-      {
-        "kind": "issue",
-        "number": 192688,
-        "title": "[Bug]: Empty final in a group turn posts \"OpenClaw couldn't finish this request\" to the group instead of staying silent",
-        "url": "https://github.com/openclaw/openclaw/issues/192688",
-        "state": "open",
-        "author": "alexph-dev",
-        "updatedAt": "2026-12-16T06:56:05Z"
+        "number": 225408,
+        "title": "Reduce repeated compiler startup during CI planning",
+        "url": "https://github.com/openclaw/openclaw/issues/225408",
+        "state": "closed",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-16T23:55:55Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 224285,
-        "title": "fix: keep restore ownership when checking a missing workspace with protected files",
-        "url": "https://github.com/openclaw/openclaw/pull/224285",
-        "state": "closed",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-16T06:57:37Z"
-      },
-      {
-        "kind": "pr",
-        "number": 224283,
-        "title": "fix: clear stale worker routes when Gateway model catalogs retire",
-        "url": "https://github.com/openclaw/openclaw/pull/224283",
-        "state": "closed",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-16T06:57:31Z"
-      },
-      {
-        "kind": "pr",
-        "number": 224331,
-        "title": "fix(test): exercise Agent Exec timeout with a supported Claude fixture",
-        "url": "https://github.com/openclaw/openclaw/pull/224331",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-16T06:57:27Z"
-      },
-      {
-        "kind": "pr",
-        "number": 224282,
-        "title": "fix: keep bundled plugin workers running after reload and recovery",
-        "url": "https://github.com/openclaw/openclaw/pull/224282",
-        "state": "closed",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-16T06:57:25Z"
-      },
-      {
-        "kind": "pr",
-        "number": 224279,
-        "title": "fix(gateway): report lost state locks when the heartbeat worker exits",
-        "url": "https://github.com/openclaw/openclaw/pull/224279",
-        "state": "closed",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-16T06:57:21Z"
-      },
-      {
-        "kind": "pr",
-        "number": 224353,
-        "title": "docs: move release validation and review flow off the public docs site",
-        "url": "https://github.com/openclaw/openclaw/pull/224353",
+        "number": 225404,
+        "title": "improve(ui): avoid parsing live session updates twice per list check",
+        "url": "https://github.com/openclaw/openclaw/pull/225404",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-16T06:57:07Z"
+        "updatedAt": "2026-12-17T00:00:41Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225403,
+        "title": "fix(models): keep discovery metadata out of provider setup config",
+        "url": "https://github.com/openclaw/openclaw/pull/225403",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-17T00:00:38Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225406,
+        "title": "test(ui): drop assertions on selectors removed from the Control UI",
+        "url": "https://github.com/openclaw/openclaw/pull/225406",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-17T00:00:19Z"
+      },
+      {
+        "kind": "pr",
+        "number": 222786,
+        "title": "feat(chat): keep chatting while a workflow finishes in the background",
+        "url": "https://github.com/openclaw/openclaw/pull/222786",
+        "state": "open",
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-17T00:00:18Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225402,
+        "title": "fix(trajectory): let finished turns release memory during background cleanup",
+        "url": "https://github.com/openclaw/openclaw/pull/225402",
+        "state": "open",
+        "author": "jalehman",
+        "updatedAt": "2026-12-16T23:59:54Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225407,
+        "title": "fix(microsoft-foundry): preserve explicit backing models across selection",
+        "url": "https://github.com/openclaw/openclaw/pull/225407",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-16T23:59:42Z"
       }
     ]
   }

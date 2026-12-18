@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-18T05:53:41.759Z",
+  "generatedAt": "2026-12-18T22:00:41.979Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2519,18 +2519,18 @@
     },
     {
       "capturedOn": "2026-12-18",
-      "capturedAt": "2026-12-18T05:53:41.759Z",
-      "issueOpen": 6212,
-      "issueClosed": 65040,
-      "prOpen": 4323,
-      "prClosed": 148594,
-      "prMerged": 88705,
+      "capturedAt": "2026-12-18T22:00:41.979Z",
+      "issueOpen": 6244,
+      "issueClosed": 65199,
+      "prOpen": 4282,
+      "prClosed": 149201,
+      "prMerged": 89165,
       "workflowRuns": 40000,
-      "stars": 396381,
-      "forks": 83247,
+      "stars": 396412,
+      "forks": 83253,
       "subscribers": 1684,
-      "commits": 145445,
-      "contributors": 3943,
+      "commits": 145905,
+      "contributors": 3948,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3618,115 +3618,124 @@
     },
     {
       "capturedOn": "2026-12-18",
-      "stars": 396381,
-      "forks": 83247,
+      "stars": 396412,
+      "forks": 83253,
       "subscribers": 1684,
-      "commits": 145445,
-      "contributors": 3943
+      "commits": 145905,
+      "contributors": 3948
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 190941,
-        "title": "Replace Blacksmith CI and remote proof with Boat",
-        "url": "https://github.com/openclaw/openclaw/issues/190941",
+        "number": 227492,
+        "title": "Refused-call replay coverage flakes in scheduled CI",
+        "url": "https://github.com/openclaw/openclaw/issues/227492",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-18T05:53:17Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-18T22:00:06Z"
       },
       {
         "kind": "issue",
-        "number": 226733,
-        "title": "security audit misses the Podman init-path bind conflict when the backend id uses mixed case",
-        "url": "https://github.com/openclaw/openclaw/issues/226733",
+        "number": 227490,
+        "title": "[Feature]: Option to always start new Control UI sessions in the default workspace",
+        "url": "https://github.com/openclaw/openclaw/issues/227490",
         "state": "open",
-        "author": "SunnyShu0925",
-        "updatedAt": "2026-12-18T05:52:12Z"
+        "author": "angristan",
+        "updatedAt": "2026-12-18T21:59:30Z"
       },
       {
         "kind": "issue",
-        "number": 226698,
-        "title": "SDK declaration relocation cache unexpectedly misses in main CI",
-        "url": "https://github.com/openclaw/openclaw/issues/226698",
+        "number": 227489,
+        "title": "update: --channel dev --sha <older> restarts without downgrade confirmation",
+        "url": "https://github.com/openclaw/openclaw/issues/227489",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-18T05:51:28Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-18T21:59:05Z"
       },
       {
         "kind": "issue",
-        "number": 203442,
-        "title": "[Bug]: Update activation Doctor fails with \"Plugin deepseek Doctor source must be prepared before loading\" (2026.11.4 -> 2026.11.10-beta.1)",
-        "url": "https://github.com/openclaw/openclaw/issues/203442",
+        "number": 195436,
+        "title": "[Bug]: Native completion retirement emits 11 undelivered notices after successful parent final (2026.11.1)",
+        "url": "https://github.com/openclaw/openclaw/issues/195436",
         "state": "open",
-        "author": "futuredata-me",
-        "updatedAt": "2026-12-18T05:50:10Z"
+        "author": "Geokec",
+        "updatedAt": "2026-12-18T21:59:00Z"
       },
       {
         "kind": "issue",
-        "number": 131166,
-        "title": "Pending operator approvals can be reclaimed as stalled replies",
-        "url": "https://github.com/openclaw/openclaw/issues/131166",
+        "number": 227480,
+        "title": "Support the full native Nano Banana 3 image workflow",
+        "url": "https://github.com/openclaw/openclaw/issues/227480",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-18T05:49:21Z"
+        "updatedAt": "2026-12-18T21:58:57Z"
+      },
+      {
+        "kind": "issue",
+        "number": 227491,
+        "title": "[Bug]: Planned Knowledge prompt budget skips are logged at ERROR as hook failures",
+        "url": "https://github.com/openclaw/openclaw/issues/227491",
+        "state": "open",
+        "author": "etzelm",
+        "updatedAt": "2026-12-18T21:58:48Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 226735,
-        "title": "fix(openshell): keep workspace guidance independent of tool availability",
-        "url": "https://github.com/openclaw/openclaw/pull/226735",
+        "number": 227494,
+        "title": "fix: let the agent recover when a request with many images is rejected as too large",
+        "url": "https://github.com/openclaw/openclaw/pull/227494",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-18T05:53:31Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-18T22:00:30Z"
       },
       {
         "kind": "pr",
-        "number": 213009,
-        "title": "fix: release retired plugin native admission state across changed roots and metadata invalidations",
-        "url": "https://github.com/openclaw/openclaw/pull/213009",
-        "state": "open",
-        "author": "zhangguiping-xydt",
-        "updatedAt": "2026-12-18T05:53:31Z"
-      },
-      {
-        "kind": "pr",
-        "number": 226705,
-        "title": "feat: let session creators check and cancel their own guest worker tickets",
-        "url": "https://github.com/openclaw/openclaw/pull/226705",
+        "number": 227482,
+        "title": "improve: reduce redundant history reloads and streaming updates in chat",
+        "url": "https://github.com/openclaw/openclaw/pull/227482",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-18T05:53:30Z"
+        "updatedAt": "2026-12-18T22:00:29Z"
       },
       {
         "kind": "pr",
-        "number": 226734,
-        "title": "fix: keep sandbox validation and security audit working when the backend ID uses mixed case",
-        "url": "https://github.com/openclaw/openclaw/pull/226734",
+        "number": 219351,
+        "title": "fix: stop requesting Claude CLI Fast after Anthropic declines it, and show why",
+        "url": "https://github.com/openclaw/openclaw/pull/219351",
         "state": "open",
-        "author": "SunnyShu0925",
-        "updatedAt": "2026-12-18T05:53:26Z"
+        "author": "holgergruenhagen",
+        "updatedAt": "2026-12-18T22:00:22Z"
       },
       {
         "kind": "pr",
-        "number": 226719,
-        "title": "fix: report skill library errors correctly on low-memory Gateways",
-        "url": "https://github.com/openclaw/openclaw/pull/226719",
+        "number": 227493,
+        "title": "fix(test): keep refused-call replay coverage deterministic",
+        "url": "https://github.com/openclaw/openclaw/pull/227493",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-18T05:53:25Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-18T22:00:12Z"
       },
       {
         "kind": "pr",
-        "number": 226717,
-        "title": "fix(llama-cpp): scope discovered facts to the model endpoint",
-        "url": "https://github.com/openclaw/openclaw/pull/226717",
+        "number": 227475,
+        "title": "fix(ios): put the chat header controls in the iPhone Duo side bar",
+        "url": "https://github.com/openclaw/openclaw/pull/227475",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-18T05:53:16Z"
+        "author": "jalehman",
+        "updatedAt": "2026-12-18T22:00:36Z"
+      },
+      {
+        "kind": "pr",
+        "number": 227466,
+        "title": "fix(exec): keep POSIX backslash filenames off slash allowlist paths",
+        "url": "https://github.com/openclaw/openclaw/pull/227466",
+        "state": "open",
+        "author": "eleqtrizit",
+        "updatedAt": "2026-12-18T22:00:06Z"
       }
     ]
   }

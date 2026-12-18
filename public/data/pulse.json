@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-17T22:47:17.263Z",
+  "generatedAt": "2026-12-18T05:53:41.759Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2516,6 +2516,23 @@
       "contributors": 3942,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-18",
+      "capturedAt": "2026-12-18T05:53:41.759Z",
+      "issueOpen": 6212,
+      "issueClosed": 65040,
+      "prOpen": 4323,
+      "prClosed": 148594,
+      "prMerged": 88705,
+      "workflowRuns": 40000,
+      "stars": 396381,
+      "forks": 83247,
+      "subscribers": 1684,
+      "commits": 145445,
+      "contributors": 3943,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3598,74 +3615,118 @@
       "subscribers": 1685,
       "commits": 145240,
       "contributors": 3942
+    },
+    {
+      "capturedOn": "2026-12-18",
+      "stars": 396381,
+      "forks": 83247,
+      "subscribers": 1684,
+      "commits": 145445,
+      "contributors": 3943
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 226398,
-        "title": "[Bug]: Memory Core Doctor fails the filesystem import boundary check",
-        "url": "https://github.com/openclaw/openclaw/issues/226398",
+        "number": 190941,
+        "title": "Replace Blacksmith CI and remote proof with Boat",
+        "url": "https://github.com/openclaw/openclaw/issues/190941",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-17T22:45:59Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-18T05:53:17Z"
+      },
+      {
+        "kind": "issue",
+        "number": 226733,
+        "title": "security audit misses the Podman init-path bind conflict when the backend id uses mixed case",
+        "url": "https://github.com/openclaw/openclaw/issues/226733",
+        "state": "open",
+        "author": "SunnyShu0925",
+        "updatedAt": "2026-12-18T05:52:12Z"
+      },
+      {
+        "kind": "issue",
+        "number": 226698,
+        "title": "SDK declaration relocation cache unexpectedly misses in main CI",
+        "url": "https://github.com/openclaw/openclaw/issues/226698",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-18T05:51:28Z"
+      },
+      {
+        "kind": "issue",
+        "number": 203442,
+        "title": "[Bug]: Update activation Doctor fails with \"Plugin deepseek Doctor source must be prepared before loading\" (2026.11.4 -> 2026.11.10-beta.1)",
+        "url": "https://github.com/openclaw/openclaw/issues/203442",
+        "state": "open",
+        "author": "futuredata-me",
+        "updatedAt": "2026-12-18T05:50:10Z"
+      },
+      {
+        "kind": "issue",
+        "number": 131166,
+        "title": "Pending operator approvals can be reclaimed as stalled replies",
+        "url": "https://github.com/openclaw/openclaw/issues/131166",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-18T05:49:21Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 226387,
-        "title": "fix(agents): wait for wake capacity on stored exec retries",
-        "url": "https://github.com/openclaw/openclaw/pull/226387",
-        "state": "closed",
+        "number": 226735,
+        "title": "fix(openshell): keep workspace guidance independent of tool availability",
+        "url": "https://github.com/openclaw/openclaw/pull/226735",
+        "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-17T22:47:11Z"
+        "updatedAt": "2026-12-18T05:53:31Z"
       },
       {
         "kind": "pr",
-        "number": 225872,
-        "title": "fix: apply newer npm releases when rerunning the Linux installer",
-        "url": "https://github.com/openclaw/openclaw/pull/225872",
+        "number": 213009,
+        "title": "fix: release retired plugin native admission state across changed roots and metadata invalidations",
+        "url": "https://github.com/openclaw/openclaw/pull/213009",
+        "state": "open",
+        "author": "zhangguiping-xydt",
+        "updatedAt": "2026-12-18T05:53:31Z"
+      },
+      {
+        "kind": "pr",
+        "number": 226705,
+        "title": "feat: let session creators check and cancel their own guest worker tickets",
+        "url": "https://github.com/openclaw/openclaw/pull/226705",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-17T22:46:48Z"
+        "updatedAt": "2026-12-18T05:53:30Z"
       },
       {
         "kind": "pr",
-        "number": 226399,
-        "title": "fix(memory): restore the Doctor filesystem boundary check",
-        "url": "https://github.com/openclaw/openclaw/pull/226399",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-17T22:46:46Z"
-      },
-      {
-        "kind": "pr",
-        "number": 220992,
-        "title": "fix(android): worktree menu action hides which repository the new chat targets",
-        "url": "https://github.com/openclaw/openclaw/pull/220992",
+        "number": 226734,
+        "title": "fix: keep sandbox validation and security audit working when the backend ID uses mixed case",
+        "url": "https://github.com/openclaw/openclaw/pull/226734",
         "state": "open",
         "author": "SunnyShu0925",
-        "updatedAt": "2026-12-17T22:46:46Z"
+        "updatedAt": "2026-12-18T05:53:26Z"
       },
       {
         "kind": "pr",
-        "number": 226362,
-        "title": "fix(plugins): release orphaned cleanup lease and unblock work.drain() on dispose() timeout",
-        "url": "https://github.com/openclaw/openclaw/pull/226362",
-        "state": "open",
-        "author": "netcrazed",
-        "updatedAt": "2026-12-17T22:46:42Z"
-      },
-      {
-        "kind": "pr",
-        "number": 226367,
-        "title": "feat: give each guest one place in the cloud worker queue",
-        "url": "https://github.com/openclaw/openclaw/pull/226367",
+        "number": 226719,
+        "title": "fix: report skill library errors correctly on low-memory Gateways",
+        "url": "https://github.com/openclaw/openclaw/pull/226719",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-17T22:46:34Z"
+        "updatedAt": "2026-12-18T05:53:25Z"
+      },
+      {
+        "kind": "pr",
+        "number": 226717,
+        "title": "fix(llama-cpp): scope discovered facts to the model endpoint",
+        "url": "https://github.com/openclaw/openclaw/pull/226717",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-18T05:53:16Z"
       }
     ]
   }

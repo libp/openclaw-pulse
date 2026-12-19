@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-19T07:56:50.418Z",
+  "generatedAt": "2026-12-19T22:12:30.487Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2536,18 +2536,18 @@
     },
     {
       "capturedOn": "2026-12-19",
-      "capturedAt": "2026-12-19T07:56:50.418Z",
-      "issueOpen": 6244,
-      "issueClosed": 65289,
-      "prOpen": 4269,
-      "prClosed": 149525,
-      "prMerged": 89427,
+      "capturedAt": "2026-12-19T22:12:30.487Z",
+      "issueOpen": 6328,
+      "issueClosed": 65316,
+      "prOpen": 4330,
+      "prClosed": 149810,
+      "prMerged": 89676,
       "workflowRuns": 40000,
-      "stars": 396434,
-      "forks": 83255,
+      "stars": 396470,
+      "forks": 83256,
       "subscribers": 1684,
-      "commits": 146167,
-      "contributors": 3952,
+      "commits": 146416,
+      "contributors": 3954,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3643,88 +3643,115 @@
     },
     {
       "capturedOn": "2026-12-19",
-      "stars": 396434,
-      "forks": 83255,
+      "stars": 396470,
+      "forks": 83256,
       "subscribers": 1684,
-      "commits": 146167,
-      "contributors": 3952
+      "commits": 146416,
+      "contributors": 3954
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 227883,
-        "title": "[Feature]: Optional regional voice locale for Google Live Talk",
-        "url": "https://github.com/openclaw/openclaw/issues/227883",
+        "number": 228354,
+        "title": "[Bug]: Reused tool-call id is replayed under two different ids on an OpenAI-compatible route",
+        "url": "https://github.com/openclaw/openclaw/issues/228354",
         "state": "open",
-        "author": "imshirka",
-        "updatedAt": "2026-12-19T07:54:53Z"
+        "author": "tragicwinds",
+        "updatedAt": "2026-12-19T22:09:13Z"
       },
       {
         "kind": "issue",
-        "number": 227888,
-        "title": "Historical SQL and transcript profiling instructions point at the wrong checkout",
-        "url": "https://github.com/openclaw/openclaw/issues/227888",
+        "number": 228346,
+        "title": "[Bug]: Changes badge refresh rescans the whole working tree on large checkouts, then discards the result",
+        "url": "https://github.com/openclaw/openclaw/issues/228346",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-19T07:54:42Z"
+        "author": "etzelm",
+        "updatedAt": "2026-12-19T22:08:47Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228356,
+        "title": "[Bug]: Stopping a Claude CLI run shows its text twice in web chat",
+        "url": "https://github.com/openclaw/openclaw/issues/228356",
+        "state": "open",
+        "author": "brandon-julio-t",
+        "updatedAt": "2026-12-19T22:08:43Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228348,
+        "title": "[Feature]: voice-call: optional processing sound while the agent is thinking",
+        "url": "https://github.com/openclaw/openclaw/issues/228348",
+        "state": "open",
+        "author": "joenarvaez",
+        "updatedAt": "2026-12-19T22:08:41Z"
+      },
+      {
+        "kind": "issue",
+        "number": 131166,
+        "title": "Pending operator approvals can be reclaimed as stalled replies",
+        "url": "https://github.com/openclaw/openclaw/issues/131166",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-19T22:07:46Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 227899,
-        "title": "fix(qa): avoid truncated Matrix canary replies from mixed marker suffixes",
-        "url": "https://github.com/openclaw/openclaw/pull/227899",
+        "number": 228350,
+        "title": "feat: let trusted coordinators send worker revisions with your profile",
+        "url": "https://github.com/openclaw/openclaw/pull/228350",
         "state": "open",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-19T07:56:40Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-19T22:12:04Z"
       },
       {
         "kind": "pr",
-        "number": 227882,
-        "title": "docs: trim the exec tool and managed worktrees pages",
-        "url": "https://github.com/openclaw/openclaw/pull/227882",
+        "number": 228358,
+        "title": "test(gateway): trim unused private fixture state",
+        "url": "https://github.com/openclaw/openclaw/pull/228358",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-19T07:56:35Z"
+        "updatedAt": "2026-12-19T22:11:51Z"
       },
       {
         "kind": "pr",
-        "number": 227885,
-        "title": "fix(ui): align onboarding choice text with RTL reading direction",
-        "url": "https://github.com/openclaw/openclaw/pull/227885",
-        "state": "open",
-        "author": "sunlit-deng",
-        "updatedAt": "2026-12-19T07:56:32Z"
+        "number": 228345,
+        "title": "fix: remove unused model snapshot schema exports",
+        "url": "https://github.com/openclaw/openclaw/pull/228345",
+        "state": "closed",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-19T22:11:50Z"
       },
       {
         "kind": "pr",
-        "number": 227889,
-        "title": "refactor(codex): reuse live successors during assignment recovery",
-        "url": "https://github.com/openclaw/openclaw/pull/227889",
+        "number": 228347,
+        "title": "improve: stop rescanning large checkouts on every Changes badge refresh",
+        "url": "https://github.com/openclaw/openclaw/pull/228347",
         "state": "open",
-        "author": "joshavant",
-        "updatedAt": "2026-12-19T07:56:25Z"
+        "author": "etzelm",
+        "updatedAt": "2026-12-19T22:11:43Z"
       },
       {
         "kind": "pr",
-        "number": 227901,
-        "title": "fix(acpx): keep pre-tool narration out of final ACP replies",
-        "url": "https://github.com/openclaw/openclaw/pull/227901",
+        "number": 227896,
+        "title": "fix: deliver late command results without stale reply errors",
+        "url": "https://github.com/openclaw/openclaw/pull/227896",
         "state": "open",
-        "author": "VACInc",
-        "updatedAt": "2026-12-19T07:56:19Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-19T22:11:31Z"
       },
       {
         "kind": "pr",
-        "number": 227900,
-        "title": "fix(qa): distinguish empty group output from a silent reply",
-        "url": "https://github.com/openclaw/openclaw/pull/227900",
+        "number": 207736,
+        "title": "fix: reduce \"No such tool available\" errors on Claude CLI",
+        "url": "https://github.com/openclaw/openclaw/pull/207736",
         "state": "open",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-19T07:56:12Z"
+        "author": "stealthybear",
+        "updatedAt": "2026-12-19T22:11:29Z"
       }
     ]
   }

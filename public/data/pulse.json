@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-18T22:00:41.979Z",
+  "generatedAt": "2026-12-19T07:56:50.418Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2533,6 +2533,23 @@
       "contributors": 3948,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-19",
+      "capturedAt": "2026-12-19T07:56:50.418Z",
+      "issueOpen": 6244,
+      "issueClosed": 65289,
+      "prOpen": 4269,
+      "prClosed": 149525,
+      "prMerged": 89427,
+      "workflowRuns": 40000,
+      "stars": 396434,
+      "forks": 83255,
+      "subscribers": 1684,
+      "commits": 146167,
+      "contributors": 3952,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3623,119 +3640,91 @@
       "subscribers": 1684,
       "commits": 145905,
       "contributors": 3948
+    },
+    {
+      "capturedOn": "2026-12-19",
+      "stars": 396434,
+      "forks": 83255,
+      "subscribers": 1684,
+      "commits": 146167,
+      "contributors": 3952
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 227492,
-        "title": "Refused-call replay coverage flakes in scheduled CI",
-        "url": "https://github.com/openclaw/openclaw/issues/227492",
+        "number": 227883,
+        "title": "[Feature]: Optional regional voice locale for Google Live Talk",
+        "url": "https://github.com/openclaw/openclaw/issues/227883",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-18T22:00:06Z"
+        "author": "imshirka",
+        "updatedAt": "2026-12-19T07:54:53Z"
       },
       {
         "kind": "issue",
-        "number": 227490,
-        "title": "[Feature]: Option to always start new Control UI sessions in the default workspace",
-        "url": "https://github.com/openclaw/openclaw/issues/227490",
+        "number": 227888,
+        "title": "Historical SQL and transcript profiling instructions point at the wrong checkout",
+        "url": "https://github.com/openclaw/openclaw/issues/227888",
         "state": "open",
-        "author": "angristan",
-        "updatedAt": "2026-12-18T21:59:30Z"
-      },
-      {
-        "kind": "issue",
-        "number": 227489,
-        "title": "update: --channel dev --sha <older> restarts without downgrade confirmation",
-        "url": "https://github.com/openclaw/openclaw/issues/227489",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-18T21:59:05Z"
-      },
-      {
-        "kind": "issue",
-        "number": 195436,
-        "title": "[Bug]: Native completion retirement emits 11 undelivered notices after successful parent final (2026.11.1)",
-        "url": "https://github.com/openclaw/openclaw/issues/195436",
-        "state": "open",
-        "author": "Geokec",
-        "updatedAt": "2026-12-18T21:59:00Z"
-      },
-      {
-        "kind": "issue",
-        "number": 227480,
-        "title": "Support the full native Nano Banana 3 image workflow",
-        "url": "https://github.com/openclaw/openclaw/issues/227480",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-18T21:58:57Z"
-      },
-      {
-        "kind": "issue",
-        "number": 227491,
-        "title": "[Bug]: Planned Knowledge prompt budget skips are logged at ERROR as hook failures",
-        "url": "https://github.com/openclaw/openclaw/issues/227491",
-        "state": "open",
-        "author": "etzelm",
-        "updatedAt": "2026-12-18T21:58:48Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-19T07:54:42Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 227494,
-        "title": "fix: let the agent recover when a request with many images is rejected as too large",
-        "url": "https://github.com/openclaw/openclaw/pull/227494",
+        "number": 227899,
+        "title": "fix(qa): avoid truncated Matrix canary replies from mixed marker suffixes",
+        "url": "https://github.com/openclaw/openclaw/pull/227899",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-18T22:00:30Z"
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-19T07:56:40Z"
       },
       {
         "kind": "pr",
-        "number": 227482,
-        "title": "improve: reduce redundant history reloads and streaming updates in chat",
-        "url": "https://github.com/openclaw/openclaw/pull/227482",
+        "number": 227882,
+        "title": "docs: trim the exec tool and managed worktrees pages",
+        "url": "https://github.com/openclaw/openclaw/pull/227882",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-18T22:00:29Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-19T07:56:35Z"
       },
       {
         "kind": "pr",
-        "number": 219351,
-        "title": "fix: stop requesting Claude CLI Fast after Anthropic declines it, and show why",
-        "url": "https://github.com/openclaw/openclaw/pull/219351",
+        "number": 227885,
+        "title": "fix(ui): align onboarding choice text with RTL reading direction",
+        "url": "https://github.com/openclaw/openclaw/pull/227885",
         "state": "open",
-        "author": "holgergruenhagen",
-        "updatedAt": "2026-12-18T22:00:22Z"
+        "author": "sunlit-deng",
+        "updatedAt": "2026-12-19T07:56:32Z"
       },
       {
         "kind": "pr",
-        "number": 227493,
-        "title": "fix(test): keep refused-call replay coverage deterministic",
-        "url": "https://github.com/openclaw/openclaw/pull/227493",
+        "number": 227889,
+        "title": "refactor(codex): reuse live successors during assignment recovery",
+        "url": "https://github.com/openclaw/openclaw/pull/227889",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-18T22:00:12Z"
+        "author": "joshavant",
+        "updatedAt": "2026-12-19T07:56:25Z"
       },
       {
         "kind": "pr",
-        "number": 227475,
-        "title": "fix(ios): put the chat header controls in the iPhone Duo side bar",
-        "url": "https://github.com/openclaw/openclaw/pull/227475",
+        "number": 227901,
+        "title": "fix(acpx): keep pre-tool narration out of final ACP replies",
+        "url": "https://github.com/openclaw/openclaw/pull/227901",
         "state": "open",
-        "author": "jalehman",
-        "updatedAt": "2026-12-18T22:00:36Z"
+        "author": "VACInc",
+        "updatedAt": "2026-12-19T07:56:19Z"
       },
       {
         "kind": "pr",
-        "number": 227466,
-        "title": "fix(exec): keep POSIX backslash filenames off slash allowlist paths",
-        "url": "https://github.com/openclaw/openclaw/pull/227466",
+        "number": 227900,
+        "title": "fix(qa): distinguish empty group output from a silent reply",
+        "url": "https://github.com/openclaw/openclaw/pull/227900",
         "state": "open",
-        "author": "eleqtrizit",
-        "updatedAt": "2026-12-18T22:00:06Z"
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-19T07:56:12Z"
       }
     ]
   }

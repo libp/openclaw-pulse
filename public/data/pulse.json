@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-19T22:12:30.487Z",
+  "generatedAt": "2026-12-20T13:22:09.571Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2550,6 +2550,23 @@
       "contributors": 3954,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-20",
+      "capturedAt": "2026-12-20T13:22:09.571Z",
+      "issueOpen": 6274,
+      "issueClosed": 65461,
+      "prOpen": 4391,
+      "prClosed": 150088,
+      "prMerged": 89915,
+      "workflowRuns": 40000,
+      "stars": 396510,
+      "forks": 83253,
+      "subscribers": 1684,
+      "commits": 146653,
+      "contributors": 3958,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3648,46 +3665,18 @@
       "subscribers": 1684,
       "commits": 146416,
       "contributors": 3954
+    },
+    {
+      "capturedOn": "2026-12-20",
+      "stars": 396510,
+      "forks": 83253,
+      "subscribers": 1684,
+      "commits": 146653,
+      "contributors": 3958
     }
   ],
   "activity": {
     "issues": [
-      {
-        "kind": "issue",
-        "number": 228354,
-        "title": "[Bug]: Reused tool-call id is replayed under two different ids on an OpenAI-compatible route",
-        "url": "https://github.com/openclaw/openclaw/issues/228354",
-        "state": "open",
-        "author": "tragicwinds",
-        "updatedAt": "2026-12-19T22:09:13Z"
-      },
-      {
-        "kind": "issue",
-        "number": 228346,
-        "title": "[Bug]: Changes badge refresh rescans the whole working tree on large checkouts, then discards the result",
-        "url": "https://github.com/openclaw/openclaw/issues/228346",
-        "state": "open",
-        "author": "etzelm",
-        "updatedAt": "2026-12-19T22:08:47Z"
-      },
-      {
-        "kind": "issue",
-        "number": 228356,
-        "title": "[Bug]: Stopping a Claude CLI run shows its text twice in web chat",
-        "url": "https://github.com/openclaw/openclaw/issues/228356",
-        "state": "open",
-        "author": "brandon-julio-t",
-        "updatedAt": "2026-12-19T22:08:43Z"
-      },
-      {
-        "kind": "issue",
-        "number": 228348,
-        "title": "[Feature]: voice-call: optional processing sound while the agent is thinking",
-        "url": "https://github.com/openclaw/openclaw/issues/228348",
-        "state": "open",
-        "author": "joenarvaez",
-        "updatedAt": "2026-12-19T22:08:41Z"
-      },
       {
         "kind": "issue",
         "number": 131166,
@@ -3695,63 +3684,108 @@
         "url": "https://github.com/openclaw/openclaw/issues/131166",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-19T22:07:46Z"
+        "updatedAt": "2026-12-20T13:21:05Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228786,
+        "title": "[Bug]: Successful plugin hot replacement (feishu/deepseek) leaves unreplaced qqbot channel with stale runtime — inbound fails with PluginInstanceUnavailableError until gateway restart (2026.12.16)",
+        "url": "https://github.com/openclaw/openclaw/issues/228786",
+        "state": "open",
+        "author": "xxtyyq",
+        "updatedAt": "2026-12-20T13:19:01Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228783,
+        "title": "[Bug]: Telegram progress mode shows no status draft when answer activity precedes tool progress",
+        "url": "https://github.com/openclaw/openclaw/issues/228783",
+        "state": "open",
+        "author": "yunligou711-commits",
+        "updatedAt": "2026-12-20T13:16:44Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228784,
+        "title": "Signal: `/stop` can block the conversation for five minutes and replay the message it cancelled",
+        "url": "https://github.com/openclaw/openclaw/issues/228784",
+        "state": "open",
+        "author": "Alix-007",
+        "updatedAt": "2026-12-20T13:15:35Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228781,
+        "title": "[Bug]: Telegram partial mode leaves a short first preview unsent after 30 seconds of virtual time",
+        "url": "https://github.com/openclaw/openclaw/issues/228781",
+        "state": "open",
+        "author": "yunligou711-commits",
+        "updatedAt": "2026-12-20T13:12:43Z"
+      },
+      {
+        "kind": "issue",
+        "number": 228782,
+        "title": "[Bug]: Discord sendMessage rejects embeds alongside Components v2 instead of ignoring them",
+        "url": "https://github.com/openclaw/openclaw/issues/228782",
+        "state": "open",
+        "author": "yunligou711-commits",
+        "updatedAt": "2026-12-20T13:06:11Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 228350,
-        "title": "feat: let trusted coordinators send worker revisions with your profile",
-        "url": "https://github.com/openclaw/openclaw/pull/228350",
+        "number": 228785,
+        "title": "fix(signal): prevent /stop from wedging durable ingress for 5 minutes and replaying cancelled messages",
+        "url": "https://github.com/openclaw/openclaw/pull/228785",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-19T22:12:04Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-20T13:21:43Z"
       },
       {
         "kind": "pr",
-        "number": 228358,
-        "title": "test(gateway): trim unused private fixture state",
-        "url": "https://github.com/openclaw/openclaw/pull/228358",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-19T22:11:51Z"
-      },
-      {
-        "kind": "pr",
-        "number": 228345,
-        "title": "fix: remove unused model snapshot schema exports",
-        "url": "https://github.com/openclaw/openclaw/pull/228345",
-        "state": "closed",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-19T22:11:50Z"
-      },
-      {
-        "kind": "pr",
-        "number": 228347,
-        "title": "improve: stop rescanning large checkouts on every Changes badge refresh",
-        "url": "https://github.com/openclaw/openclaw/pull/228347",
-        "state": "open",
-        "author": "etzelm",
-        "updatedAt": "2026-12-19T22:11:43Z"
-      },
-      {
-        "kind": "pr",
-        "number": 227896,
-        "title": "fix: deliver late command results without stale reply errors",
-        "url": "https://github.com/openclaw/openclaw/pull/227896",
+        "number": 228540,
+        "title": "fix(ui): keep a reconnecting chat ahead of background work until its reply appears",
+        "url": "https://github.com/openclaw/openclaw/pull/228540",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-19T22:11:31Z"
+        "updatedAt": "2026-12-20T13:21:37Z"
       },
       {
         "kind": "pr",
-        "number": 207736,
-        "title": "fix: reduce \"No such tool available\" errors on Claude CLI",
-        "url": "https://github.com/openclaw/openclaw/pull/207736",
+        "number": 228788,
+        "title": "improve: read long chats faster while a background result waits",
+        "url": "https://github.com/openclaw/openclaw/pull/228788",
         "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-19T22:11:29Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-20T13:20:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 228776,
+        "title": "feat(whatsapp): surface reactions to agent replies in DMs and groups",
+        "url": "https://github.com/openclaw/openclaw/pull/228776",
+        "state": "open",
+        "author": "barbarhan",
+        "updatedAt": "2026-12-20T13:14:57Z"
+      },
+      {
+        "kind": "pr",
+        "number": 228787,
+        "title": "fix: clear the live context handoff when a backup model takes over",
+        "url": "https://github.com/openclaw/openclaw/pull/228787",
+        "state": "open",
+        "author": "vinny4820",
+        "updatedAt": "2026-12-20T13:12:11Z"
+      },
+      {
+        "kind": "pr",
+        "number": 228754,
+        "title": "chore: stop browser input tests logging after teardown",
+        "url": "https://github.com/openclaw/openclaw/pull/228754",
+        "state": "closed",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-20T13:11:42Z"
       }
     ]
   }

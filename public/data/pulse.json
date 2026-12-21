@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-20T22:26:13.289Z",
+  "generatedAt": "2026-12-21T02:08:32.539Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2567,6 +2567,23 @@
       "contributors": 3958,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-21",
+      "capturedAt": "2026-12-21T02:08:32.539Z",
+      "issueOpen": 6221,
+      "issueClosed": 65581,
+      "prOpen": 4462,
+      "prClosed": 150351,
+      "prMerged": 90131,
+      "workflowRuns": 40000,
+      "stars": 396535,
+      "forks": 83251,
+      "subscribers": 1684,
+      "commits": 146869,
+      "contributors": 3958,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3673,110 +3690,82 @@
       "subscribers": 1684,
       "commits": 146802,
       "contributors": 3958
+    },
+    {
+      "capturedOn": "2026-12-21",
+      "stars": 396535,
+      "forks": 83251,
+      "subscribers": 1684,
+      "commits": 146869,
+      "contributors": 3958
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 219101,
-        "title": "Same-requester follow-up messages cannot steer visible background exec, tool handoff, plugin, task, and media completion turns",
-        "url": "https://github.com/openclaw/openclaw/issues/219101",
-        "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-20T22:25:48Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229032,
-        "title": "[Bug]: Control UI repeats Claude CLI progress notes after reconnecting during a tool run",
-        "url": "https://github.com/openclaw/openclaw/issues/229032",
+        "number": 229180,
+        "title": "[Bug]: Retained Browser sidebar E2E fails on initial empty open",
+        "url": "https://github.com/openclaw/openclaw/issues/229180",
         "state": "open",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-20T22:24:08Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229026,
-        "title": "[Bug]: Chat asks for another restart after the Gateway has applied a configuration change",
-        "url": "https://github.com/openclaw/openclaw/issues/229026",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-20T22:23:46Z"
-      },
-      {
-        "kind": "issue",
-        "number": 199848,
-        "title": "[Bug]: Codex 0.169 model-catalog refresh is sent to the inference relay and 502s five times per turn (relay only allows POST /responses)",
-        "url": "https://github.com/openclaw/openclaw/issues/199848",
-        "state": "closed",
-        "author": "Jackten",
-        "updatedAt": "2026-12-20T22:23:06Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229029,
-        "title": "[Bug]: Changing Composer predictions in Labs restarts the Gateway",
-        "url": "https://github.com/openclaw/openclaw/issues/229029",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-20T22:26:07Z"
+        "updatedAt": "2026-12-21T02:05:48Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 225386,
-        "title": "fix: let Deep Research use native search",
-        "url": "https://github.com/openclaw/openclaw/pull/225386",
+        "number": 229186,
+        "title": "fix: keep chat recipients and webhook URLs separate in automation drafts",
+        "url": "https://github.com/openclaw/openclaw/pull/229186",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-20T22:25:45Z"
+        "updatedAt": "2026-12-21T02:08:25Z"
       },
       {
         "kind": "pr",
-        "number": 229024,
-        "title": "fix: keep QuickTime previews and filenames visible in saved chats",
-        "url": "https://github.com/openclaw/openclaw/pull/229024",
+        "number": 229188,
+        "title": "refactor(agents): share sparse model fixtures in extra parameter tests",
+        "url": "https://github.com/openclaw/openclaw/pull/229188",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-20T22:25:42Z"
+        "author": "hannesrudolph",
+        "updatedAt": "2026-12-21T02:08:23Z"
       },
       {
         "kind": "pr",
-        "number": 229025,
-        "title": "fix: keep Claude CLI errors out of assistant replies",
-        "url": "https://github.com/openclaw/openclaw/pull/229025",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-20T22:25:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 229036,
-        "title": "fix: keep the remote terminal folder visible in New Session",
-        "url": "https://github.com/openclaw/openclaw/pull/229036",
+        "number": 229170,
+        "title": "fix(knowledge): show saved claims when browsing",
+        "url": "https://github.com/openclaw/openclaw/pull/229170",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-20T22:25:27Z"
+        "updatedAt": "2026-12-21T02:08:23Z"
       },
       {
         "kind": "pr",
-        "number": 226793,
-        "title": "fix: honor model backup settings for chats and workers",
-        "url": "https://github.com/openclaw/openclaw/pull/226793",
+        "number": 228982,
+        "title": "feat: set up or upgrade remote access from the Control UI without losing your address",
+        "url": "https://github.com/openclaw/openclaw/pull/228982",
+        "state": "open",
+        "author": "jalehman",
+        "updatedAt": "2026-12-21T02:08:21Z"
+      },
+      {
+        "kind": "pr",
+        "number": 229187,
+        "title": "fix: keep questions and keyboard selections in view",
+        "url": "https://github.com/openclaw/openclaw/pull/229187",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-20T22:25:25Z"
+        "updatedAt": "2026-12-21T02:08:17Z"
       },
       {
         "kind": "pr",
-        "number": 229022,
-        "title": "fix(release): preserve first-party types when trimming bundled development files",
-        "url": "https://github.com/openclaw/openclaw/pull/229022",
+        "number": 229185,
+        "title": "fix: show the first results after paging through Knowledge",
+        "url": "https://github.com/openclaw/openclaw/pull/229185",
         "state": "open",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-20T22:25:20Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-21T02:08:16Z"
       }
     ]
   }

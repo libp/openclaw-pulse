@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-22T01:27:52.477Z",
+  "generatedAt": "2026-12-22T08:57:03.222Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2587,18 +2587,18 @@
     },
     {
       "capturedOn": "2026-12-22",
-      "capturedAt": "2026-12-22T01:27:52.477Z",
-      "issueOpen": 6296,
-      "issueClosed": 65716,
-      "prOpen": 4462,
-      "prClosed": 150905,
-      "prMerged": 90582,
+      "capturedAt": "2026-12-22T08:57:03.222Z",
+      "issueOpen": 6319,
+      "issueClosed": 65770,
+      "prOpen": 3592,
+      "prClosed": 151965,
+      "prMerged": 90746,
       "workflowRuns": 40000,
-      "stars": 396578,
-      "forks": 83252,
+      "stars": 396595,
+      "forks": 83257,
       "subscribers": 1682,
-      "commits": 147319,
-      "contributors": 3971,
+      "commits": 147484,
+      "contributors": 3974,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3718,124 +3718,97 @@
     },
     {
       "capturedOn": "2026-12-22",
-      "stars": 396578,
-      "forks": 83252,
+      "stars": 396595,
+      "forks": 83257,
       "subscribers": 1682,
-      "commits": 147319,
-      "contributors": 3971
+      "commits": 147484,
+      "contributors": 3974
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 205487,
-        "title": "[Bug]: claude-cli agent turns never pass --thinking-display, so Opus 5.5 thinking is always empty even with /reasoning on",
-        "url": "https://github.com/openclaw/openclaw/issues/205487",
+        "number": 197616,
+        "title": "[Bug]: Control UI: changing thinking effort can permanently wedge the composer send queue",
+        "url": "https://github.com/openclaw/openclaw/issues/197616",
         "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2026-12-22T01:27:40Z"
+        "author": "visualsilxost-bot",
+        "updatedAt": "2026-12-22T08:56:40Z"
       },
       {
         "kind": "issue",
-        "number": 229950,
-        "title": "[Bug]: amazon-bedrock never sends reasoning effort to OpenAI GPT models, so thinking level is ignored",
-        "url": "https://github.com/openclaw/openclaw/issues/229950",
+        "number": 230223,
+        "title": "[Bug]: The terminal chat's \"press ctrl+c again to exit\" hint does not say the second press must come within one second or mention /exit; a slower press just repeats the hint",
+        "url": "https://github.com/openclaw/openclaw/issues/230223",
         "state": "open",
-        "author": "joncursi",
-        "updatedAt": "2026-12-22T01:25:34Z"
+        "author": "anmol0b",
+        "updatedAt": "2026-12-22T08:55:51Z"
       },
       {
         "kind": "issue",
-        "number": 203191,
-        "title": "[Bug]: iOS app dream diary (Traumtagebuch) text does not wrap or scroll horizontally, cutting off text",
-        "url": "https://github.com/openclaw/openclaw/issues/203191",
+        "number": 230221,
+        "title": "Cold storage starts a preparation child for every agent store every minute, even when almost nothing is eligible",
+        "url": "https://github.com/openclaw/openclaw/issues/230221",
         "state": "open",
-        "author": "bondskin",
-        "updatedAt": "2026-12-22T01:25:22Z"
-      },
-      {
-        "kind": "issue",
-        "number": 203240,
-        "title": "[Bug]: Editing a Markdown frontmatter key named null can delete the next field",
-        "url": "https://github.com/openclaw/openclaw/issues/203240",
-        "state": "open",
-        "author": "LinzeShi",
-        "updatedAt": "2026-12-22T01:24:59Z"
-      },
-      {
-        "kind": "issue",
-        "number": 203200,
-        "title": "Update failure: gateway-stop-unverified (2026.11.5)",
-        "url": "https://github.com/openclaw/openclaw/issues/203200",
-        "state": "open",
-        "author": "exmachina-thinkspace",
-        "updatedAt": "2026-12-22T01:24:57Z"
-      },
-      {
-        "kind": "issue",
-        "number": 203219,
-        "title": "Browser Talk returns 401 when an OAuth proxy rewrites Authorization",
-        "url": "https://github.com/openclaw/openclaw/issues/203219",
-        "state": "open",
-        "author": "eugene-harold-krabs",
-        "updatedAt": "2026-12-22T01:24:56Z"
+        "author": "dsdevq",
+        "updatedAt": "2026-12-22T08:55:11Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 229952,
-        "title": "fix(chat): show saved task updates without a misleading sign-in error",
-        "url": "https://github.com/openclaw/openclaw/pull/229952",
-        "state": "open",
-        "author": "Patrick-Erichsen",
-        "updatedAt": "2026-12-22T01:27:15Z"
+        "number": 230175,
+        "title": "improve: speed up verification of freshly created backups",
+        "url": "https://github.com/openclaw/openclaw/pull/230175",
+        "state": "closed",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-22T08:56:57Z"
       },
       {
         "kind": "pr",
-        "number": 229940,
-        "title": "fix(auto-reply): reuse staged sandbox reply media across turn normalizations",
-        "url": "https://github.com/openclaw/openclaw/pull/229940",
+        "number": 230222,
+        "title": "fix: keep Persistent replies going after a rate limit or dropped request",
+        "url": "https://github.com/openclaw/openclaw/pull/230222",
         "state": "open",
-        "author": "damianFelixPago",
-        "updatedAt": "2026-12-22T01:26:21Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-22T08:56:55Z"
       },
       {
         "kind": "pr",
-        "number": 213518,
-        "title": "fix: avoid waiting for a new database process when saving settings",
-        "url": "https://github.com/openclaw/openclaw/pull/213518",
+        "number": 222604,
+        "title": "fix: stage Matrix partial delivery plan reader",
+        "url": "https://github.com/openclaw/openclaw/pull/222604",
         "state": "open",
-        "author": "Leon-SK668",
-        "updatedAt": "2026-12-22T01:26:14Z"
+        "author": "PCTEJA",
+        "updatedAt": "2026-12-22T08:56:55Z"
       },
       {
         "kind": "pr",
-        "number": 227204,
-        "title": "fix(daemon): decode systemd escapes when reading ExecStart paths",
-        "url": "https://github.com/openclaw/openclaw/pull/227204",
+        "number": 230212,
+        "title": "fix(gateway): report when `gateway health --url` reaches a Gateway without credentials",
+        "url": "https://github.com/openclaw/openclaw/pull/230212",
         "state": "open",
         "author": "Alix-007",
-        "updatedAt": "2026-12-22T01:26:12Z"
+        "updatedAt": "2026-12-22T08:56:54Z"
       },
       {
         "kind": "pr",
-        "number": 219982,
-        "title": "fix: keep Control UI chat streaming responsive while following the end of a long reply",
-        "url": "https://github.com/openclaw/openclaw/pull/219982",
+        "number": 218007,
+        "title": "fix: reject webhook paths that resolve to the gateway root",
+        "url": "https://github.com/openclaw/openclaw/pull/218007",
         "state": "open",
-        "author": "Leon-SK668",
-        "updatedAt": "2026-12-22T01:26:09Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-22T08:56:54Z"
       },
       {
         "kind": "pr",
-        "number": 229910,
-        "title": "fix: include Gateway shutdown in tagged update downtime",
-        "url": "https://github.com/openclaw/openclaw/pull/229910",
-        "state": "closed",
-        "author": "tideclaw-bot",
-        "updatedAt": "2026-12-22T01:25:32Z"
+        "number": 209002,
+        "title": "feat: show an acknowledgment reaction on Feishu messages the bot accepts",
+        "url": "https://github.com/openclaw/openclaw/pull/209002",
+        "state": "open",
+        "author": "tempest2023",
+        "updatedAt": "2026-12-22T08:56:54Z"
       }
     ]
   }

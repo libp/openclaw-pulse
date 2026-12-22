@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-22T08:57:03.222Z",
+  "generatedAt": "2026-12-22T21:59:24.840Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2587,18 +2587,18 @@
     },
     {
       "capturedOn": "2026-12-22",
-      "capturedAt": "2026-12-22T08:57:03.222Z",
-      "issueOpen": 6319,
-      "issueClosed": 65770,
-      "prOpen": 3592,
-      "prClosed": 151965,
-      "prMerged": 90746,
+      "capturedAt": "2026-12-22T21:59:24.840Z",
+      "issueOpen": 6337,
+      "issueClosed": 65920,
+      "prOpen": 3548,
+      "prClosed": 152370,
+      "prMerged": 91085,
       "workflowRuns": 40000,
-      "stars": 396595,
-      "forks": 83257,
-      "subscribers": 1682,
-      "commits": 147484,
-      "contributors": 3974,
+      "stars": 396626,
+      "forks": 83255,
+      "subscribers": 1684,
+      "commits": 147822,
+      "contributors": 3977,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3718,97 +3718,124 @@
     },
     {
       "capturedOn": "2026-12-22",
-      "stars": 396595,
-      "forks": 83257,
-      "subscribers": 1682,
-      "commits": 147484,
-      "contributors": 3974
+      "stars": 396626,
+      "forks": 83255,
+      "subscribers": 1684,
+      "commits": 147822,
+      "contributors": 3977
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 197616,
-        "title": "[Bug]: Control UI: changing thinking effort can permanently wedge the composer send queue",
-        "url": "https://github.com/openclaw/openclaw/issues/197616",
+        "number": 230747,
+        "title": "[Feature]: sessions_search should skip automation/timer messages (or filter by who wrote it)",
+        "url": "https://github.com/openclaw/openclaw/issues/230747",
         "state": "open",
-        "author": "visualsilxost-bot",
-        "updatedAt": "2026-12-22T08:56:40Z"
+        "author": "DigitalGroceries",
+        "updatedAt": "2026-12-22T21:58:19Z"
       },
       {
         "kind": "issue",
-        "number": 230223,
-        "title": "[Bug]: The terminal chat's \"press ctrl+c again to exit\" hint does not say the second press must come within one second or mention /exit; a slower press just repeats the hint",
-        "url": "https://github.com/openclaw/openclaw/issues/230223",
+        "number": 230753,
+        "title": "Signal, WhatsApp and Matrix send paired users new codes and lose DMs when approval reads fail",
+        "url": "https://github.com/openclaw/openclaw/issues/230753",
         "state": "open",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-22T08:55:51Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-22T21:58:00Z"
       },
       {
         "kind": "issue",
-        "number": 230221,
-        "title": "Cold storage starts a preparation child for every agent store every minute, even when almost nothing is eligible",
-        "url": "https://github.com/openclaw/openclaw/issues/230221",
+        "number": 230732,
+        "title": "[Bug]: Node-only npm update preview promises a Gateway restart when there is no local Gateway",
+        "url": "https://github.com/openclaw/openclaw/issues/230732",
         "state": "open",
-        "author": "dsdevq",
-        "updatedAt": "2026-12-22T08:55:11Z"
+        "author": "DonnieFi",
+        "updatedAt": "2026-12-22T21:57:55Z"
+      },
+      {
+        "kind": "issue",
+        "number": 230735,
+        "title": "[Bug]: Control UI offers “Use new instructions” to admins who cannot authorize a Shared owner automation",
+        "url": "https://github.com/openclaw/openclaw/issues/230735",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-22T21:57:50Z"
+      },
+      {
+        "kind": "issue",
+        "number": 230741,
+        "title": "[Feature]: Option to stop email addresses becoming mailto: links in chat",
+        "url": "https://github.com/openclaw/openclaw/issues/230741",
+        "state": "open",
+        "author": "DigitalGroceries",
+        "updatedAt": "2026-12-22T21:57:34Z"
+      },
+      {
+        "kind": "issue",
+        "number": 172031,
+        "title": "[Bug]: Late modelPromptProjection invalidates custom context-engine admission after before_agent_run",
+        "url": "https://github.com/openclaw/openclaw/issues/172031",
+        "state": "closed",
+        "author": "letsc4",
+        "updatedAt": "2026-12-22T21:57:25Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 230175,
-        "title": "improve: speed up verification of freshly created backups",
-        "url": "https://github.com/openclaw/openclaw/pull/230175",
-        "state": "closed",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-22T08:56:57Z"
-      },
-      {
-        "kind": "pr",
-        "number": 230222,
-        "title": "fix: keep Persistent replies going after a rate limit or dropped request",
-        "url": "https://github.com/openclaw/openclaw/pull/230222",
+        "number": 230184,
+        "title": "improve: lean Gateways no longer keep a worker alive just to watch memory files",
+        "url": "https://github.com/openclaw/openclaw/pull/230184",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-22T08:56:55Z"
+        "author": "alexeysophia",
+        "updatedAt": "2026-12-22T21:59:15Z"
       },
       {
         "kind": "pr",
-        "number": 222604,
-        "title": "fix: stage Matrix partial delivery plan reader",
-        "url": "https://github.com/openclaw/openclaw/pull/222604",
+        "number": 230408,
+        "title": "fix: point model-setup recovery at real controls when no provider is connected",
+        "url": "https://github.com/openclaw/openclaw/pull/230408",
         "state": "open",
-        "author": "PCTEJA",
-        "updatedAt": "2026-12-22T08:56:55Z"
+        "author": "SunnyShu0925",
+        "updatedAt": "2026-12-22T21:59:06Z"
       },
       {
         "kind": "pr",
-        "number": 230212,
-        "title": "fix(gateway): report when `gateway health --url` reaches a Gateway without credentials",
-        "url": "https://github.com/openclaw/openclaw/pull/230212",
-        "state": "open",
-        "author": "Alix-007",
-        "updatedAt": "2026-12-22T08:56:54Z"
-      },
-      {
-        "kind": "pr",
-        "number": 218007,
-        "title": "fix: reject webhook paths that resolve to the gateway root",
-        "url": "https://github.com/openclaw/openclaw/pull/218007",
+        "number": 230756,
+        "title": "fix: stop promising a Gateway restart in node-only update previews",
+        "url": "https://github.com/openclaw/openclaw/pull/230756",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-22T08:56:54Z"
+        "updatedAt": "2026-12-22T21:59:03Z"
       },
       {
         "kind": "pr",
-        "number": 209002,
-        "title": "feat: show an acknowledgment reaction on Feishu messages the bot accepts",
-        "url": "https://github.com/openclaw/openclaw/pull/209002",
+        "number": 192285,
+        "title": "feat(ios): prototype device-local native chat text sizing",
+        "url": "https://github.com/openclaw/openclaw/pull/192285",
         "state": "open",
-        "author": "tempest2023",
-        "updatedAt": "2026-12-22T08:56:54Z"
+        "author": "brianmcguire",
+        "updatedAt": "2026-12-22T21:58:29Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209599,
+        "title": "fix: move to the fallback model when a Z.AI plan limit is hit, even without an error message",
+        "url": "https://github.com/openclaw/openclaw/pull/209599",
+        "state": "open",
+        "author": "vernmic",
+        "updatedAt": "2026-12-22T21:58:27Z"
+      },
+      {
+        "kind": "pr",
+        "number": 209600,
+        "title": "feat: let plugins tell which agent turns a durable context engine will commit",
+        "url": "https://github.com/openclaw/openclaw/pull/209600",
+        "state": "open",
+        "author": "vernmic",
+        "updatedAt": "2026-12-22T21:58:19Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-21T02:08:32.539Z",
+  "generatedAt": "2026-12-22T01:27:52.477Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2584,6 +2584,23 @@
       "contributors": 3958,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-22",
+      "capturedAt": "2026-12-22T01:27:52.477Z",
+      "issueOpen": 6296,
+      "issueClosed": 65716,
+      "prOpen": 4462,
+      "prClosed": 150905,
+      "prMerged": 90582,
+      "workflowRuns": 40000,
+      "stars": 396578,
+      "forks": 83252,
+      "subscribers": 1682,
+      "commits": 147319,
+      "contributors": 3971,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3698,74 +3715,127 @@
       "subscribers": 1684,
       "commits": 146869,
       "contributors": 3958
+    },
+    {
+      "capturedOn": "2026-12-22",
+      "stars": 396578,
+      "forks": 83252,
+      "subscribers": 1682,
+      "commits": 147319,
+      "contributors": 3971
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 229180,
-        "title": "[Bug]: Retained Browser sidebar E2E fails on initial empty open",
-        "url": "https://github.com/openclaw/openclaw/issues/229180",
+        "number": 205487,
+        "title": "[Bug]: claude-cli agent turns never pass --thinking-display, so Opus 5.5 thinking is always empty even with /reasoning on",
+        "url": "https://github.com/openclaw/openclaw/issues/205487",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-21T02:05:48Z"
+        "author": "kitiyeung",
+        "updatedAt": "2026-12-22T01:27:40Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229950,
+        "title": "[Bug]: amazon-bedrock never sends reasoning effort to OpenAI GPT models, so thinking level is ignored",
+        "url": "https://github.com/openclaw/openclaw/issues/229950",
+        "state": "open",
+        "author": "joncursi",
+        "updatedAt": "2026-12-22T01:25:34Z"
+      },
+      {
+        "kind": "issue",
+        "number": 203191,
+        "title": "[Bug]: iOS app dream diary (Traumtagebuch) text does not wrap or scroll horizontally, cutting off text",
+        "url": "https://github.com/openclaw/openclaw/issues/203191",
+        "state": "open",
+        "author": "bondskin",
+        "updatedAt": "2026-12-22T01:25:22Z"
+      },
+      {
+        "kind": "issue",
+        "number": 203240,
+        "title": "[Bug]: Editing a Markdown frontmatter key named null can delete the next field",
+        "url": "https://github.com/openclaw/openclaw/issues/203240",
+        "state": "open",
+        "author": "LinzeShi",
+        "updatedAt": "2026-12-22T01:24:59Z"
+      },
+      {
+        "kind": "issue",
+        "number": 203200,
+        "title": "Update failure: gateway-stop-unverified (2026.11.5)",
+        "url": "https://github.com/openclaw/openclaw/issues/203200",
+        "state": "open",
+        "author": "exmachina-thinkspace",
+        "updatedAt": "2026-12-22T01:24:57Z"
+      },
+      {
+        "kind": "issue",
+        "number": 203219,
+        "title": "Browser Talk returns 401 when an OAuth proxy rewrites Authorization",
+        "url": "https://github.com/openclaw/openclaw/issues/203219",
+        "state": "open",
+        "author": "eugene-harold-krabs",
+        "updatedAt": "2026-12-22T01:24:56Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 229186,
-        "title": "fix: keep chat recipients and webhook URLs separate in automation drafts",
-        "url": "https://github.com/openclaw/openclaw/pull/229186",
+        "number": 229952,
+        "title": "fix(chat): show saved task updates without a misleading sign-in error",
+        "url": "https://github.com/openclaw/openclaw/pull/229952",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-21T02:08:25Z"
+        "author": "Patrick-Erichsen",
+        "updatedAt": "2026-12-22T01:27:15Z"
       },
       {
         "kind": "pr",
-        "number": 229188,
-        "title": "refactor(agents): share sparse model fixtures in extra parameter tests",
-        "url": "https://github.com/openclaw/openclaw/pull/229188",
+        "number": 229940,
+        "title": "fix(auto-reply): reuse staged sandbox reply media across turn normalizations",
+        "url": "https://github.com/openclaw/openclaw/pull/229940",
         "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-12-21T02:08:23Z"
+        "author": "damianFelixPago",
+        "updatedAt": "2026-12-22T01:26:21Z"
       },
       {
         "kind": "pr",
-        "number": 229170,
-        "title": "fix(knowledge): show saved claims when browsing",
-        "url": "https://github.com/openclaw/openclaw/pull/229170",
+        "number": 213518,
+        "title": "fix: avoid waiting for a new database process when saving settings",
+        "url": "https://github.com/openclaw/openclaw/pull/213518",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-21T02:08:23Z"
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-22T01:26:14Z"
       },
       {
         "kind": "pr",
-        "number": 228982,
-        "title": "feat: set up or upgrade remote access from the Control UI without losing your address",
-        "url": "https://github.com/openclaw/openclaw/pull/228982",
+        "number": 227204,
+        "title": "fix(daemon): decode systemd escapes when reading ExecStart paths",
+        "url": "https://github.com/openclaw/openclaw/pull/227204",
         "state": "open",
-        "author": "jalehman",
-        "updatedAt": "2026-12-21T02:08:21Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-22T01:26:12Z"
       },
       {
         "kind": "pr",
-        "number": 229187,
-        "title": "fix: keep questions and keyboard selections in view",
-        "url": "https://github.com/openclaw/openclaw/pull/229187",
+        "number": 219982,
+        "title": "fix: keep Control UI chat streaming responsive while following the end of a long reply",
+        "url": "https://github.com/openclaw/openclaw/pull/219982",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-21T02:08:17Z"
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-22T01:26:09Z"
       },
       {
         "kind": "pr",
-        "number": 229185,
-        "title": "fix: show the first results after paging through Knowledge",
-        "url": "https://github.com/openclaw/openclaw/pull/229185",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-21T02:08:16Z"
+        "number": 229910,
+        "title": "fix: include Gateway shutdown in tagged update downtime",
+        "url": "https://github.com/openclaw/openclaw/pull/229910",
+        "state": "closed",
+        "author": "tideclaw-bot",
+        "updatedAt": "2026-12-22T01:25:32Z"
       }
     ]
   }

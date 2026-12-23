@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-22T21:59:24.840Z",
+  "generatedAt": "2026-12-23T02:24:01.589Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2601,6 +2601,23 @@
       "contributors": 3977,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-23",
+      "capturedAt": "2026-12-23T02:24:01.589Z",
+      "issueOpen": 6348,
+      "issueClosed": 65938,
+      "prOpen": 3570,
+      "prClosed": 152461,
+      "prMerged": 91168,
+      "workflowRuns": 40000,
+      "stars": 396635,
+      "forks": 83254,
+      "subscribers": 1684,
+      "commits": 147905,
+      "contributors": 3981,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3723,119 +3740,100 @@
       "subscribers": 1684,
       "commits": 147822,
       "contributors": 3977
+    },
+    {
+      "capturedOn": "2026-12-23",
+      "stars": 396635,
+      "forks": 83254,
+      "subscribers": 1684,
+      "commits": 147905,
+      "contributors": 3981
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 230747,
-        "title": "[Feature]: sessions_search should skip automation/timer messages (or filter by who wrote it)",
-        "url": "https://github.com/openclaw/openclaw/issues/230747",
+        "number": 230915,
+        "title": "[Bug]: `openclaw models auth paste-api-key --agent <new agent>` replaces the shared API key every agent uses, with no notice, while `models auth login --agent` saves a separate one; the docs say to \"sign in from that agent\"",
+        "url": "https://github.com/openclaw/openclaw/issues/230915",
         "state": "open",
-        "author": "DigitalGroceries",
-        "updatedAt": "2026-12-22T21:58:19Z"
+        "author": "anmol0b",
+        "updatedAt": "2026-12-23T02:23:51Z"
       },
       {
         "kind": "issue",
-        "number": 230753,
-        "title": "Signal, WhatsApp and Matrix send paired users new codes and lose DMs when approval reads fail",
-        "url": "https://github.com/openclaw/openclaw/issues/230753",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-22T21:58:00Z"
-      },
-      {
-        "kind": "issue",
-        "number": 230732,
-        "title": "[Bug]: Node-only npm update preview promises a Gateway restart when there is no local Gateway",
-        "url": "https://github.com/openclaw/openclaw/issues/230732",
-        "state": "open",
-        "author": "DonnieFi",
-        "updatedAt": "2026-12-22T21:57:55Z"
-      },
-      {
-        "kind": "issue",
-        "number": 230735,
-        "title": "[Bug]: Control UI offers “Use new instructions” to admins who cannot authorize a Shared owner automation",
-        "url": "https://github.com/openclaw/openclaw/issues/230735",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-22T21:57:50Z"
-      },
-      {
-        "kind": "issue",
-        "number": 230741,
-        "title": "[Feature]: Option to stop email addresses becoming mailto: links in chat",
-        "url": "https://github.com/openclaw/openclaw/issues/230741",
-        "state": "open",
-        "author": "DigitalGroceries",
-        "updatedAt": "2026-12-22T21:57:34Z"
-      },
-      {
-        "kind": "issue",
-        "number": 172031,
-        "title": "[Bug]: Late modelPromptProjection invalidates custom context-engine admission after before_agent_run",
-        "url": "https://github.com/openclaw/openclaw/issues/172031",
+        "number": 222633,
+        "title": "Stop loading unused panel data on every rapid Control UI chat switch",
+        "url": "https://github.com/openclaw/openclaw/issues/222633",
         "state": "closed",
-        "author": "letsc4",
-        "updatedAt": "2026-12-22T21:57:25Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-23T02:22:05Z"
+      },
+      {
+        "kind": "issue",
+        "number": 230906,
+        "title": "[Bug]: Local chat accepts /model with a provider that does not exist, then every message fails",
+        "url": "https://github.com/openclaw/openclaw/issues/230906",
+        "state": "open",
+        "author": "arturict",
+        "updatedAt": "2026-12-23T02:20:32Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 230184,
-        "title": "improve: lean Gateways no longer keep a worker alive just to watch memory files",
-        "url": "https://github.com/openclaw/openclaw/pull/230184",
+        "number": 230908,
+        "title": "fix: recover sent chat images after a temporary preview failure",
+        "url": "https://github.com/openclaw/openclaw/pull/230908",
         "state": "open",
-        "author": "alexeysophia",
-        "updatedAt": "2026-12-22T21:59:15Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-23T02:23:50Z"
       },
       {
         "kind": "pr",
-        "number": 230408,
-        "title": "fix: point model-setup recovery at real controls when no provider is connected",
-        "url": "https://github.com/openclaw/openclaw/pull/230408",
+        "number": 230903,
+        "title": "fix(ui): open Ask OpenClaw and plugin chats full width on narrow tablets",
+        "url": "https://github.com/openclaw/openclaw/pull/230903",
         "state": "open",
-        "author": "SunnyShu0925",
-        "updatedAt": "2026-12-22T21:59:06Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-23T02:23:46Z"
       },
       {
         "kind": "pr",
-        "number": 230756,
-        "title": "fix: stop promising a Gateway restart in node-only update previews",
-        "url": "https://github.com/openclaw/openclaw/pull/230756",
+        "number": 228787,
+        "title": "fix: clear the live context handoff when a backup model takes over",
+        "url": "https://github.com/openclaw/openclaw/pull/228787",
+        "state": "open",
+        "author": "vinny4820",
+        "updatedAt": "2026-12-23T02:23:43Z"
+      },
+      {
+        "kind": "pr",
+        "number": 230899,
+        "title": "fix: keep earlier chat messages available while history loads",
+        "url": "https://github.com/openclaw/openclaw/pull/230899",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-22T21:59:03Z"
+        "updatedAt": "2026-12-23T02:23:36Z"
       },
       {
         "kind": "pr",
-        "number": 192285,
-        "title": "feat(ios): prototype device-local native chat text sizing",
-        "url": "https://github.com/openclaw/openclaw/pull/192285",
+        "number": 230876,
+        "title": "fix: keep scheduled jobs and worker timings correct on Bun 1.5",
+        "url": "https://github.com/openclaw/openclaw/pull/230876",
         "state": "open",
-        "author": "brianmcguire",
-        "updatedAt": "2026-12-22T21:58:29Z"
+        "author": "steipete",
+        "updatedAt": "2026-12-23T02:23:56Z"
       },
       {
         "kind": "pr",
-        "number": 209599,
-        "title": "fix: move to the fallback model when a Z.AI plan limit is hit, even without an error message",
-        "url": "https://github.com/openclaw/openclaw/pull/209599",
+        "number": 230320,
+        "title": "fix(cli): show the Gateway start hint in status and probe output",
+        "url": "https://github.com/openclaw/openclaw/pull/230320",
         "state": "open",
-        "author": "vernmic",
-        "updatedAt": "2026-12-22T21:58:27Z"
-      },
-      {
-        "kind": "pr",
-        "number": 209600,
-        "title": "feat: let plugins tell which agent turns a durable context engine will commit",
-        "url": "https://github.com/openclaw/openclaw/pull/209600",
-        "state": "open",
-        "author": "vernmic",
-        "updatedAt": "2026-12-22T21:58:19Z"
+        "author": "shuisadev",
+        "updatedAt": "2026-12-23T02:23:29Z"
       }
     ]
   }

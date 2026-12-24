@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-24T11:30:16.559Z",
+  "generatedAt": "2026-12-24T23:28:18.640Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2621,18 +2621,18 @@
     },
     {
       "capturedOn": "2026-12-24",
-      "capturedAt": "2026-12-24T11:30:16.559Z",
-      "issueOpen": 6374,
-      "issueClosed": 66215,
-      "prOpen": 3588,
-      "prClosed": 153211,
-      "prMerged": 91755,
+      "capturedAt": "2026-12-24T23:28:18.640Z",
+      "issueOpen": 6411,
+      "issueClosed": 66282,
+      "prOpen": 3617,
+      "prClosed": 153434,
+      "prMerged": 91937,
       "workflowRuns": 40000,
-      "stars": 396705,
-      "forks": 83277,
+      "stars": 396748,
+      "forks": 83290,
       "subscribers": 1683,
-      "commits": 148492,
-      "contributors": 3996,
+      "commits": 148674,
+      "contributors": 4003,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3768,97 +3768,124 @@
     },
     {
       "capturedOn": "2026-12-24",
-      "stars": 396705,
-      "forks": 83277,
+      "stars": 396748,
+      "forks": 83290,
       "subscribers": 1683,
-      "commits": 148492,
-      "contributors": 3996
+      "commits": 148674,
+      "contributors": 4003
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 231988,
-        "title": "[Bug]: With `gateway.reload.mode: \"off\"`, `openclaw gateway restart` after a saved port change restarts the Gateway on the new port in 4 seconds, then waits 360 seconds on the old port and exits 1 with \"Gateway restart timed out\"",
-        "url": "https://github.com/openclaw/openclaw/issues/231988",
+        "number": 217525,
+        "title": "Chat Find stops matching a displayed session-link title after five minutes",
+        "url": "https://github.com/openclaw/openclaw/issues/217525",
         "state": "open",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-24T11:28:09Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-24T23:28:07Z"
       },
       {
         "kind": "issue",
-        "number": 231980,
-        "title": "[Bug]: `openclaw update` fails when the shell lacks the `gateway.auth.token` variable, but the prepared release still installs at the next Gateway restart, or the new channel stays saved",
-        "url": "https://github.com/openclaw/openclaw/issues/231980",
+        "number": 232345,
+        "title": "Dashboard recovery hints drop an explicit --profile default",
+        "url": "https://github.com/openclaw/openclaw/issues/232345",
         "state": "open",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-24T11:27:25Z"
+        "author": "wangmiao0668000666",
+        "updatedAt": "2026-12-24T23:27:49Z"
       },
       {
         "kind": "issue",
-        "number": 231983,
-        "title": "[Bug]: Antigravity and Claude CLI deliver replies but skip 73 turns in configured context-engine history",
-        "url": "https://github.com/openclaw/openclaw/issues/231983",
+        "number": 188795,
+        "title": "[Feature]: Reuse accepted repository checkpoint blobs between worker turns",
+        "url": "https://github.com/openclaw/openclaw/issues/188795",
         "state": "open",
-        "author": "Jackten",
-        "updatedAt": "2026-12-24T11:26:55Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-24T23:27:49Z"
+      },
+      {
+        "kind": "issue",
+        "number": 232336,
+        "title": "npm installs of main include duplicate OpenTelemetry copies and exceed the installed-entry budget",
+        "url": "https://github.com/openclaw/openclaw/issues/232336",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-24T23:27:35Z"
+      },
+      {
+        "kind": "issue",
+        "number": 232339,
+        "title": "[Bug]: Windows installer can say setup did not start after setup already ran",
+        "url": "https://github.com/openclaw/openclaw/issues/232339",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-24T23:27:11Z"
+      },
+      {
+        "kind": "issue",
+        "number": 232254,
+        "title": "[Feature]: Reduce PostgreSQL WAL from shared-state lease renewals",
+        "url": "https://github.com/openclaw/openclaw/issues/232254",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-24T23:25:21Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 230911,
-        "title": "fix: use only the selected web fetch fallback",
-        "url": "https://github.com/openclaw/openclaw/pull/230911",
+        "number": 232300,
+        "title": "fix: clean up old sandboxes that only hold OpenClaw's own Bun cache",
+        "url": "https://github.com/openclaw/openclaw/pull/232300",
         "state": "open",
-        "author": "Patrick-Erichsen",
-        "updatedAt": "2026-12-24T11:30:10Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-24T23:27:45Z"
       },
       {
         "kind": "pr",
-        "number": 231743,
-        "title": "fix(doctor): point to the config backup before suggesting gateway.mode edits",
-        "url": "https://github.com/openclaw/openclaw/pull/231743",
+        "number": 232131,
+        "title": "fix: stop commands an automation left running when you delete it",
+        "url": "https://github.com/openclaw/openclaw/pull/232131",
         "state": "open",
-        "author": "Satoshi-Kusumoto",
-        "updatedAt": "2026-12-24T11:29:58Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-24T23:27:39Z"
       },
       {
         "kind": "pr",
-        "number": 210441,
-        "title": "fix: stop a finished background command from sending the answer twice",
-        "url": "https://github.com/openclaw/openclaw/pull/210441",
+        "number": 232317,
+        "title": "fix(cli): honor --json for skills install",
+        "url": "https://github.com/openclaw/openclaw/pull/232317",
         "state": "open",
-        "author": "brandon-julio-t",
-        "updatedAt": "2026-12-24T11:29:41Z"
+        "author": "Alix-007",
+        "updatedAt": "2026-12-24T23:27:29Z"
       },
       {
         "kind": "pr",
-        "number": 231576,
-        "title": "feat(database): limit how many Doctor server recovery captures PostgreSQL keeps",
-        "url": "https://github.com/openclaw/openclaw/pull/231576",
+        "number": 231975,
+        "title": "fix: keep each profile on its own version when profiles share one npm install",
+        "url": "https://github.com/openclaw/openclaw/pull/231975",
         "state": "open",
-        "author": "etzelm",
-        "updatedAt": "2026-12-24T11:29:39Z"
+        "author": "masatohoshino",
+        "updatedAt": "2026-12-24T23:28:11Z"
       },
       {
         "kind": "pr",
-        "number": 230620,
-        "title": "fix(onboard): report setup success only after gateway applies saved config",
-        "url": "https://github.com/openclaw/openclaw/pull/230620",
+        "number": 231434,
+        "title": "fix: keep the Gateway running when you use a very long chat after a reset",
+        "url": "https://github.com/openclaw/openclaw/pull/231434",
         "state": "open",
-        "author": "shuisadev",
-        "updatedAt": "2026-12-24T11:29:38Z"
+        "author": "kitiyeung",
+        "updatedAt": "2026-12-24T23:27:11Z"
       },
       {
         "kind": "pr",
-        "number": 231984,
-        "title": "fix: keep Gateway work running after the computer wakes from sleep",
-        "url": "https://github.com/openclaw/openclaw/pull/231984",
+        "number": 232346,
+        "title": "fix(cli): keep the selected profile in dashboard recovery hints",
+        "url": "https://github.com/openclaw/openclaw/pull/232346",
         "state": "open",
-        "author": "cramangako",
-        "updatedAt": "2026-12-24T11:29:10Z"
+        "author": "wangmiao0668000666",
+        "updatedAt": "2026-12-24T23:26:45Z"
       }
     ]
   }

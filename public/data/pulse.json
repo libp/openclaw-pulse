@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-23T02:24:01.589Z",
+  "generatedAt": "2026-12-24T03:17:54.170Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2618,6 +2618,23 @@
       "contributors": 3981,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-24",
+      "capturedAt": "2026-12-24T03:17:54.170Z",
+      "issueOpen": 6356,
+      "issueClosed": 66159,
+      "prOpen": 3635,
+      "prClosed": 152975,
+      "prMerged": 91610,
+      "workflowRuns": 40000,
+      "stars": 396687,
+      "forks": 83279,
+      "subscribers": 1684,
+      "commits": 148347,
+      "contributors": 3995,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3748,92 +3765,109 @@
       "subscribers": 1684,
       "commits": 147905,
       "contributors": 3981
+    },
+    {
+      "capturedOn": "2026-12-24",
+      "stars": 396687,
+      "forks": 83279,
+      "subscribers": 1684,
+      "commits": 148347,
+      "contributors": 3995
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 230915,
-        "title": "[Bug]: `openclaw models auth paste-api-key --agent <new agent>` replaces the shared API key every agent uses, with no notice, while `models auth login --agent` saves a separate one; the docs say to \"sign in from that agent\"",
-        "url": "https://github.com/openclaw/openclaw/issues/230915",
+        "number": 206202,
+        "title": "browser: a denied or unresolvable subframe document request fails the whole interaction (withPageNavigationRequestGuard records iframe denials as action errors)",
+        "url": "https://github.com/openclaw/openclaw/issues/206202",
         "state": "open",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-23T02:23:51Z"
+        "author": "abacha",
+        "updatedAt": "2026-12-24T03:16:38Z"
       },
       {
         "kind": "issue",
-        "number": 222633,
-        "title": "Stop loading unused panel data on every rapid Control UI chat switch",
-        "url": "https://github.com/openclaw/openclaw/issues/222633",
+        "number": 231720,
+        "title": "[Bug]: Control UI freezes on iPhone when tapping the chat model picker before the list appears",
+        "url": "https://github.com/openclaw/openclaw/issues/231720",
+        "state": "open",
+        "author": "giangthb",
+        "updatedAt": "2026-12-24T03:16:31Z"
+      },
+      {
+        "kind": "issue",
+        "number": 231701,
+        "title": "Subagent follow-up checks can inspect a dead command from a previous case",
+        "url": "https://github.com/openclaw/openclaw/issues/231701",
         "state": "closed",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-23T02:22:05Z"
+        "updatedAt": "2026-12-24T03:16:07Z"
       },
       {
         "kind": "issue",
-        "number": 230906,
-        "title": "[Bug]: Local chat accepts /model with a provider that does not exist, then every message fails",
-        "url": "https://github.com/openclaw/openclaw/issues/230906",
+        "number": 231719,
+        "title": "[Feature]: Let long background commands survive a Gateway restart when the secret proxy is on",
+        "url": "https://github.com/openclaw/openclaw/issues/231719",
         "state": "open",
-        "author": "arturict",
-        "updatedAt": "2026-12-23T02:20:32Z"
+        "author": "stealthybear",
+        "updatedAt": "2026-12-24T03:16:03Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 230908,
-        "title": "fix: recover sent chat images after a temporary preview failure",
-        "url": "https://github.com/openclaw/openclaw/pull/230908",
+        "number": 231723,
+        "title": "chore(release): update appcast for 2026.12.19",
+        "url": "https://github.com/openclaw/openclaw/pull/231723",
+        "state": "open",
+        "author": "openclaw-macos-publisher[bot]",
+        "updatedAt": "2026-12-24T03:17:45Z"
+      },
+      {
+        "kind": "pr",
+        "number": 225967,
+        "title": "fix(agents): page oversized Scribe history within the JSON byte limit",
+        "url": "https://github.com/openclaw/openclaw/pull/225967",
+        "state": "open",
+        "author": "indra622",
+        "updatedAt": "2026-12-24T03:17:41Z"
+      },
+      {
+        "kind": "pr",
+        "number": 231725,
+        "title": "fix: let full uninstall finish workspace cleanup after a Linux CLI install",
+        "url": "https://github.com/openclaw/openclaw/pull/231725",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-23T02:23:50Z"
+        "updatedAt": "2026-12-24T03:17:35Z"
       },
       {
         "kind": "pr",
-        "number": 230903,
-        "title": "fix(ui): open Ask OpenClaw and plugin chats full width on narrow tablets",
-        "url": "https://github.com/openclaw/openclaw/pull/230903",
+        "number": 230927,
+        "title": "fix: show the install command when a configured channel's plugin is missing",
+        "url": "https://github.com/openclaw/openclaw/pull/230927",
+        "state": "open",
+        "author": "Satoshi-Kusumoto",
+        "updatedAt": "2026-12-24T03:17:35Z"
+      },
+      {
+        "kind": "pr",
+        "number": 231712,
+        "title": "fix: let paused agents finish their answers after a restart",
+        "url": "https://github.com/openclaw/openclaw/pull/231712",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-23T02:23:46Z"
+        "updatedAt": "2026-12-24T03:17:28Z"
       },
       {
         "kind": "pr",
-        "number": 228787,
-        "title": "fix: clear the live context handoff when a backup model takes over",
-        "url": "https://github.com/openclaw/openclaw/pull/228787",
+        "number": 231643,
+        "title": "improve(macos): clarify mouse and keyboard access in Permissions",
+        "url": "https://github.com/openclaw/openclaw/pull/231643",
         "state": "open",
-        "author": "vinny4820",
-        "updatedAt": "2026-12-23T02:23:43Z"
-      },
-      {
-        "kind": "pr",
-        "number": 230899,
-        "title": "fix: keep earlier chat messages available while history loads",
-        "url": "https://github.com/openclaw/openclaw/pull/230899",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-23T02:23:36Z"
-      },
-      {
-        "kind": "pr",
-        "number": 230876,
-        "title": "fix: keep scheduled jobs and worker timings correct on Bun 1.5",
-        "url": "https://github.com/openclaw/openclaw/pull/230876",
-        "state": "open",
-        "author": "steipete",
-        "updatedAt": "2026-12-23T02:23:56Z"
-      },
-      {
-        "kind": "pr",
-        "number": 230320,
-        "title": "fix(cli): show the Gateway start hint in status and probe output",
-        "url": "https://github.com/openclaw/openclaw/pull/230320",
-        "state": "open",
-        "author": "shuisadev",
-        "updatedAt": "2026-12-23T02:23:29Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-24T03:17:20Z"
       }
     ]
   }

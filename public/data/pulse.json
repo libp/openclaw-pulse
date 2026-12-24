@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-24T03:17:54.170Z",
+  "generatedAt": "2026-12-24T11:30:16.559Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2621,18 +2621,18 @@
     },
     {
       "capturedOn": "2026-12-24",
-      "capturedAt": "2026-12-24T03:17:54.170Z",
-      "issueOpen": 6356,
-      "issueClosed": 66159,
-      "prOpen": 3635,
-      "prClosed": 152975,
-      "prMerged": 91610,
+      "capturedAt": "2026-12-24T11:30:16.559Z",
+      "issueOpen": 6374,
+      "issueClosed": 66215,
+      "prOpen": 3588,
+      "prClosed": 153211,
+      "prMerged": 91755,
       "workflowRuns": 40000,
-      "stars": 396687,
-      "forks": 83279,
-      "subscribers": 1684,
-      "commits": 148347,
-      "contributors": 3995,
+      "stars": 396705,
+      "forks": 83277,
+      "subscribers": 1683,
+      "commits": 148492,
+      "contributors": 3996,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3768,106 +3768,97 @@
     },
     {
       "capturedOn": "2026-12-24",
-      "stars": 396687,
-      "forks": 83279,
-      "subscribers": 1684,
-      "commits": 148347,
-      "contributors": 3995
+      "stars": 396705,
+      "forks": 83277,
+      "subscribers": 1683,
+      "commits": 148492,
+      "contributors": 3996
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 206202,
-        "title": "browser: a denied or unresolvable subframe document request fails the whole interaction (withPageNavigationRequestGuard records iframe denials as action errors)",
-        "url": "https://github.com/openclaw/openclaw/issues/206202",
+        "number": 231988,
+        "title": "[Bug]: With `gateway.reload.mode: \"off\"`, `openclaw gateway restart` after a saved port change restarts the Gateway on the new port in 4 seconds, then waits 360 seconds on the old port and exits 1 with \"Gateway restart timed out\"",
+        "url": "https://github.com/openclaw/openclaw/issues/231988",
         "state": "open",
-        "author": "abacha",
-        "updatedAt": "2026-12-24T03:16:38Z"
+        "author": "anmol0b",
+        "updatedAt": "2026-12-24T11:28:09Z"
       },
       {
         "kind": "issue",
-        "number": 231720,
-        "title": "[Bug]: Control UI freezes on iPhone when tapping the chat model picker before the list appears",
-        "url": "https://github.com/openclaw/openclaw/issues/231720",
+        "number": 231980,
+        "title": "[Bug]: `openclaw update` fails when the shell lacks the `gateway.auth.token` variable, but the prepared release still installs at the next Gateway restart, or the new channel stays saved",
+        "url": "https://github.com/openclaw/openclaw/issues/231980",
         "state": "open",
-        "author": "giangthb",
-        "updatedAt": "2026-12-24T03:16:31Z"
+        "author": "anmol0b",
+        "updatedAt": "2026-12-24T11:27:25Z"
       },
       {
         "kind": "issue",
-        "number": 231701,
-        "title": "Subagent follow-up checks can inspect a dead command from a previous case",
-        "url": "https://github.com/openclaw/openclaw/issues/231701",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-24T03:16:07Z"
-      },
-      {
-        "kind": "issue",
-        "number": 231719,
-        "title": "[Feature]: Let long background commands survive a Gateway restart when the secret proxy is on",
-        "url": "https://github.com/openclaw/openclaw/issues/231719",
+        "number": 231983,
+        "title": "[Bug]: Antigravity and Claude CLI deliver replies but skip 73 turns in configured context-engine history",
+        "url": "https://github.com/openclaw/openclaw/issues/231983",
         "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-24T03:16:03Z"
+        "author": "Jackten",
+        "updatedAt": "2026-12-24T11:26:55Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 231723,
-        "title": "chore(release): update appcast for 2026.12.19",
-        "url": "https://github.com/openclaw/openclaw/pull/231723",
+        "number": 230911,
+        "title": "fix: use only the selected web fetch fallback",
+        "url": "https://github.com/openclaw/openclaw/pull/230911",
         "state": "open",
-        "author": "openclaw-macos-publisher[bot]",
-        "updatedAt": "2026-12-24T03:17:45Z"
+        "author": "Patrick-Erichsen",
+        "updatedAt": "2026-12-24T11:30:10Z"
       },
       {
         "kind": "pr",
-        "number": 225967,
-        "title": "fix(agents): page oversized Scribe history within the JSON byte limit",
-        "url": "https://github.com/openclaw/openclaw/pull/225967",
-        "state": "open",
-        "author": "indra622",
-        "updatedAt": "2026-12-24T03:17:41Z"
-      },
-      {
-        "kind": "pr",
-        "number": 231725,
-        "title": "fix: let full uninstall finish workspace cleanup after a Linux CLI install",
-        "url": "https://github.com/openclaw/openclaw/pull/231725",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T03:17:35Z"
-      },
-      {
-        "kind": "pr",
-        "number": 230927,
-        "title": "fix: show the install command when a configured channel's plugin is missing",
-        "url": "https://github.com/openclaw/openclaw/pull/230927",
+        "number": 231743,
+        "title": "fix(doctor): point to the config backup before suggesting gateway.mode edits",
+        "url": "https://github.com/openclaw/openclaw/pull/231743",
         "state": "open",
         "author": "Satoshi-Kusumoto",
-        "updatedAt": "2026-12-24T03:17:35Z"
+        "updatedAt": "2026-12-24T11:29:58Z"
       },
       {
         "kind": "pr",
-        "number": 231712,
-        "title": "fix: let paused agents finish their answers after a restart",
-        "url": "https://github.com/openclaw/openclaw/pull/231712",
+        "number": 210441,
+        "title": "fix: stop a finished background command from sending the answer twice",
+        "url": "https://github.com/openclaw/openclaw/pull/210441",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T03:17:28Z"
+        "author": "brandon-julio-t",
+        "updatedAt": "2026-12-24T11:29:41Z"
       },
       {
         "kind": "pr",
-        "number": 231643,
-        "title": "improve(macos): clarify mouse and keyboard access in Permissions",
-        "url": "https://github.com/openclaw/openclaw/pull/231643",
+        "number": 231576,
+        "title": "feat(database): limit how many Doctor server recovery captures PostgreSQL keeps",
+        "url": "https://github.com/openclaw/openclaw/pull/231576",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T03:17:20Z"
+        "author": "etzelm",
+        "updatedAt": "2026-12-24T11:29:39Z"
+      },
+      {
+        "kind": "pr",
+        "number": 230620,
+        "title": "fix(onboard): report setup success only after gateway applies saved config",
+        "url": "https://github.com/openclaw/openclaw/pull/230620",
+        "state": "open",
+        "author": "shuisadev",
+        "updatedAt": "2026-12-24T11:29:38Z"
+      },
+      {
+        "kind": "pr",
+        "number": 231984,
+        "title": "fix: keep Gateway work running after the computer wakes from sleep",
+        "url": "https://github.com/openclaw/openclaw/pull/231984",
+        "state": "open",
+        "author": "cramangako",
+        "updatedAt": "2026-12-24T11:29:10Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-25T13:50:28.836Z",
+  "generatedAt": "2026-12-25T19:51:23.363Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2638,17 +2638,17 @@
     },
     {
       "capturedOn": "2026-12-25",
-      "capturedAt": "2026-12-25T13:50:28.836Z",
-      "issueOpen": 6478,
-      "issueClosed": 66397,
-      "prOpen": 3681,
-      "prClosed": 153666,
-      "prMerged": 92114,
+      "capturedAt": "2026-12-25T19:51:23.363Z",
+      "issueOpen": 6511,
+      "issueClosed": 66420,
+      "prOpen": 3683,
+      "prClosed": 153784,
+      "prMerged": 92190,
       "workflowRuns": 40000,
-      "stars": 396782,
-      "forks": 83289,
-      "subscribers": 1683,
-      "commits": 148851,
+      "stars": 396798,
+      "forks": 83288,
+      "subscribers": 1684,
+      "commits": 148927,
       "contributors": 4007,
       "source": "github-actions",
       "approximateDate": false
@@ -3793,10 +3793,10 @@
     },
     {
       "capturedOn": "2026-12-25",
-      "stars": 396782,
-      "forks": 83289,
-      "subscribers": 1683,
-      "commits": 148851,
+      "stars": 396798,
+      "forks": 83288,
+      "subscribers": 1684,
+      "commits": 148927,
       "contributors": 4007
     }
   ],
@@ -3804,77 +3804,86 @@
     "issues": [
       {
         "kind": "issue",
-        "number": 232824,
-        "title": "[Bug]: Chat does not show people for an @ typed while reconnecting",
-        "url": "https://github.com/openclaw/openclaw/issues/232824",
+        "number": 232999,
+        "title": "[Bug]: Skill Workshop in the iPhone app keeps listing the main agent's skills after you choose another agent",
+        "url": "https://github.com/openclaw/openclaw/issues/232999",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-25T13:49:05Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-25T19:49:50Z"
       },
       {
         "kind": "issue",
-        "number": 232820,
-        "title": "[Feature]: Let a plugin that replaces the system prompt also leave out the Turn Environment fragment",
-        "url": "https://github.com/openclaw/openclaw/issues/232820",
+        "number": 232993,
+        "title": "Gateway reports no active work between a finished background command and its chat turn",
+        "url": "https://github.com/openclaw/openclaw/issues/232993",
         "state": "open",
-        "author": "PaGrom",
-        "updatedAt": "2026-12-25T13:49:00Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-25T19:48:58Z"
+      },
+      {
+        "kind": "issue",
+        "number": 232992,
+        "title": "[Bug]: Pressing Escape to close Details stops your running job",
+        "url": "https://github.com/openclaw/openclaw/issues/232992",
+        "state": "open",
+        "author": "stealthybear",
+        "updatedAt": "2026-12-25T19:48:55Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 232817,
-        "title": "fix(cli): say what a command is waiting for when the Gateway is slow",
-        "url": "https://github.com/openclaw/openclaw/pull/232817",
+        "number": 231475,
+        "title": "fix: keep each live Talk caption in place as it saves",
+        "url": "https://github.com/openclaw/openclaw/pull/231475",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-25T13:50:13Z"
+        "author": "joelagnel",
+        "updatedAt": "2026-12-25T19:51:10Z"
       },
       {
         "kind": "pr",
-        "number": 163801,
-        "title": "fix: gateway schema lookup omits referenced plugin settings",
-        "url": "https://github.com/openclaw/openclaw/pull/163801",
+        "number": 233000,
+        "title": "fix(ios): show the chosen agent's learned skills in Skill Workshop",
+        "url": "https://github.com/openclaw/openclaw/pull/233000",
         "state": "open",
-        "author": "Sedrak-Hovhannisyan",
-        "updatedAt": "2026-12-25T13:50:01Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-25T19:51:05Z"
       },
       {
         "kind": "pr",
-        "number": 232814,
-        "title": "improve: skip a Gateway check Doctor cannot use when no service is installed",
-        "url": "https://github.com/openclaw/openclaw/pull/232814",
+        "number": 230878,
+        "title": "docs: add OpenClaw 2026.12.21 full release notes",
+        "url": "https://github.com/openclaw/openclaw/pull/230878",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-25T13:49:58Z"
+        "author": "hannesrudolph",
+        "updatedAt": "2026-12-25T19:51:04Z"
       },
       {
         "kind": "pr",
-        "number": 166702,
-        "title": "fix(message): CLI agents' named-channel sends lose the current thread/topic",
-        "url": "https://github.com/openclaw/openclaw/pull/166702",
+        "number": 232994,
+        "title": "fix: deliver a finished command's result before a waiting restart begins",
+        "url": "https://github.com/openclaw/openclaw/pull/232994",
         "state": "open",
-        "author": "FtlC-ian",
-        "updatedAt": "2026-12-25T13:49:58Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-25T19:50:58Z"
       },
       {
         "kind": "pr",
-        "number": 232467,
-        "title": "fix: keep code blocks in lists intact when long replies are split",
-        "url": "https://github.com/openclaw/openclaw/pull/232467",
+        "number": 232617,
+        "title": "fix: leave empty Claude thinking steps out of chat history",
+        "url": "https://github.com/openclaw/openclaw/pull/232617",
         "state": "open",
-        "author": "Jivhesh",
-        "updatedAt": "2026-12-25T13:49:55Z"
+        "author": "stealthybear",
+        "updatedAt": "2026-12-25T19:50:54Z"
       },
       {
         "kind": "pr",
-        "number": 172572,
-        "title": "fix: decision_evaluate rejects choice and score questions on DeepSeek models",
-        "url": "https://github.com/openclaw/openclaw/pull/172572",
+        "number": 223925,
+        "title": "feat(msteams): choose the SharePoint folder for uploaded files",
+        "url": "https://github.com/openclaw/openclaw/pull/223925",
         "state": "open",
-        "author": "Sedrak-Hovhannisyan",
-        "updatedAt": "2026-12-25T13:49:46Z"
+        "author": "a-tokyo",
+        "updatedAt": "2026-12-25T19:50:54Z"
       }
     ]
   }

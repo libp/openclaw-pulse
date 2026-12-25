@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-24T23:28:18.640Z",
+  "generatedAt": "2026-12-25T13:50:28.836Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2635,6 +2635,23 @@
       "contributors": 4003,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-25",
+      "capturedAt": "2026-12-25T13:50:28.836Z",
+      "issueOpen": 6478,
+      "issueClosed": 66397,
+      "prOpen": 3681,
+      "prClosed": 153666,
+      "prMerged": 92114,
+      "workflowRuns": 40000,
+      "stars": 396782,
+      "forks": 83289,
+      "subscribers": 1683,
+      "commits": 148851,
+      "contributors": 4007,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3773,119 +3790,91 @@
       "subscribers": 1683,
       "commits": 148674,
       "contributors": 4003
+    },
+    {
+      "capturedOn": "2026-12-25",
+      "stars": 396782,
+      "forks": 83289,
+      "subscribers": 1683,
+      "commits": 148851,
+      "contributors": 4007
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 217525,
-        "title": "Chat Find stops matching a displayed session-link title after five minutes",
-        "url": "https://github.com/openclaw/openclaw/issues/217525",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T23:28:07Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232345,
-        "title": "Dashboard recovery hints drop an explicit --profile default",
-        "url": "https://github.com/openclaw/openclaw/issues/232345",
-        "state": "open",
-        "author": "wangmiao0668000666",
-        "updatedAt": "2026-12-24T23:27:49Z"
-      },
-      {
-        "kind": "issue",
-        "number": 188795,
-        "title": "[Feature]: Reuse accepted repository checkpoint blobs between worker turns",
-        "url": "https://github.com/openclaw/openclaw/issues/188795",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-24T23:27:49Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232336,
-        "title": "npm installs of main include duplicate OpenTelemetry copies and exceed the installed-entry budget",
-        "url": "https://github.com/openclaw/openclaw/issues/232336",
+        "number": 232824,
+        "title": "[Bug]: Chat does not show people for an @ typed while reconnecting",
+        "url": "https://github.com/openclaw/openclaw/issues/232824",
         "state": "open",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-24T23:27:35Z"
+        "updatedAt": "2026-12-25T13:49:05Z"
       },
       {
         "kind": "issue",
-        "number": 232339,
-        "title": "[Bug]: Windows installer can say setup did not start after setup already ran",
-        "url": "https://github.com/openclaw/openclaw/issues/232339",
+        "number": 232820,
+        "title": "[Feature]: Let a plugin that replaces the system prompt also leave out the Turn Environment fragment",
+        "url": "https://github.com/openclaw/openclaw/issues/232820",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-24T23:27:11Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232254,
-        "title": "[Feature]: Reduce PostgreSQL WAL from shared-state lease renewals",
-        "url": "https://github.com/openclaw/openclaw/issues/232254",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-24T23:25:21Z"
+        "author": "PaGrom",
+        "updatedAt": "2026-12-25T13:49:00Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 232300,
-        "title": "fix: clean up old sandboxes that only hold OpenClaw's own Bun cache",
-        "url": "https://github.com/openclaw/openclaw/pull/232300",
+        "number": 232817,
+        "title": "fix(cli): say what a command is waiting for when the Gateway is slow",
+        "url": "https://github.com/openclaw/openclaw/pull/232817",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T23:27:45Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-25T13:50:13Z"
       },
       {
         "kind": "pr",
-        "number": 232131,
-        "title": "fix: stop commands an automation left running when you delete it",
-        "url": "https://github.com/openclaw/openclaw/pull/232131",
+        "number": 163801,
+        "title": "fix: gateway schema lookup omits referenced plugin settings",
+        "url": "https://github.com/openclaw/openclaw/pull/163801",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-24T23:27:39Z"
+        "author": "Sedrak-Hovhannisyan",
+        "updatedAt": "2026-12-25T13:50:01Z"
       },
       {
         "kind": "pr",
-        "number": 232317,
-        "title": "fix(cli): honor --json for skills install",
-        "url": "https://github.com/openclaw/openclaw/pull/232317",
+        "number": 232814,
+        "title": "improve: skip a Gateway check Doctor cannot use when no service is installed",
+        "url": "https://github.com/openclaw/openclaw/pull/232814",
         "state": "open",
-        "author": "Alix-007",
-        "updatedAt": "2026-12-24T23:27:29Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-25T13:49:58Z"
       },
       {
         "kind": "pr",
-        "number": 231975,
-        "title": "fix: keep each profile on its own version when profiles share one npm install",
-        "url": "https://github.com/openclaw/openclaw/pull/231975",
+        "number": 166702,
+        "title": "fix(message): CLI agents' named-channel sends lose the current thread/topic",
+        "url": "https://github.com/openclaw/openclaw/pull/166702",
         "state": "open",
-        "author": "masatohoshino",
-        "updatedAt": "2026-12-24T23:28:11Z"
+        "author": "FtlC-ian",
+        "updatedAt": "2026-12-25T13:49:58Z"
       },
       {
         "kind": "pr",
-        "number": 231434,
-        "title": "fix: keep the Gateway running when you use a very long chat after a reset",
-        "url": "https://github.com/openclaw/openclaw/pull/231434",
+        "number": 232467,
+        "title": "fix: keep code blocks in lists intact when long replies are split",
+        "url": "https://github.com/openclaw/openclaw/pull/232467",
         "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2026-12-24T23:27:11Z"
+        "author": "Jivhesh",
+        "updatedAt": "2026-12-25T13:49:55Z"
       },
       {
         "kind": "pr",
-        "number": 232346,
-        "title": "fix(cli): keep the selected profile in dashboard recovery hints",
-        "url": "https://github.com/openclaw/openclaw/pull/232346",
+        "number": 172572,
+        "title": "fix: decision_evaluate rejects choice and score questions on DeepSeek models",
+        "url": "https://github.com/openclaw/openclaw/pull/172572",
         "state": "open",
-        "author": "wangmiao0668000666",
-        "updatedAt": "2026-12-24T23:26:45Z"
+        "author": "Sedrak-Hovhannisyan",
+        "updatedAt": "2026-12-25T13:49:46Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-25T19:51:23.363Z",
+  "generatedAt": "2026-12-26T13:07:56.897Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2652,6 +2652,23 @@
       "contributors": 4007,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-26",
+      "capturedAt": "2026-12-26T13:07:56.897Z",
+      "issueOpen": 6569,
+      "issueClosed": 66490,
+      "prOpen": 3749,
+      "prClosed": 154021,
+      "prMerged": 92369,
+      "workflowRuns": 40000,
+      "stars": 396838,
+      "forks": 83306,
+      "subscribers": 1684,
+      "commits": 149106,
+      "contributors": 4011,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3798,92 +3815,72 @@
       "subscribers": 1684,
       "commits": 148927,
       "contributors": 4007
+    },
+    {
+      "capturedOn": "2026-12-26",
+      "stars": 396838,
+      "forks": 83306,
+      "subscribers": 1684,
+      "commits": 149106,
+      "contributors": 4011
     }
   ],
   "activity": {
-    "issues": [
-      {
-        "kind": "issue",
-        "number": 232999,
-        "title": "[Bug]: Skill Workshop in the iPhone app keeps listing the main agent's skills after you choose another agent",
-        "url": "https://github.com/openclaw/openclaw/issues/232999",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-25T19:49:50Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232993,
-        "title": "Gateway reports no active work between a finished background command and its chat turn",
-        "url": "https://github.com/openclaw/openclaw/issues/232993",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-25T19:48:58Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232992,
-        "title": "[Bug]: Pressing Escape to close Details stops your running job",
-        "url": "https://github.com/openclaw/openclaw/issues/232992",
-        "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-25T19:48:55Z"
-      }
-    ],
+    "issues": [],
     "prs": [
       {
         "kind": "pr",
-        "number": 231475,
-        "title": "fix: keep each live Talk caption in place as it saves",
-        "url": "https://github.com/openclaw/openclaw/pull/231475",
-        "state": "open",
-        "author": "joelagnel",
-        "updatedAt": "2026-12-25T19:51:10Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233000,
-        "title": "fix(ios): show the chosen agent's learned skills in Skill Workshop",
-        "url": "https://github.com/openclaw/openclaw/pull/233000",
+        "number": 233410,
+        "title": "fix: keep freeing session disk space when cleanup hits a busy database log",
+        "url": "https://github.com/openclaw/openclaw/pull/233410",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-25T19:51:05Z"
+        "updatedAt": "2026-12-26T13:07:49Z"
       },
       {
         "kind": "pr",
-        "number": 230878,
-        "title": "docs: add OpenClaw 2026.12.21 full release notes",
-        "url": "https://github.com/openclaw/openclaw/pull/230878",
+        "number": 233413,
+        "title": "fix: keep a direct WebRTC Talk call quiet when Stop cancels its lookup",
+        "url": "https://github.com/openclaw/openclaw/pull/233413",
         "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-12-25T19:51:04Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-26T13:07:50Z"
       },
       {
         "kind": "pr",
-        "number": 232994,
-        "title": "fix: deliver a finished command's result before a waiting restart begins",
-        "url": "https://github.com/openclaw/openclaw/pull/232994",
+        "number": 178824,
+        "title": "feat(a2a): add source-authorized outbound task reads",
+        "url": "https://github.com/openclaw/openclaw/pull/178824",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-25T19:50:58Z"
+        "author": "dankarization",
+        "updatedAt": "2026-12-26T13:07:34Z"
       },
       {
         "kind": "pr",
-        "number": 232617,
-        "title": "fix: leave empty Claude thinking steps out of chat history",
-        "url": "https://github.com/openclaw/openclaw/pull/232617",
+        "number": 233430,
+        "title": "fix(android): use the whole effort dial for the available thinking levels",
+        "url": "https://github.com/openclaw/openclaw/pull/233430",
         "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-25T19:50:54Z"
+        "author": "zhangkom",
+        "updatedAt": "2026-12-26T13:07:30Z"
       },
       {
         "kind": "pr",
-        "number": 223925,
-        "title": "feat(msteams): choose the SharePoint folder for uploaded files",
-        "url": "https://github.com/openclaw/openclaw/pull/223925",
+        "number": 198216,
+        "title": "fix(config): preserve edits after external config reformatting",
+        "url": "https://github.com/openclaw/openclaw/pull/198216",
         "state": "open",
-        "author": "a-tokyo",
-        "updatedAt": "2026-12-25T19:50:54Z"
+        "author": "chelsealong",
+        "updatedAt": "2026-12-26T13:07:27Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233153,
+        "title": "improve: download less data when reopening a chat",
+        "url": "https://github.com/openclaw/openclaw/pull/233153",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-26T13:07:24Z"
       }
     ]
   }

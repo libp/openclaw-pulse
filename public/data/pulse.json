@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-26T13:07:56.897Z",
+  "generatedAt": "2026-12-26T21:52:29.459Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2655,18 +2655,18 @@
     },
     {
       "capturedOn": "2026-12-26",
-      "capturedAt": "2026-12-26T13:07:56.897Z",
-      "issueOpen": 6569,
-      "issueClosed": 66490,
-      "prOpen": 3749,
-      "prClosed": 154021,
-      "prMerged": 92369,
+      "capturedAt": "2026-12-26T21:52:29.459Z",
+      "issueOpen": 6576,
+      "issueClosed": 66557,
+      "prOpen": 3728,
+      "prClosed": 154218,
+      "prMerged": 92514,
       "workflowRuns": 40000,
-      "stars": 396838,
-      "forks": 83306,
-      "subscribers": 1684,
-      "commits": 149106,
-      "contributors": 4011,
+      "stars": 396872,
+      "forks": 83313,
+      "subscribers": 1683,
+      "commits": 149251,
+      "contributors": 4013,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3818,33 +3818,43 @@
     },
     {
       "capturedOn": "2026-12-26",
-      "stars": 396838,
-      "forks": 83306,
-      "subscribers": 1684,
-      "commits": 149106,
-      "contributors": 4011
+      "stars": 396872,
+      "forks": 83313,
+      "subscribers": 1683,
+      "commits": 149251,
+      "contributors": 4013
     }
   ],
   "activity": {
-    "issues": [],
+    "issues": [
+      {
+        "kind": "issue",
+        "number": 222981,
+        "title": "Keep the destination visible while dragging a whole sidebar group",
+        "url": "https://github.com/openclaw/openclaw/issues/222981",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-26T21:50:58Z"
+      }
+    ],
     "prs": [
       {
         "kind": "pr",
-        "number": 233410,
-        "title": "fix: keep freeing session disk space when cleanup hits a busy database log",
-        "url": "https://github.com/openclaw/openclaw/pull/233410",
+        "number": 233665,
+        "title": "chore: catch regressions in how Stop handles saving and delivered subagent results",
+        "url": "https://github.com/openclaw/openclaw/pull/233665",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-26T13:07:49Z"
+        "author": "VACInc",
+        "updatedAt": "2026-12-26T21:52:18Z"
       },
       {
         "kind": "pr",
-        "number": 233413,
-        "title": "fix: keep a direct WebRTC Talk call quiet when Stop cancels its lookup",
-        "url": "https://github.com/openclaw/openclaw/pull/233413",
+        "number": 230939,
+        "title": "fix: stop resending old progress notes when you message during a tool call",
+        "url": "https://github.com/openclaw/openclaw/pull/230939",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-26T13:07:50Z"
+        "author": "Bharani-o7",
+        "updatedAt": "2026-12-26T21:52:17Z"
       },
       {
         "kind": "pr",
@@ -3853,34 +3863,34 @@
         "url": "https://github.com/openclaw/openclaw/pull/178824",
         "state": "open",
         "author": "dankarization",
-        "updatedAt": "2026-12-26T13:07:34Z"
+        "updatedAt": "2026-12-26T21:52:16Z"
       },
       {
         "kind": "pr",
-        "number": 233430,
-        "title": "fix(android): use the whole effort dial for the available thinking levels",
-        "url": "https://github.com/openclaw/openclaw/pull/233430",
-        "state": "open",
-        "author": "zhangkom",
-        "updatedAt": "2026-12-26T13:07:30Z"
-      },
-      {
-        "kind": "pr",
-        "number": 198216,
-        "title": "fix(config): preserve edits after external config reformatting",
-        "url": "https://github.com/openclaw/openclaw/pull/198216",
-        "state": "open",
-        "author": "chelsealong",
-        "updatedAt": "2026-12-26T13:07:27Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233153,
-        "title": "improve: download less data when reopening a chat",
-        "url": "https://github.com/openclaw/openclaw/pull/233153",
+        "number": 233536,
+        "title": "fix(android): show when chat is waiting for subagents",
+        "url": "https://github.com/openclaw/openclaw/pull/233536",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-26T13:07:24Z"
+        "updatedAt": "2026-12-26T21:52:15Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233485,
+        "title": "feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile",
+        "url": "https://github.com/openclaw/openclaw/pull/233485",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-26T21:52:15Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233155,
+        "title": "improve: open chat on recent messages and prioritize Send replies",
+        "url": "https://github.com/openclaw/openclaw/pull/233155",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-26T21:52:12Z"
       }
     ]
   }

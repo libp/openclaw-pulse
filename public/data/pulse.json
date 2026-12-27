@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-26T21:52:29.459Z",
+  "generatedAt": "2026-12-27T08:51:33.233Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2669,6 +2669,23 @@
       "contributors": 4013,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-27",
+      "capturedAt": "2026-12-27T08:51:33.233Z",
+      "issueOpen": 6577,
+      "issueClosed": 66634,
+      "prOpen": 3722,
+      "prClosed": 154452,
+      "prMerged": 92702,
+      "workflowRuns": 40000,
+      "stars": 396903,
+      "forks": 83309,
+      "subscribers": 1684,
+      "commits": 149439,
+      "contributors": 4017,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3823,74 +3840,91 @@
       "subscribers": 1683,
       "commits": 149251,
       "contributors": 4013
+    },
+    {
+      "capturedOn": "2026-12-27",
+      "stars": 396903,
+      "forks": 83309,
+      "subscribers": 1684,
+      "commits": 149439,
+      "contributors": 4017
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 222981,
-        "title": "Keep the destination visible while dragging a whole sidebar group",
-        "url": "https://github.com/openclaw/openclaw/issues/222981",
+        "number": 232479,
+        "title": "[Bug]: MCP server that negotiates 2026-07-28 but omits resultType breaks all its tools; no per-server protocol pin",
+        "url": "https://github.com/openclaw/openclaw/issues/232479",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-26T21:50:58Z"
+        "author": "mansweetandsour",
+        "updatedAt": "2026-12-27T08:50:50Z"
+      },
+      {
+        "kind": "issue",
+        "number": 215485,
+        "title": "[Feature]: Let each stored secret be always injected or requested per exec call, and let a call name the ones it needs",
+        "url": "https://github.com/openclaw/openclaw/issues/215485",
+        "state": "open",
+        "author": "corvid-reads",
+        "updatedAt": "2026-12-27T08:50:47Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 233665,
-        "title": "chore: catch regressions in how Stop handles saving and delivered subagent results",
-        "url": "https://github.com/openclaw/openclaw/pull/233665",
+        "number": 233961,
+        "title": "fix(models): reject blank --provider in models auth list before loading state",
+        "url": "https://github.com/openclaw/openclaw/pull/233961",
         "state": "open",
-        "author": "VACInc",
-        "updatedAt": "2026-12-26T21:52:18Z"
+        "author": "wangmiao0668000666",
+        "updatedAt": "2026-12-27T08:51:24Z"
       },
       {
         "kind": "pr",
-        "number": 230939,
-        "title": "fix: stop resending old progress notes when you message during a tool call",
-        "url": "https://github.com/openclaw/openclaw/pull/230939",
-        "state": "open",
-        "author": "Bharani-o7",
-        "updatedAt": "2026-12-26T21:52:17Z"
+        "number": 233912,
+        "title": "refactor(usage): share setup for transcript refresh tests",
+        "url": "https://github.com/openclaw/openclaw/pull/233912",
+        "state": "closed",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-27T08:51:15Z"
       },
       {
         "kind": "pr",
-        "number": 178824,
-        "title": "feat(a2a): add source-authorized outbound task reads",
-        "url": "https://github.com/openclaw/openclaw/pull/178824",
+        "number": 233987,
+        "title": "fix: keep a node's saved proxy when reinstalling the service",
+        "url": "https://github.com/openclaw/openclaw/pull/233987",
         "state": "open",
-        "author": "dankarization",
-        "updatedAt": "2026-12-26T21:52:16Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-27T08:51:14Z"
       },
       {
         "kind": "pr",
-        "number": 233536,
-        "title": "fix(android): show when chat is waiting for subagents",
-        "url": "https://github.com/openclaw/openclaw/pull/233536",
+        "number": 194217,
+        "title": "fix: tell plugins when you stop a run, and only when it really stopped",
+        "url": "https://github.com/openclaw/openclaw/pull/194217",
+        "state": "open",
+        "author": "TheDoshus",
+        "updatedAt": "2026-12-27T08:51:10Z"
+      },
+      {
+        "kind": "pr",
+        "number": 231194,
+        "title": "fix: use the configured embedding model when --provider is set without --model",
+        "url": "https://github.com/openclaw/openclaw/pull/231194",
+        "state": "open",
+        "author": "he-yufeng",
+        "updatedAt": "2026-12-27T08:51:09Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233933,
+        "title": "improve: stop rescanning queued attachments on every Web Chat save",
+        "url": "https://github.com/openclaw/openclaw/pull/233933",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-26T21:52:15Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233485,
-        "title": "feat(ios): the agent's avatar melts into the Dynamic Island as you scroll its profile",
-        "url": "https://github.com/openclaw/openclaw/pull/233485",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-26T21:52:15Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233155,
-        "title": "improve: open chat on recent messages and prioritize Send replies",
-        "url": "https://github.com/openclaw/openclaw/pull/233155",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-26T21:52:12Z"
+        "updatedAt": "2026-12-27T08:51:05Z"
       }
     ]
   }

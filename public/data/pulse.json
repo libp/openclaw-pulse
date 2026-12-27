@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-27T08:51:33.233Z",
+  "generatedAt": "2026-12-27T20:41:47.845Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2672,18 +2672,18 @@
     },
     {
       "capturedOn": "2026-12-27",
-      "capturedAt": "2026-12-27T08:51:33.233Z",
-      "issueOpen": 6577,
-      "issueClosed": 66634,
-      "prOpen": 3722,
-      "prClosed": 154452,
-      "prMerged": 92702,
+      "capturedAt": "2026-12-27T20:41:47.845Z",
+      "issueOpen": 6595,
+      "issueClosed": 66676,
+      "prOpen": 3731,
+      "prClosed": 154636,
+      "prMerged": 92858,
       "workflowRuns": 40000,
-      "stars": 396903,
-      "forks": 83309,
-      "subscribers": 1684,
-      "commits": 149439,
-      "contributors": 4017,
+      "stars": 396923,
+      "forks": 83311,
+      "subscribers": 1685,
+      "commits": 149595,
+      "contributors": 4025,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3843,88 +3843,69 @@
     },
     {
       "capturedOn": "2026-12-27",
-      "stars": 396903,
-      "forks": 83309,
-      "subscribers": 1684,
-      "commits": 149439,
-      "contributors": 4017
+      "stars": 396923,
+      "forks": 83311,
+      "subscribers": 1685,
+      "commits": 149595,
+      "contributors": 4025
     }
   ],
   "activity": {
-    "issues": [
-      {
-        "kind": "issue",
-        "number": 232479,
-        "title": "[Bug]: MCP server that negotiates 2026-07-28 but omits resultType breaks all its tools; no per-server protocol pin",
-        "url": "https://github.com/openclaw/openclaw/issues/232479",
-        "state": "open",
-        "author": "mansweetandsour",
-        "updatedAt": "2026-12-27T08:50:50Z"
-      },
-      {
-        "kind": "issue",
-        "number": 215485,
-        "title": "[Feature]: Let each stored secret be always injected or requested per exec call, and let a call name the ones it needs",
-        "url": "https://github.com/openclaw/openclaw/issues/215485",
-        "state": "open",
-        "author": "corvid-reads",
-        "updatedAt": "2026-12-27T08:50:47Z"
-      }
-    ],
+    "issues": [],
     "prs": [
       {
         "kind": "pr",
-        "number": 233961,
-        "title": "fix(models): reject blank --provider in models auth list before loading state",
-        "url": "https://github.com/openclaw/openclaw/pull/233961",
-        "state": "open",
-        "author": "wangmiao0668000666",
-        "updatedAt": "2026-12-27T08:51:24Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233912,
-        "title": "refactor(usage): share setup for transcript refresh tests",
-        "url": "https://github.com/openclaw/openclaw/pull/233912",
-        "state": "closed",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-27T08:51:15Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233987,
-        "title": "fix: keep a node's saved proxy when reinstalling the service",
-        "url": "https://github.com/openclaw/openclaw/pull/233987",
+        "number": 234236,
+        "title": "fix: stop the watch re-sending every 10 s to a phone that never answers",
+        "url": "https://github.com/openclaw/openclaw/pull/234236",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-27T08:51:14Z"
+        "updatedAt": "2026-12-27T20:41:36Z"
       },
       {
         "kind": "pr",
-        "number": 194217,
-        "title": "fix: tell plugins when you stop a run, and only when it really stopped",
-        "url": "https://github.com/openclaw/openclaw/pull/194217",
+        "number": 233655,
+        "title": "fix(codex): authorize canonical copy sources",
+        "url": "https://github.com/openclaw/openclaw/pull/233655",
         "state": "open",
-        "author": "TheDoshus",
-        "updatedAt": "2026-12-27T08:51:10Z"
+        "author": "eleqtrizit",
+        "updatedAt": "2026-12-27T20:41:31Z"
       },
       {
         "kind": "pr",
-        "number": 231194,
-        "title": "fix: use the configured embedding model when --provider is set without --model",
-        "url": "https://github.com/openclaw/openclaw/pull/231194",
+        "number": 234241,
+        "title": "fix(diagnostics): keep chat names out of config errors in exports",
+        "url": "https://github.com/openclaw/openclaw/pull/234241",
         "state": "open",
-        "author": "he-yufeng",
-        "updatedAt": "2026-12-27T08:51:09Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-27T20:41:29Z"
       },
       {
         "kind": "pr",
-        "number": 233933,
-        "title": "improve: stop rescanning queued attachments on every Web Chat save",
-        "url": "https://github.com/openclaw/openclaw/pull/233933",
+        "number": 234230,
+        "title": "perf(auto-reply): skip span checks outside the current Markdown chunk",
+        "url": "https://github.com/openclaw/openclaw/pull/234230",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-27T08:51:05Z"
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-27T20:41:29Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234114,
+        "title": "fix: keep npx node updates from restarting the Gateway",
+        "url": "https://github.com/openclaw/openclaw/pull/234114",
+        "state": "closed",
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-27T20:40:51Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233914,
+        "title": "feat: sign in to saved SSH machines with a password or private key",
+        "url": "https://github.com/openclaw/openclaw/pull/233914",
+        "state": "open",
+        "author": "VACInc",
+        "updatedAt": "2026-12-27T20:39:25Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-28T01:08:01.132Z",
+  "generatedAt": "2026-12-28T08:09:26.683Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2689,18 +2689,18 @@
     },
     {
       "capturedOn": "2026-12-28",
-      "capturedAt": "2026-12-28T01:08:01.132Z",
-      "issueOpen": 6563,
-      "issueClosed": 66741,
-      "prOpen": 3745,
-      "prClosed": 154710,
-      "prMerged": 92917,
+      "capturedAt": "2026-12-28T08:09:26.683Z",
+      "issueOpen": 6544,
+      "issueClosed": 66838,
+      "prOpen": 3748,
+      "prClosed": 154840,
+      "prMerged": 93018,
       "workflowRuns": 40000,
-      "stars": 396932,
-      "forks": 83314,
+      "stars": 396948,
+      "forks": 83311,
       "subscribers": 1685,
-      "commits": 149654,
-      "contributors": 4025,
+      "commits": 149755,
+      "contributors": 4026,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3868,88 +3868,97 @@
     },
     {
       "capturedOn": "2026-12-28",
-      "stars": 396932,
-      "forks": 83314,
+      "stars": 396948,
+      "forks": 83311,
       "subscribers": 1685,
-      "commits": 149654,
-      "contributors": 4025
+      "commits": 149755,
+      "contributors": 4026
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 234358,
-        "title": "Shared WebChat quotes the last speaker on unrelated background updates",
-        "url": "https://github.com/openclaw/openclaw/issues/234358",
+        "number": 234573,
+        "title": "[Bug]: Desktop viewer shows no mouse cursor when controlling a macOS host via Screen Sharing",
+        "url": "https://github.com/openclaw/openclaw/issues/234573",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-28T01:07:34Z"
+        "author": "isai129",
+        "updatedAt": "2026-12-28T08:09:08Z"
       },
       {
         "kind": "issue",
-        "number": 234355,
-        "title": "Channel messages waiting behind a busy turn can disappear from pending inputs",
-        "url": "https://github.com/openclaw/openclaw/issues/234355",
+        "number": 234567,
+        "title": "[Bug]: Config writes with multiple unsetPaths on the same array shift indices and delete surviving entries",
+        "url": "https://github.com/openclaw/openclaw/issues/234567",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-28T01:06:25Z"
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-28T08:08:34Z"
+      },
+      {
+        "kind": "issue",
+        "number": 234564,
+        "title": "[Feature]: Let Android users choose Quiet Hours start and end times",
+        "url": "https://github.com/openclaw/openclaw/issues/234564",
+        "state": "open",
+        "author": "finn-e",
+        "updatedAt": "2026-12-28T08:07:05Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 233914,
-        "title": "feat: sign in to saved SSH machines with a password or private key",
-        "url": "https://github.com/openclaw/openclaw/pull/233914",
+        "number": 224159,
+        "title": "fix: report the create_issue body limit instead of a pullRequestUrl error",
+        "url": "https://github.com/openclaw/openclaw/pull/224159",
         "state": "open",
-        "author": "VACInc",
-        "updatedAt": "2026-12-28T01:07:51Z"
+        "author": "lhy-dcf",
+        "updatedAt": "2026-12-28T08:09:18Z"
       },
       {
         "kind": "pr",
-        "number": 234298,
-        "title": "fix: keep config error repair commands on the selected profile or container",
-        "url": "https://github.com/openclaw/openclaw/pull/234298",
-        "state": "open",
-        "author": "VACInc",
-        "updatedAt": "2026-12-28T01:07:43Z"
-      },
-      {
-        "kind": "pr",
-        "number": 198829,
-        "title": "improve(telegram): partially reuse auto-local voice transcription across accounts",
-        "url": "https://github.com/openclaw/openclaw/pull/198829",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-28T01:07:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234308,
-        "title": "fix(ui): open a new chat with /new during history refresh",
-        "url": "https://github.com/openclaw/openclaw/pull/234308",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-28T01:07:28Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233632,
-        "title": "improve: keep chat messages above the message box until the agent reads them",
-        "url": "https://github.com/openclaw/openclaw/pull/233632",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-28T01:07:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234362,
-        "title": "fix: renew automation tools without signing in to unrelated apps",
-        "url": "https://github.com/openclaw/openclaw/pull/234362",
+        "number": 234572,
+        "title": "refactor(ci): prepare Testbox command directories without Python",
+        "url": "https://github.com/openclaw/openclaw/pull/234572",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-28T01:07:08Z"
+        "updatedAt": "2026-12-28T08:09:05Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234548,
+        "title": "docs: clarify when a model picked in chat can fall back to another provider",
+        "url": "https://github.com/openclaw/openclaw/pull/234548",
+        "state": "open",
+        "author": "sahilsatralkar",
+        "updatedAt": "2026-12-28T08:08:19Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234571,
+        "title": "feat(sandbox): run standalone Node skills in the default image",
+        "url": "https://github.com/openclaw/openclaw/pull/234571",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-28T08:08:10Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233652,
+        "title": "fix(codex): enforce sandbox read policy on directory listings",
+        "url": "https://github.com/openclaw/openclaw/pull/233652",
+        "state": "open",
+        "author": "eleqtrizit",
+        "updatedAt": "2026-12-28T08:08:07Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234554,
+        "title": "fix(models): show when an agent overrides the global model",
+        "url": "https://github.com/openclaw/openclaw/pull/234554",
+        "state": "open",
+        "author": "sahilsatralkar",
+        "updatedAt": "2026-12-28T08:07:45Z"
       }
     ]
   }

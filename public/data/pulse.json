@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-27T20:41:47.845Z",
+  "generatedAt": "2026-12-28T01:08:01.132Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2686,6 +2686,23 @@
       "contributors": 4025,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-28",
+      "capturedAt": "2026-12-28T01:08:01.132Z",
+      "issueOpen": 6563,
+      "issueClosed": 66741,
+      "prOpen": 3745,
+      "prClosed": 154710,
+      "prMerged": 92917,
+      "workflowRuns": 40000,
+      "stars": 396932,
+      "forks": 83314,
+      "subscribers": 1685,
+      "commits": 149654,
+      "contributors": 4025,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3848,56 +3865,38 @@
       "subscribers": 1685,
       "commits": 149595,
       "contributors": 4025
+    },
+    {
+      "capturedOn": "2026-12-28",
+      "stars": 396932,
+      "forks": 83314,
+      "subscribers": 1685,
+      "commits": 149654,
+      "contributors": 4025
     }
   ],
   "activity": {
-    "issues": [],
+    "issues": [
+      {
+        "kind": "issue",
+        "number": 234358,
+        "title": "Shared WebChat quotes the last speaker on unrelated background updates",
+        "url": "https://github.com/openclaw/openclaw/issues/234358",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-28T01:07:34Z"
+      },
+      {
+        "kind": "issue",
+        "number": 234355,
+        "title": "Channel messages waiting behind a busy turn can disappear from pending inputs",
+        "url": "https://github.com/openclaw/openclaw/issues/234355",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-28T01:06:25Z"
+      }
+    ],
     "prs": [
-      {
-        "kind": "pr",
-        "number": 234236,
-        "title": "fix: stop the watch re-sending every 10 s to a phone that never answers",
-        "url": "https://github.com/openclaw/openclaw/pull/234236",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-27T20:41:36Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233655,
-        "title": "fix(codex): authorize canonical copy sources",
-        "url": "https://github.com/openclaw/openclaw/pull/233655",
-        "state": "open",
-        "author": "eleqtrizit",
-        "updatedAt": "2026-12-27T20:41:31Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234241,
-        "title": "fix(diagnostics): keep chat names out of config errors in exports",
-        "url": "https://github.com/openclaw/openclaw/pull/234241",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-27T20:41:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234230,
-        "title": "perf(auto-reply): skip span checks outside the current Markdown chunk",
-        "url": "https://github.com/openclaw/openclaw/pull/234230",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-27T20:41:29Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234114,
-        "title": "fix: keep npx node updates from restarting the Gateway",
-        "url": "https://github.com/openclaw/openclaw/pull/234114",
-        "state": "closed",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-27T20:40:51Z"
-      },
       {
         "kind": "pr",
         "number": 233914,
@@ -3905,7 +3904,52 @@
         "url": "https://github.com/openclaw/openclaw/pull/233914",
         "state": "open",
         "author": "VACInc",
-        "updatedAt": "2026-12-27T20:39:25Z"
+        "updatedAt": "2026-12-28T01:07:51Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234298,
+        "title": "fix: keep config error repair commands on the selected profile or container",
+        "url": "https://github.com/openclaw/openclaw/pull/234298",
+        "state": "open",
+        "author": "VACInc",
+        "updatedAt": "2026-12-28T01:07:43Z"
+      },
+      {
+        "kind": "pr",
+        "number": 198829,
+        "title": "improve(telegram): partially reuse auto-local voice transcription across accounts",
+        "url": "https://github.com/openclaw/openclaw/pull/198829",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-28T01:07:29Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234308,
+        "title": "fix(ui): open a new chat with /new during history refresh",
+        "url": "https://github.com/openclaw/openclaw/pull/234308",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-28T01:07:28Z"
+      },
+      {
+        "kind": "pr",
+        "number": 233632,
+        "title": "improve: keep chat messages above the message box until the agent reads them",
+        "url": "https://github.com/openclaw/openclaw/pull/233632",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-28T01:07:11Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234362,
+        "title": "fix: renew automation tools without signing in to unrelated apps",
+        "url": "https://github.com/openclaw/openclaw/pull/234362",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-28T01:07:08Z"
       }
     ]
   }

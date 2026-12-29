@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-29T02:25:22.587Z",
+  "generatedAt": "2026-12-29T11:01:36.702Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2706,18 +2706,18 @@
     },
     {
       "capturedOn": "2026-12-29",
-      "capturedAt": "2026-12-29T02:25:22.587Z",
-      "issueOpen": 6444,
-      "issueClosed": 67096,
-      "prOpen": 3797,
-      "prClosed": 155255,
-      "prMerged": 93350,
+      "capturedAt": "2026-12-29T11:01:36.702Z",
+      "issueOpen": 6390,
+      "issueClosed": 67246,
+      "prOpen": 3825,
+      "prClosed": 155433,
+      "prMerged": 93561,
       "workflowRuns": 40000,
-      "stars": 396998,
-      "forks": 83299,
+      "stars": 397014,
+      "forks": 83298,
       "subscribers": 1687,
-      "commits": 150093,
-      "contributors": 4028,
+      "commits": 150304,
+      "contributors": 4035,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3893,88 +3893,79 @@
     },
     {
       "capturedOn": "2026-12-29",
-      "stars": 396998,
-      "forks": 83299,
+      "stars": 397014,
+      "forks": 83298,
       "subscribers": 1687,
-      "commits": 150093,
-      "contributors": 4028
+      "commits": 150304,
+      "contributors": 4035
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 235200,
-        "title": "Hidden subagent audit records lose the parent execution",
-        "url": "https://github.com/openclaw/openclaw/issues/235200",
+        "number": 235570,
+        "title": "[Bug]: Compact button can re-enable before context compaction finishes",
+        "url": "https://github.com/openclaw/openclaw/issues/235570",
         "state": "open",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-29T02:25:00Z"
-      },
-      {
-        "kind": "issue",
-        "number": 232544,
-        "title": "[Bug]: Docs pages tell readers to use their release's version of a page, but the site shows only main and links to no release version",
-        "url": "https://github.com/openclaw/openclaw/issues/232544",
-        "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2026-12-29T02:24:18Z"
+        "updatedAt": "2026-12-29T10:59:57Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 235149,
-        "title": "improve: avoid recompressing assets in Control UI browser tests",
-        "url": "https://github.com/openclaw/openclaw/pull/235149",
+        "number": 228672,
+        "title": "fix: restore selected sessions from the Archived toolbar",
+        "url": "https://github.com/openclaw/openclaw/pull/228672",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-29T02:25:13Z"
+        "author": "yusufyildiz34",
+        "updatedAt": "2026-12-29T11:01:28Z"
       },
       {
         "kind": "pr",
-        "number": 235060,
-        "title": "refactor(install): seal installer candidates without Python",
-        "url": "https://github.com/openclaw/openclaw/pull/235060",
+        "number": 234745,
+        "title": "feat: let operators cap how many subagents one task can launch",
+        "url": "https://github.com/openclaw/openclaw/pull/234745",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-29T02:25:11Z"
+        "author": "ooiuuii",
+        "updatedAt": "2026-12-29T11:01:20Z"
       },
       {
         "kind": "pr",
-        "number": 235194,
-        "title": "fix(line): keep the main bot's login when you add another bot",
-        "url": "https://github.com/openclaw/openclaw/pull/235194",
+        "number": 235514,
+        "title": "fix: show a thread-spawned ACP agent's first question in its thread",
+        "url": "https://github.com/openclaw/openclaw/pull/235514",
         "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2026-12-29T02:25:10Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-29T11:01:18Z"
       },
       {
         "kind": "pr",
-        "number": 235195,
-        "title": "fix: reconnect the Android app sooner when traffic moves to mobile data",
-        "url": "https://github.com/openclaw/openclaw/pull/235195",
+        "number": 235571,
+        "title": "fix: keep the full model ID when a catalog entry contains @",
+        "url": "https://github.com/openclaw/openclaw/pull/235571",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-29T02:24:51Z"
+        "author": "zhangkom",
+        "updatedAt": "2026-12-29T11:01:14Z"
       },
       {
         "kind": "pr",
-        "number": 234749,
-        "title": "fix(update): keep the selected profile in config failure recovery commands",
-        "url": "https://github.com/openclaw/openclaw/pull/234749",
+        "number": 235556,
+        "title": "improve: stop open Control UIs re-sending sidebar PR watches on every turn",
+        "url": "https://github.com/openclaw/openclaw/pull/235556",
         "state": "open",
-        "author": "SunnyShu0925",
-        "updatedAt": "2026-12-29T02:24:49Z"
+        "author": "daniel-lxs",
+        "updatedAt": "2026-12-29T11:01:14Z"
       },
       {
         "kind": "pr",
-        "number": 235158,
-        "title": "improve(pr): reuse existing review checkouts without dependency setup",
-        "url": "https://github.com/openclaw/openclaw/pull/235158",
+        "number": 235530,
+        "title": "fix: let openclaw gateway restart work on Linux systems without lsof",
+        "url": "https://github.com/openclaw/openclaw/pull/235530",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-29T02:24:48Z"
+        "author": "vinny4820",
+        "updatedAt": "2026-12-29T11:01:10Z"
       }
     ]
   }

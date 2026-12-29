@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-28T08:09:26.683Z",
+  "generatedAt": "2026-12-29T02:25:22.587Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2703,6 +2703,23 @@
       "contributors": 4026,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-29",
+      "capturedAt": "2026-12-29T02:25:22.587Z",
+      "issueOpen": 6444,
+      "issueClosed": 67096,
+      "prOpen": 3797,
+      "prClosed": 155255,
+      "prMerged": 93350,
+      "workflowRuns": 40000,
+      "stars": 396998,
+      "forks": 83299,
+      "subscribers": 1687,
+      "commits": 150093,
+      "contributors": 4028,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3873,92 +3890,91 @@
       "subscribers": 1685,
       "commits": 149755,
       "contributors": 4026
+    },
+    {
+      "capturedOn": "2026-12-29",
+      "stars": 396998,
+      "forks": 83299,
+      "subscribers": 1687,
+      "commits": 150093,
+      "contributors": 4028
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 234573,
-        "title": "[Bug]: Desktop viewer shows no mouse cursor when controlling a macOS host via Screen Sharing",
-        "url": "https://github.com/openclaw/openclaw/issues/234573",
+        "number": 235200,
+        "title": "Hidden subagent audit records lose the parent execution",
+        "url": "https://github.com/openclaw/openclaw/issues/235200",
         "state": "open",
-        "author": "isai129",
-        "updatedAt": "2026-12-28T08:09:08Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-29T02:25:00Z"
       },
       {
         "kind": "issue",
-        "number": 234567,
-        "title": "[Bug]: Config writes with multiple unsetPaths on the same array shift indices and delete surviving entries",
-        "url": "https://github.com/openclaw/openclaw/issues/234567",
+        "number": 232544,
+        "title": "[Bug]: Docs pages tell readers to use their release's version of a page, but the site shows only main and links to no release version",
+        "url": "https://github.com/openclaw/openclaw/issues/232544",
         "state": "open",
-        "author": "Leon-SK668",
-        "updatedAt": "2026-12-28T08:08:34Z"
-      },
-      {
-        "kind": "issue",
-        "number": 234564,
-        "title": "[Feature]: Let Android users choose Quiet Hours start and end times",
-        "url": "https://github.com/openclaw/openclaw/issues/234564",
-        "state": "open",
-        "author": "finn-e",
-        "updatedAt": "2026-12-28T08:07:05Z"
+        "author": "kitiyeung",
+        "updatedAt": "2026-12-29T02:24:18Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 224159,
-        "title": "fix: report the create_issue body limit instead of a pullRequestUrl error",
-        "url": "https://github.com/openclaw/openclaw/pull/224159",
+        "number": 235149,
+        "title": "improve: avoid recompressing assets in Control UI browser tests",
+        "url": "https://github.com/openclaw/openclaw/pull/235149",
         "state": "open",
-        "author": "lhy-dcf",
-        "updatedAt": "2026-12-28T08:09:18Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-29T02:25:13Z"
       },
       {
         "kind": "pr",
-        "number": 234572,
-        "title": "refactor(ci): prepare Testbox command directories without Python",
-        "url": "https://github.com/openclaw/openclaw/pull/234572",
+        "number": 235060,
+        "title": "refactor(install): seal installer candidates without Python",
+        "url": "https://github.com/openclaw/openclaw/pull/235060",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-28T08:09:05Z"
+        "updatedAt": "2026-12-29T02:25:11Z"
       },
       {
         "kind": "pr",
-        "number": 234548,
-        "title": "docs: clarify when a model picked in chat can fall back to another provider",
-        "url": "https://github.com/openclaw/openclaw/pull/234548",
+        "number": 235194,
+        "title": "fix(line): keep the main bot's login when you add another bot",
+        "url": "https://github.com/openclaw/openclaw/pull/235194",
         "state": "open",
-        "author": "sahilsatralkar",
-        "updatedAt": "2026-12-28T08:08:19Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-29T02:25:10Z"
       },
       {
         "kind": "pr",
-        "number": 234571,
-        "title": "feat(sandbox): run standalone Node skills in the default image",
-        "url": "https://github.com/openclaw/openclaw/pull/234571",
+        "number": 235195,
+        "title": "fix: reconnect the Android app sooner when traffic moves to mobile data",
+        "url": "https://github.com/openclaw/openclaw/pull/235195",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-29T02:24:51Z"
+      },
+      {
+        "kind": "pr",
+        "number": 234749,
+        "title": "fix(update): keep the selected profile in config failure recovery commands",
+        "url": "https://github.com/openclaw/openclaw/pull/234749",
+        "state": "open",
+        "author": "SunnyShu0925",
+        "updatedAt": "2026-12-29T02:24:49Z"
+      },
+      {
+        "kind": "pr",
+        "number": 235158,
+        "title": "improve(pr): reuse existing review checkouts without dependency setup",
+        "url": "https://github.com/openclaw/openclaw/pull/235158",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-28T08:08:10Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233652,
-        "title": "fix(codex): enforce sandbox read policy on directory listings",
-        "url": "https://github.com/openclaw/openclaw/pull/233652",
-        "state": "open",
-        "author": "eleqtrizit",
-        "updatedAt": "2026-12-28T08:08:07Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234554,
-        "title": "fix(models): show when an agent overrides the global model",
-        "url": "https://github.com/openclaw/openclaw/pull/234554",
-        "state": "open",
-        "author": "sahilsatralkar",
-        "updatedAt": "2026-12-28T08:07:45Z"
+        "updatedAt": "2026-12-29T02:24:48Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-29T11:01:36.702Z",
+  "generatedAt": "2026-12-29T18:51:13.810Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2706,18 +2706,18 @@
     },
     {
       "capturedOn": "2026-12-29",
-      "capturedAt": "2026-12-29T11:01:36.702Z",
-      "issueOpen": 6390,
-      "issueClosed": 67246,
-      "prOpen": 3825,
-      "prClosed": 155433,
-      "prMerged": 93561,
+      "capturedAt": "2026-12-29T18:51:13.810Z",
+      "issueOpen": 6345,
+      "issueClosed": 67335,
+      "prOpen": 3815,
+      "prClosed": 155600,
+      "prMerged": 93704,
       "workflowRuns": 40000,
-      "stars": 397014,
-      "forks": 83298,
-      "subscribers": 1687,
-      "commits": 150304,
-      "contributors": 4035,
+      "stars": 397026,
+      "forks": 83301,
+      "subscribers": 1686,
+      "commits": 150448,
+      "contributors": 4039,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3893,79 +3893,124 @@
     },
     {
       "capturedOn": "2026-12-29",
-      "stars": 397014,
-      "forks": 83298,
-      "subscribers": 1687,
-      "commits": 150304,
-      "contributors": 4035
+      "stars": 397026,
+      "forks": 83301,
+      "subscribers": 1686,
+      "commits": 150448,
+      "contributors": 4039
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 235570,
-        "title": "[Bug]: Compact button can re-enable before context compaction finishes",
-        "url": "https://github.com/openclaw/openclaw/issues/235570",
+        "number": 229547,
+        "title": "[Docs Bug]: Update the documented heading for Settings validation rejections in 2026.12.16",
+        "url": "https://github.com/openclaw/openclaw/issues/229547",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-29T10:59:57Z"
+        "author": "yunligou711-commits",
+        "updatedAt": "2026-12-29T18:51:04Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229630,
+        "title": "[Bug]: macOS release app bundles the Codex CLI (+282 MiB download, +712 MiB installed) when packaged off the release tag commit",
+        "url": "https://github.com/openclaw/openclaw/issues/229630",
+        "state": "open",
+        "author": "angristan",
+        "updatedAt": "2026-12-29T18:51:03Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229691,
+        "title": "[Feature]: Let server-sent iOS pushes open a specific session (deep link for nodes push / push.test)",
+        "url": "https://github.com/openclaw/openclaw/issues/229691",
+        "state": "open",
+        "author": "kgarveynet",
+        "updatedAt": "2026-12-29T18:51:02Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229667,
+        "title": "[Bug]: Telegram Private DM Topics fail configured ACP bindings (`normalizeTelegramAcpConversationId` rejects positive chat IDs and `conversation-route.ts` strips `:topic:<id>`)",
+        "url": "https://github.com/openclaw/openclaw/issues/229667",
+        "state": "open",
+        "author": "Apartman36",
+        "updatedAt": "2026-12-29T18:51:06Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229617,
+        "title": "[Bug]: Quick start's foreground Gateway prints about 200 startup-phase log lines over the setup instructions, and internal log lines appear inside wizard and chat screens",
+        "url": "https://github.com/openclaw/openclaw/issues/229617",
+        "state": "open",
+        "author": "anmol0b",
+        "updatedAt": "2026-12-29T18:50:57Z"
+      },
+      {
+        "kind": "issue",
+        "number": 229680,
+        "title": "[Feature]: make the managed-worktree live cap a per-agent setting instead of one global number",
+        "url": "https://github.com/openclaw/openclaw/issues/229680",
+        "state": "open",
+        "author": "moguangyu5-design",
+        "updatedAt": "2026-12-29T18:50:54Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 228672,
-        "title": "fix: restore selected sessions from the Archived toolbar",
-        "url": "https://github.com/openclaw/openclaw/pull/228672",
-        "state": "open",
-        "author": "yusufyildiz34",
-        "updatedAt": "2026-12-29T11:01:28Z"
-      },
-      {
-        "kind": "pr",
-        "number": 234745,
-        "title": "feat: let operators cap how many subagents one task can launch",
-        "url": "https://github.com/openclaw/openclaw/pull/234745",
-        "state": "open",
-        "author": "ooiuuii",
-        "updatedAt": "2026-12-29T11:01:20Z"
-      },
-      {
-        "kind": "pr",
-        "number": 235514,
-        "title": "fix: show a thread-spawned ACP agent's first question in its thread",
-        "url": "https://github.com/openclaw/openclaw/pull/235514",
+        "number": 235770,
+        "title": "fix: send attached screenshots with /help questions in Web Chat",
+        "url": "https://github.com/openclaw/openclaw/pull/235770",
         "state": "open",
         "author": "daniel-lxs",
-        "updatedAt": "2026-12-29T11:01:18Z"
+        "updatedAt": "2026-12-29T18:51:03Z"
       },
       {
         "kind": "pr",
-        "number": 235571,
-        "title": "fix: keep the full model ID when a catalog entry contains @",
-        "url": "https://github.com/openclaw/openclaw/pull/235571",
+        "number": 235772,
+        "title": "feat: let Antigravity chats pause until a helper or command finishes",
+        "url": "https://github.com/openclaw/openclaw/pull/235772",
         "state": "open",
-        "author": "zhangkom",
-        "updatedAt": "2026-12-29T11:01:14Z"
+        "author": "stealthybear",
+        "updatedAt": "2026-12-29T18:50:59Z"
       },
       {
         "kind": "pr",
-        "number": 235556,
-        "title": "improve: stop open Control UIs re-sending sidebar PR watches on every turn",
-        "url": "https://github.com/openclaw/openclaw/pull/235556",
+        "number": 235784,
+        "title": "test: let the composer drop tests pass on macOS",
+        "url": "https://github.com/openclaw/openclaw/pull/235784",
         "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-29T11:01:14Z"
+        "author": "Glob111",
+        "updatedAt": "2026-12-29T18:51:07Z"
       },
       {
         "kind": "pr",
-        "number": 235530,
-        "title": "fix: let openclaw gateway restart work on Linux systems without lsof",
-        "url": "https://github.com/openclaw/openclaw/pull/235530",
+        "number": 235746,
+        "title": "refactor(plugins): simplify loader tests and write engine manifests once",
+        "url": "https://github.com/openclaw/openclaw/pull/235746",
         "state": "open",
-        "author": "vinny4820",
-        "updatedAt": "2026-12-29T11:01:10Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-29T18:50:38Z"
+      },
+      {
+        "kind": "pr",
+        "number": 235715,
+        "title": "fix(ios): keep earlier list items readable while later ones stream",
+        "url": "https://github.com/openclaw/openclaw/pull/235715",
+        "state": "open",
+        "author": "joshan-kana",
+        "updatedAt": "2026-12-29T18:50:33Z"
+      },
+      {
+        "kind": "pr",
+        "number": 235696,
+        "title": "fix: keep long chat replies rendered consistently across recovery",
+        "url": "https://github.com/openclaw/openclaw/pull/235696",
+        "state": "open",
+        "author": "joshan-kana",
+        "updatedAt": "2026-12-29T18:50:28Z"
       }
     ]
   }

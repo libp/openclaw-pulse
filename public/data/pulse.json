@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-29T18:51:13.810Z",
+  "generatedAt": "2026-12-31T02:44:57.525Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2720,6 +2720,23 @@
       "contributors": 4039,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2026-12-31",
+      "capturedAt": "2026-12-31T02:44:57.525Z",
+      "issueOpen": 6311,
+      "issueClosed": 67619,
+      "prOpen": 3788,
+      "prClosed": 156366,
+      "prMerged": 94355,
+      "workflowRuns": 40000,
+      "stars": 397151,
+      "forks": 83331,
+      "subscribers": 1685,
+      "commits": 151098,
+      "contributors": 4066,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3898,119 +3915,100 @@
       "subscribers": 1686,
       "commits": 150448,
       "contributors": 4039
+    },
+    {
+      "capturedOn": "2026-12-31",
+      "stars": 397151,
+      "forks": 83331,
+      "subscribers": 1685,
+      "commits": 151098,
+      "contributors": 4066
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 229547,
-        "title": "[Docs Bug]: Update the documented heading for Settings validation rejections in 2026.12.16",
-        "url": "https://github.com/openclaw/openclaw/issues/229547",
-        "state": "open",
-        "author": "yunligou711-commits",
-        "updatedAt": "2026-12-29T18:51:04Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229630,
-        "title": "[Bug]: macOS release app bundles the Codex CLI (+282 MiB download, +712 MiB installed) when packaged off the release tag commit",
-        "url": "https://github.com/openclaw/openclaw/issues/229630",
-        "state": "open",
+        "number": 228764,
+        "title": "[Bug]: Mistral GLM 5.3 aliases record zero estimated cost",
+        "url": "https://github.com/openclaw/openclaw/issues/228764",
+        "state": "closed",
         "author": "angristan",
-        "updatedAt": "2026-12-29T18:51:03Z"
+        "updatedAt": "2026-12-31T02:44:43Z"
       },
       {
         "kind": "issue",
-        "number": 229691,
-        "title": "[Feature]: Let server-sent iOS pushes open a specific session (deep link for nodes push / push.test)",
-        "url": "https://github.com/openclaw/openclaw/issues/229691",
+        "number": 236762,
+        "title": "[Bug]: A background command can wake the agent in a separate trace",
+        "url": "https://github.com/openclaw/openclaw/issues/236762",
         "state": "open",
-        "author": "kgarveynet",
-        "updatedAt": "2026-12-29T18:51:02Z"
+        "author": "roboclaw-bot",
+        "updatedAt": "2026-12-31T02:44:40Z"
       },
       {
         "kind": "issue",
-        "number": 229667,
-        "title": "[Bug]: Telegram Private DM Topics fail configured ACP bindings (`normalizeTelegramAcpConversationId` rejects positive chat IDs and `conversation-route.ts` strips `:topic:<id>`)",
-        "url": "https://github.com/openclaw/openclaw/issues/229667",
-        "state": "open",
-        "author": "Apartman36",
-        "updatedAt": "2026-12-29T18:51:06Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229617,
-        "title": "[Bug]: Quick start's foreground Gateway prints about 200 startup-phase log lines over the setup instructions, and internal log lines appear inside wizard and chat screens",
-        "url": "https://github.com/openclaw/openclaw/issues/229617",
-        "state": "open",
-        "author": "anmol0b",
-        "updatedAt": "2026-12-29T18:50:57Z"
-      },
-      {
-        "kind": "issue",
-        "number": 229680,
-        "title": "[Feature]: make the managed-worktree live cap a per-agent setting instead of one global number",
-        "url": "https://github.com/openclaw/openclaw/issues/229680",
-        "state": "open",
-        "author": "moguangyu5-design",
-        "updatedAt": "2026-12-29T18:50:54Z"
+        "number": 236746,
+        "title": "Exact-build CI for PR revisions times out during real-Gateway UI tests",
+        "url": "https://github.com/openclaw/openclaw/issues/236746",
+        "state": "closed",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-31T02:44:33Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 235770,
-        "title": "fix: send attached screenshots with /help questions in Web Chat",
-        "url": "https://github.com/openclaw/openclaw/pull/235770",
-        "state": "open",
-        "author": "daniel-lxs",
-        "updatedAt": "2026-12-29T18:51:03Z"
+        "number": 228767,
+        "title": "fix(mistral): estimate usage costs for GLM 5.3 aliases",
+        "url": "https://github.com/openclaw/openclaw/pull/228767",
+        "state": "closed",
+        "author": "angristan",
+        "updatedAt": "2026-12-31T02:44:47Z"
       },
       {
         "kind": "pr",
-        "number": 235772,
-        "title": "feat: let Antigravity chats pause until a helper or command finishes",
-        "url": "https://github.com/openclaw/openclaw/pull/235772",
+        "number": 236745,
+        "title": "fix(apple): send waiting messages within seconds after the signal returns",
+        "url": "https://github.com/openclaw/openclaw/pull/236745",
         "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-29T18:50:59Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-31T02:44:44Z"
       },
       {
         "kind": "pr",
-        "number": 235784,
-        "title": "test: let the composer drop tests pass on macOS",
-        "url": "https://github.com/openclaw/openclaw/pull/235784",
+        "number": 235020,
+        "title": "fix(gateway): preserve SQLite locks during chat link readability checks",
+        "url": "https://github.com/openclaw/openclaw/pull/235020",
         "state": "open",
-        "author": "Glob111",
-        "updatedAt": "2026-12-29T18:51:07Z"
+        "author": "eleqtrizit",
+        "updatedAt": "2026-12-31T02:44:41Z"
       },
       {
         "kind": "pr",
-        "number": 235746,
-        "title": "refactor(plugins): simplify loader tests and write engine manifests once",
-        "url": "https://github.com/openclaw/openclaw/pull/235746",
+        "number": 236753,
+        "title": "fix(ci): split real-Gateway tests for exact PR builds",
+        "url": "https://github.com/openclaw/openclaw/pull/236753",
+        "state": "closed",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-31T02:44:38Z"
+      },
+      {
+        "kind": "pr",
+        "number": 236023,
+        "title": "feat: recover a selected subagent from a verified checkpoint",
+        "url": "https://github.com/openclaw/openclaw/pull/236023",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2026-12-29T18:50:38Z"
+        "updatedAt": "2026-12-31T02:44:36Z"
       },
       {
         "kind": "pr",
-        "number": 235715,
-        "title": "fix(ios): keep earlier list items readable while later ones stream",
-        "url": "https://github.com/openclaw/openclaw/pull/235715",
+        "number": 227472,
+        "title": "fix: deliver web push notifications after an idle connection drops",
+        "url": "https://github.com/openclaw/openclaw/pull/227472",
         "state": "open",
-        "author": "joshan-kana",
-        "updatedAt": "2026-12-29T18:50:33Z"
-      },
-      {
-        "kind": "pr",
-        "number": 235696,
-        "title": "fix: keep long chat replies rendered consistently across recovery",
-        "url": "https://github.com/openclaw/openclaw/pull/235696",
-        "state": "open",
-        "author": "joshan-kana",
-        "updatedAt": "2026-12-29T18:50:28Z"
+        "author": "alexander-zolkin",
+        "updatedAt": "2026-12-31T02:44:30Z"
       }
     ]
   }

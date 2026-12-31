@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-31T02:44:57.525Z",
+  "generatedAt": "2026-12-31T10:59:08.202Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2723,18 +2723,18 @@
     },
     {
       "capturedOn": "2026-12-31",
-      "capturedAt": "2026-12-31T02:44:57.525Z",
-      "issueOpen": 6311,
-      "issueClosed": 67619,
-      "prOpen": 3788,
-      "prClosed": 156366,
-      "prMerged": 94355,
+      "capturedAt": "2026-12-31T10:59:08.202Z",
+      "issueOpen": 6279,
+      "issueClosed": 67767,
+      "prOpen": 3752,
+      "prClosed": 156684,
+      "prMerged": 94640,
       "workflowRuns": 40000,
-      "stars": 397151,
-      "forks": 83331,
+      "stars": 397185,
+      "forks": 83328,
       "subscribers": 1685,
-      "commits": 151098,
-      "contributors": 4066,
+      "commits": 151383,
+      "contributors": 4075,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3918,97 +3918,106 @@
     },
     {
       "capturedOn": "2026-12-31",
-      "stars": 397151,
-      "forks": 83331,
+      "stars": 397185,
+      "forks": 83328,
       "subscribers": 1685,
-      "commits": 151098,
-      "contributors": 4066
+      "commits": 151383,
+      "contributors": 4075
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 228764,
-        "title": "[Bug]: Mistral GLM 5.3 aliases record zero estimated cost",
-        "url": "https://github.com/openclaw/openclaw/issues/228764",
-        "state": "closed",
-        "author": "angristan",
-        "updatedAt": "2026-12-31T02:44:43Z"
-      },
-      {
-        "kind": "issue",
-        "number": 236762,
-        "title": "[Bug]: A background command can wake the agent in a separate trace",
-        "url": "https://github.com/openclaw/openclaw/issues/236762",
+        "number": 237164,
+        "title": "`normalizeCatalogRecords` accepts blocked prototype keys (`__proto__`, `prototype`, `constructor`)",
+        "url": "https://github.com/openclaw/openclaw/issues/237164",
         "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-31T02:44:40Z"
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-31T10:58:42Z"
       },
       {
         "kind": "issue",
-        "number": 236746,
-        "title": "Exact-build CI for PR revisions times out during real-Gateway UI tests",
-        "url": "https://github.com/openclaw/openclaw/issues/236746",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-31T02:44:33Z"
+        "number": 234535,
+        "title": "[Feature]: Link another session by typing # in the message box",
+        "url": "https://github.com/openclaw/openclaw/issues/234535",
+        "state": "open",
+        "author": "stealthybear",
+        "updatedAt": "2026-12-31T10:58:03Z"
+      },
+      {
+        "kind": "issue",
+        "number": 160863,
+        "title": "sessions --json: inputTokens stays frozen at last-run value on idle sessions, with no freshness marker — downstream pressure monitors false-flag idle sessions for hours",
+        "url": "https://github.com/openclaw/openclaw/issues/160863",
+        "state": "open",
+        "author": "gregb100",
+        "updatedAt": "2026-12-31T10:57:06Z"
+      },
+      {
+        "kind": "issue",
+        "number": 204214,
+        "title": "[Bug]: Gateway loses provider credentials after an auth snapshot publication conflict",
+        "url": "https://github.com/openclaw/openclaw/issues/204214",
+        "state": "open",
+        "author": "nikosml",
+        "updatedAt": "2026-12-31T10:56:55Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 228767,
-        "title": "fix(mistral): estimate usage costs for GLM 5.3 aliases",
-        "url": "https://github.com/openclaw/openclaw/pull/228767",
+        "number": 237166,
+        "title": "fix(ui): clarify latest run input excludes reported cache",
+        "url": "https://github.com/openclaw/openclaw/pull/237166",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-31T10:58:53Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237157,
+        "title": "chore(acpx): update the bundled v1 runtime to 0.28.0",
+        "url": "https://github.com/openclaw/openclaw/pull/237157",
+        "state": "open",
+        "author": "vincentkoc",
+        "updatedAt": "2026-12-31T10:58:34Z"
+      },
+      {
+        "kind": "pr",
+        "number": 235883,
+        "title": "fix(exec): recheck scripts during one-time approval of redirected commands",
+        "url": "https://github.com/openclaw/openclaw/pull/235883",
+        "state": "open",
+        "author": "joshavant",
+        "updatedAt": "2026-12-31T10:58:34Z"
+      },
+      {
+        "kind": "pr",
+        "number": 226676,
+        "title": "fix: keep dotenv values used by inline config references",
+        "url": "https://github.com/openclaw/openclaw/pull/226676",
+        "state": "open",
+        "author": "he-yufeng",
+        "updatedAt": "2026-12-31T10:58:17Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237103,
+        "title": "fix: say why the delivery of a message to another chat is unclear",
+        "url": "https://github.com/openclaw/openclaw/pull/237103",
         "state": "closed",
-        "author": "angristan",
-        "updatedAt": "2026-12-31T02:44:47Z"
+        "author": "obviyus",
+        "updatedAt": "2026-12-31T10:58:07Z"
       },
       {
         "kind": "pr",
-        "number": 236745,
-        "title": "fix(apple): send waiting messages within seconds after the signal returns",
-        "url": "https://github.com/openclaw/openclaw/pull/236745",
+        "number": 237165,
+        "title": "fix(models): skip blocked prototype keys in normalizeCatalogRecords",
+        "url": "https://github.com/openclaw/openclaw/pull/237165",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-31T02:44:44Z"
-      },
-      {
-        "kind": "pr",
-        "number": 235020,
-        "title": "fix(gateway): preserve SQLite locks during chat link readability checks",
-        "url": "https://github.com/openclaw/openclaw/pull/235020",
-        "state": "open",
-        "author": "eleqtrizit",
-        "updatedAt": "2026-12-31T02:44:41Z"
-      },
-      {
-        "kind": "pr",
-        "number": 236753,
-        "title": "fix(ci): split real-Gateway tests for exact PR builds",
-        "url": "https://github.com/openclaw/openclaw/pull/236753",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-31T02:44:38Z"
-      },
-      {
-        "kind": "pr",
-        "number": 236023,
-        "title": "feat: recover a selected subagent from a verified checkpoint",
-        "url": "https://github.com/openclaw/openclaw/pull/236023",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2026-12-31T02:44:36Z"
-      },
-      {
-        "kind": "pr",
-        "number": 227472,
-        "title": "fix: deliver web push notifications after an idle connection drops",
-        "url": "https://github.com/openclaw/openclaw/pull/227472",
-        "state": "open",
-        "author": "alexander-zolkin",
-        "updatedAt": "2026-12-31T02:44:30Z"
+        "author": "Leon-SK668",
+        "updatedAt": "2026-12-31T10:57:40Z"
       }
     ]
   }

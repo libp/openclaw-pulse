@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-31T10:59:08.202Z",
+  "generatedAt": "2026-12-31T18:48:12.661Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2723,18 +2723,18 @@
     },
     {
       "capturedOn": "2026-12-31",
-      "capturedAt": "2026-12-31T10:59:08.202Z",
-      "issueOpen": 6279,
-      "issueClosed": 67767,
-      "prOpen": 3752,
-      "prClosed": 156684,
-      "prMerged": 94640,
+      "capturedAt": "2026-12-31T18:48:12.661Z",
+      "issueOpen": 6417,
+      "issueClosed": 67867,
+      "prOpen": 3882,
+      "prClosed": 156965,
+      "prMerged": 94858,
       "workflowRuns": 40000,
-      "stars": 397185,
-      "forks": 83328,
+      "stars": 397198,
+      "forks": 83345,
       "subscribers": 1685,
-      "commits": 151383,
-      "contributors": 4075,
+      "commits": 151600,
+      "contributors": 4087,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3918,106 +3918,97 @@
     },
     {
       "capturedOn": "2026-12-31",
-      "stars": 397185,
-      "forks": 83328,
+      "stars": 397198,
+      "forks": 83345,
       "subscribers": 1685,
-      "commits": 151383,
-      "contributors": 4075
+      "commits": 151600,
+      "contributors": 4087
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 237164,
-        "title": "`normalizeCatalogRecords` accepts blocked prototype keys (`__proto__`, `prototype`, `constructor`)",
-        "url": "https://github.com/openclaw/openclaw/issues/237164",
+        "number": 236340,
+        "title": "[Feature]: Workboard: per-board read/write permissions for personal and shared Cards boards",
+        "url": "https://github.com/openclaw/openclaw/issues/236340",
         "state": "open",
-        "author": "Leon-SK668",
-        "updatedAt": "2026-12-31T10:58:42Z"
+        "author": "berot3",
+        "updatedAt": "2026-12-31T18:47:36Z"
       },
       {
         "kind": "issue",
-        "number": 234535,
-        "title": "[Feature]: Link another session by typing # in the message box",
-        "url": "https://github.com/openclaw/openclaw/issues/234535",
+        "number": 237731,
+        "title": "[Bug]: Opening a new session downloads more JavaScript than the Control UI limit allows",
+        "url": "https://github.com/openclaw/openclaw/issues/237731",
         "state": "open",
-        "author": "stealthybear",
-        "updatedAt": "2026-12-31T10:58:03Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2026-12-31T18:47:13Z"
       },
       {
         "kind": "issue",
-        "number": 160863,
-        "title": "sessions --json: inputTokens stays frozen at last-run value on idle sessions, with no freshness marker — downstream pressure monitors false-flag idle sessions for hours",
-        "url": "https://github.com/openclaw/openclaw/issues/160863",
+        "number": 237464,
+        "title": "[Bug]: Claude Code native login has weekly usage in usage.status but none in the Control UI context ring",
+        "url": "https://github.com/openclaw/openclaw/issues/237464",
         "state": "open",
-        "author": "gregb100",
-        "updatedAt": "2026-12-31T10:57:06Z"
-      },
-      {
-        "kind": "issue",
-        "number": 204214,
-        "title": "[Bug]: Gateway loses provider credentials after an auth snapshot publication conflict",
-        "url": "https://github.com/openclaw/openclaw/issues/204214",
-        "state": "open",
-        "author": "nikosml",
-        "updatedAt": "2026-12-31T10:56:55Z"
+        "author": "e-jung",
+        "updatedAt": "2026-12-31T18:46:55Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 237166,
-        "title": "fix(ui): clarify latest run input excludes reported cache",
-        "url": "https://github.com/openclaw/openclaw/pull/237166",
+        "number": 162918,
+        "title": "fix(cli): stop PowerShell option suggestions after --",
+        "url": "https://github.com/openclaw/openclaw/pull/162918",
+        "state": "open",
+        "author": "LinzeShi",
+        "updatedAt": "2026-12-31T18:48:05Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237791,
+        "title": "fix: keep slow MCP tools working after importing them from Claude",
+        "url": "https://github.com/openclaw/openclaw/pull/237791",
+        "state": "open",
+        "author": "Jeneidi",
+        "updatedAt": "2026-12-31T18:48:03Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237813,
+        "title": "fix(chat): keep Retry available after a history search fails",
+        "url": "https://github.com/openclaw/openclaw/pull/237813",
         "state": "open",
         "author": "vincentkoc",
-        "updatedAt": "2026-12-31T10:58:53Z"
+        "updatedAt": "2026-12-31T18:47:58Z"
       },
       {
         "kind": "pr",
-        "number": 237157,
-        "title": "chore(acpx): update the bundled v1 runtime to 0.28.0",
-        "url": "https://github.com/openclaw/openclaw/pull/237157",
+        "number": 235771,
+        "title": "fix(knowledge): keep catch-up running after temporary provider limits",
+        "url": "https://github.com/openclaw/openclaw/pull/235771",
         "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-31T10:58:34Z"
+        "author": "hannesrudolph",
+        "updatedAt": "2026-12-31T18:47:53Z"
       },
       {
         "kind": "pr",
-        "number": 235883,
-        "title": "fix(exec): recheck scripts during one-time approval of redirected commands",
-        "url": "https://github.com/openclaw/openclaw/pull/235883",
+        "number": 237814,
+        "title": "fix(agents): keep chats with many attached photos working",
+        "url": "https://github.com/openclaw/openclaw/pull/237814",
         "state": "open",
-        "author": "joshavant",
-        "updatedAt": "2026-12-31T10:58:34Z"
-      },
-      {
-        "kind": "pr",
-        "number": 226676,
-        "title": "fix: keep dotenv values used by inline config references",
-        "url": "https://github.com/openclaw/openclaw/pull/226676",
-        "state": "open",
-        "author": "he-yufeng",
-        "updatedAt": "2026-12-31T10:58:17Z"
-      },
-      {
-        "kind": "pr",
-        "number": 237103,
-        "title": "fix: say why the delivery of a message to another chat is unclear",
-        "url": "https://github.com/openclaw/openclaw/pull/237103",
-        "state": "closed",
         "author": "obviyus",
-        "updatedAt": "2026-12-31T10:58:07Z"
+        "updatedAt": "2026-12-31T18:47:51Z"
       },
       {
         "kind": "pr",
-        "number": 237165,
-        "title": "fix(models): skip blocked prototype keys in normalizeCatalogRecords",
-        "url": "https://github.com/openclaw/openclaw/pull/237165",
+        "number": 237795,
+        "title": "feat: switch a chat between projects and keep each project's work",
+        "url": "https://github.com/openclaw/openclaw/pull/237795",
         "state": "open",
-        "author": "Leon-SK668",
-        "updatedAt": "2026-12-31T10:57:40Z"
+        "author": "joshan-kana",
+        "updatedAt": "2026-12-31T18:48:06Z"
       }
     ]
   }

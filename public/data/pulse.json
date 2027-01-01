@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2027-01-01T00:39:22.382Z",
+  "generatedAt": "2027-01-01T17:28:28.426Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2740,18 +2740,18 @@
     },
     {
       "capturedOn": "2027-01-01",
-      "capturedAt": "2027-01-01T00:39:22.382Z",
-      "issueOpen": 6391,
-      "issueClosed": 67971,
-      "prOpen": 3847,
-      "prClosed": 157175,
-      "prMerged": 95046,
+      "capturedAt": "2027-01-01T17:28:28.426Z",
+      "issueOpen": 6341,
+      "issueClosed": 68133,
+      "prOpen": 3794,
+      "prClosed": 157646,
+      "prMerged": 95469,
       "workflowRuns": 40000,
-      "stars": 397213,
-      "forks": 83349,
-      "subscribers": 1685,
-      "commits": 151788,
-      "contributors": 4094,
+      "stars": 397246,
+      "forks": 83364,
+      "subscribers": 1683,
+      "commits": 152211,
+      "contributors": 4113,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3943,88 +3943,106 @@
     },
     {
       "capturedOn": "2027-01-01",
-      "stars": 397213,
-      "forks": 83349,
-      "subscribers": 1685,
-      "commits": 151788,
-      "contributors": 4094
+      "stars": 397246,
+      "forks": 83364,
+      "subscribers": 1683,
+      "commits": 152211,
+      "contributors": 4113
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 238064,
-        "title": "[Feature]: Per-request Fast and served-tier receipt for model-only inference",
-        "url": "https://github.com/openclaw/openclaw/issues/238064",
+        "number": 238596,
+        "title": "[Bug]: model tool-call arguments can contain leaked markup fragments that reach tool dispatch verbatim",
+        "url": "https://github.com/openclaw/openclaw/issues/238596",
         "state": "open",
-        "author": "clawSean",
-        "updatedAt": "2027-01-01T00:38:55Z"
+        "author": "miabbott",
+        "updatedAt": "2027-01-01T17:28:17Z"
       },
       {
         "kind": "issue",
-        "number": 238068,
-        "title": "iOS: side chat lookup subscribes to all gateway server events and retains set-aside draft transport after closing",
-        "url": "https://github.com/openclaw/openclaw/issues/238068",
+        "number": 210960,
+        "title": "[Bug]: Active Memory injects the recall helper's reasoning as memory when its reply ends with NONE after a sentence",
+        "url": "https://github.com/openclaw/openclaw/issues/210960",
+        "state": "open",
+        "author": "kitiyeung",
+        "updatedAt": "2027-01-01T17:28:04Z"
+      },
+      {
+        "kind": "issue",
+        "number": 236934,
+        "title": "Android chat puts the return-to-latest arrow out of reach in the header",
+        "url": "https://github.com/openclaw/openclaw/issues/236934",
         "state": "open",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-01T00:38:38Z"
+        "updatedAt": "2027-01-01T17:27:50Z"
+      },
+      {
+        "kind": "issue",
+        "number": 211007,
+        "title": "[Bug]: session.reset daily/idle never rolls a session whose turns arrive through sessions_send",
+        "url": "https://github.com/openclaw/openclaw/issues/211007",
+        "state": "open",
+        "author": "kitiyeung",
+        "updatedAt": "2027-01-01T17:27:45Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 238062,
-        "title": "feat: let a client change the order of waiting messages",
-        "url": "https://github.com/openclaw/openclaw/pull/238062",
+        "number": 162229,
+        "title": "fix(mcp): unreachable remote MCP server no longer blocks Doctor-gated Gateway startup",
+        "url": "https://github.com/openclaw/openclaw/pull/162229",
         "state": "open",
+        "author": "Grynn",
+        "updatedAt": "2027-01-01T17:28:21Z"
+      },
+      {
+        "kind": "pr",
+        "number": 238594,
+        "title": "fix: keep Changes available when opening an unread chat",
+        "url": "https://github.com/openclaw/openclaw/pull/238594",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2027-01-01T17:28:11Z"
+      },
+      {
+        "kind": "pr",
+        "number": 238511,
+        "title": "fix: finish creating an agent after the connection drops",
+        "url": "https://github.com/openclaw/openclaw/pull/238511",
+        "state": "closed",
         "author": "obviyus",
-        "updatedAt": "2027-01-01T00:39:14Z"
+        "updatedAt": "2027-01-01T17:28:11Z"
       },
       {
         "kind": "pr",
-        "number": 235775,
-        "title": "fix(knowledge): keep chat learning on one transcript version",
-        "url": "https://github.com/openclaw/openclaw/pull/235775",
-        "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2027-01-01T00:39:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 231256,
-        "title": "fix: warn when .env holds UTF-16 text from Windows PowerShell",
-        "url": "https://github.com/openclaw/openclaw/pull/231256",
-        "state": "open",
-        "author": "Yigtwxx",
-        "updatedAt": "2027-01-01T00:39:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 237939,
-        "title": "fix: keep Linux node pairing when reinstalling with a custom state directory",
-        "url": "https://github.com/openclaw/openclaw/pull/237939",
+        "number": 233988,
+        "title": "fix: load fewer saved messages when reconnecting to chat",
+        "url": "https://github.com/openclaw/openclaw/pull/233988",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2027-01-01T00:39:08Z"
+        "updatedAt": "2027-01-01T17:28:06Z"
       },
       {
         "kind": "pr",
-        "number": 237806,
-        "title": "fix: keep answers in order after reload in Agents API chats",
-        "url": "https://github.com/openclaw/openclaw/pull/237806",
+        "number": 232861,
+        "title": "fix(cron): run agent-less conditions and scripts as the system agent",
+        "url": "https://github.com/openclaw/openclaw/pull/232861",
+        "state": "open",
+        "author": "sukhdeepjohar",
+        "updatedAt": "2027-01-01T17:28:02Z"
+      },
+      {
+        "kind": "pr",
+        "number": 238592,
+        "title": "fix(gateway): keep chats started by an automation in a chat running",
+        "url": "https://github.com/openclaw/openclaw/pull/238592",
         "state": "open",
         "author": "obviyus",
-        "updatedAt": "2027-01-01T00:39:05Z"
-      },
-      {
-        "kind": "pr",
-        "number": 238059,
-        "title": "fix: report cut-off ACP child answers to their parent",
-        "url": "https://github.com/openclaw/openclaw/pull/238059",
-        "state": "open",
-        "author": "roboclaw-bot",
-        "updatedAt": "2027-01-01T00:39:01Z"
+        "updatedAt": "2027-01-01T17:27:54Z"
       }
     ]
   }

@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2026-12-31T18:48:12.661Z",
+  "generatedAt": "2027-01-01T00:39:22.382Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2737,6 +2737,23 @@
       "contributors": 4087,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2027-01-01",
+      "capturedAt": "2027-01-01T00:39:22.382Z",
+      "issueOpen": 6391,
+      "issueClosed": 67971,
+      "prOpen": 3847,
+      "prClosed": 157175,
+      "prMerged": 95046,
+      "workflowRuns": 40000,
+      "stars": 397213,
+      "forks": 83349,
+      "subscribers": 1685,
+      "commits": 151788,
+      "contributors": 4094,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3923,92 +3940,91 @@
       "subscribers": 1685,
       "commits": 151600,
       "contributors": 4087
+    },
+    {
+      "capturedOn": "2027-01-01",
+      "stars": 397213,
+      "forks": 83349,
+      "subscribers": 1685,
+      "commits": 151788,
+      "contributors": 4094
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 236340,
-        "title": "[Feature]: Workboard: per-board read/write permissions for personal and shared Cards boards",
-        "url": "https://github.com/openclaw/openclaw/issues/236340",
+        "number": 238064,
+        "title": "[Feature]: Per-request Fast and served-tier receipt for model-only inference",
+        "url": "https://github.com/openclaw/openclaw/issues/238064",
         "state": "open",
-        "author": "berot3",
-        "updatedAt": "2026-12-31T18:47:36Z"
+        "author": "clawSean",
+        "updatedAt": "2027-01-01T00:38:55Z"
       },
       {
         "kind": "issue",
-        "number": 237731,
-        "title": "[Bug]: Opening a new session downloads more JavaScript than the Control UI limit allows",
-        "url": "https://github.com/openclaw/openclaw/issues/237731",
+        "number": 238068,
+        "title": "iOS: side chat lookup subscribes to all gateway server events and retains set-aside draft transport after closing",
+        "url": "https://github.com/openclaw/openclaw/issues/238068",
         "state": "open",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2026-12-31T18:47:13Z"
-      },
-      {
-        "kind": "issue",
-        "number": 237464,
-        "title": "[Bug]: Claude Code native login has weekly usage in usage.status but none in the Control UI context ring",
-        "url": "https://github.com/openclaw/openclaw/issues/237464",
-        "state": "open",
-        "author": "e-jung",
-        "updatedAt": "2026-12-31T18:46:55Z"
+        "updatedAt": "2027-01-01T00:38:38Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 162918,
-        "title": "fix(cli): stop PowerShell option suggestions after --",
-        "url": "https://github.com/openclaw/openclaw/pull/162918",
-        "state": "open",
-        "author": "LinzeShi",
-        "updatedAt": "2026-12-31T18:48:05Z"
-      },
-      {
-        "kind": "pr",
-        "number": 237791,
-        "title": "fix: keep slow MCP tools working after importing them from Claude",
-        "url": "https://github.com/openclaw/openclaw/pull/237791",
-        "state": "open",
-        "author": "Jeneidi",
-        "updatedAt": "2026-12-31T18:48:03Z"
-      },
-      {
-        "kind": "pr",
-        "number": 237813,
-        "title": "fix(chat): keep Retry available after a history search fails",
-        "url": "https://github.com/openclaw/openclaw/pull/237813",
-        "state": "open",
-        "author": "vincentkoc",
-        "updatedAt": "2026-12-31T18:47:58Z"
-      },
-      {
-        "kind": "pr",
-        "number": 235771,
-        "title": "fix(knowledge): keep catch-up running after temporary provider limits",
-        "url": "https://github.com/openclaw/openclaw/pull/235771",
-        "state": "open",
-        "author": "hannesrudolph",
-        "updatedAt": "2026-12-31T18:47:53Z"
-      },
-      {
-        "kind": "pr",
-        "number": 237814,
-        "title": "fix(agents): keep chats with many attached photos working",
-        "url": "https://github.com/openclaw/openclaw/pull/237814",
+        "number": 238062,
+        "title": "feat: let a client change the order of waiting messages",
+        "url": "https://github.com/openclaw/openclaw/pull/238062",
         "state": "open",
         "author": "obviyus",
-        "updatedAt": "2026-12-31T18:47:51Z"
+        "updatedAt": "2027-01-01T00:39:14Z"
       },
       {
         "kind": "pr",
-        "number": 237795,
-        "title": "feat: switch a chat between projects and keep each project's work",
-        "url": "https://github.com/openclaw/openclaw/pull/237795",
+        "number": 235775,
+        "title": "fix(knowledge): keep chat learning on one transcript version",
+        "url": "https://github.com/openclaw/openclaw/pull/235775",
         "state": "open",
-        "author": "joshan-kana",
-        "updatedAt": "2026-12-31T18:48:06Z"
+        "author": "hannesrudolph",
+        "updatedAt": "2027-01-01T00:39:11Z"
+      },
+      {
+        "kind": "pr",
+        "number": 231256,
+        "title": "fix: warn when .env holds UTF-16 text from Windows PowerShell",
+        "url": "https://github.com/openclaw/openclaw/pull/231256",
+        "state": "open",
+        "author": "Yigtwxx",
+        "updatedAt": "2027-01-01T00:39:11Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237939,
+        "title": "fix: keep Linux node pairing when reinstalling with a custom state directory",
+        "url": "https://github.com/openclaw/openclaw/pull/237939",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2027-01-01T00:39:08Z"
+      },
+      {
+        "kind": "pr",
+        "number": 237806,
+        "title": "fix: keep answers in order after reload in Agents API chats",
+        "url": "https://github.com/openclaw/openclaw/pull/237806",
+        "state": "open",
+        "author": "obviyus",
+        "updatedAt": "2027-01-01T00:39:05Z"
+      },
+      {
+        "kind": "pr",
+        "number": 238059,
+        "title": "fix: report cut-off ACP child answers to their parent",
+        "url": "https://github.com/openclaw/openclaw/pull/238059",
+        "state": "open",
+        "author": "roboclaw-bot",
+        "updatedAt": "2027-01-01T00:39:01Z"
       }
     ]
   }

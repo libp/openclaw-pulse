@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2027-01-01T17:28:28.426Z",
+  "generatedAt": "2027-01-02T06:22:29.771Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2754,6 +2754,23 @@
       "contributors": 4113,
       "source": "github-actions",
       "approximateDate": false
+    },
+    {
+      "capturedOn": "2027-01-02",
+      "capturedAt": "2027-01-02T06:22:29.771Z",
+      "issueOpen": 6104,
+      "issueClosed": 68523,
+      "prOpen": 3619,
+      "prClosed": 158219,
+      "prMerged": 95995,
+      "workflowRuns": 40000,
+      "stars": 397279,
+      "forks": 83375,
+      "subscribers": 1683,
+      "commits": 152737,
+      "contributors": 4131,
+      "source": "github-actions",
+      "approximateDate": false
     }
   ],
   "metrics": [
@@ -3948,101 +3965,109 @@
       "subscribers": 1683,
       "commits": 152211,
       "contributors": 4113
+    },
+    {
+      "capturedOn": "2027-01-02",
+      "stars": 397279,
+      "forks": 83375,
+      "subscribers": 1683,
+      "commits": 152737,
+      "contributors": 4131
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 238596,
-        "title": "[Bug]: model tool-call arguments can contain leaked markup fragments that reach tool dispatch verbatim",
-        "url": "https://github.com/openclaw/openclaw/issues/238596",
+        "number": 239144,
+        "title": "[Bug]: iOS: a chat link that launches the app opens the last-viewed chat instead",
+        "url": "https://github.com/openclaw/openclaw/issues/239144",
         "state": "open",
-        "author": "miabbott",
-        "updatedAt": "2027-01-01T17:28:17Z"
+        "author": "glocklol",
+        "updatedAt": "2027-01-02T06:22:16Z"
       },
       {
         "kind": "issue",
-        "number": 210960,
-        "title": "[Bug]: Active Memory injects the recall helper's reasoning as memory when its reply ends with NONE after a sentence",
-        "url": "https://github.com/openclaw/openclaw/issues/210960",
-        "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2027-01-01T17:28:04Z"
-      },
-      {
-        "kind": "issue",
-        "number": 236934,
-        "title": "Android chat puts the return-to-latest arrow out of reach in the header",
-        "url": "https://github.com/openclaw/openclaw/issues/236934",
-        "state": "open",
+        "number": 239081,
+        "title": "[Bug]: Expanding or opening large diffs in the Changes panel freezes the page",
+        "url": "https://github.com/openclaw/openclaw/issues/239081",
+        "state": "closed",
         "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-01T17:27:50Z"
+        "updatedAt": "2027-01-02T06:22:12Z"
       },
       {
         "kind": "issue",
-        "number": 211007,
-        "title": "[Bug]: session.reset daily/idle never rolls a session whose turns arrive through sessions_send",
-        "url": "https://github.com/openclaw/openclaw/issues/211007",
+        "number": 204225,
+        "title": "Update failure: package-install-omit-optional (2026.10.3)",
+        "url": "https://github.com/openclaw/openclaw/issues/204225",
         "state": "open",
-        "author": "kitiyeung",
-        "updatedAt": "2027-01-01T17:27:45Z"
+        "author": "no1sette",
+        "updatedAt": "2027-01-02T06:20:59Z"
+      },
+      {
+        "kind": "issue",
+        "number": 239056,
+        "title": "Downloading large original Knowledge evidence attachments is slow",
+        "url": "https://github.com/openclaw/openclaw/issues/239056",
+        "state": "closed",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2027-01-02T06:20:57Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 162229,
-        "title": "fix(mcp): unreachable remote MCP server no longer blocks Doctor-gated Gateway startup",
-        "url": "https://github.com/openclaw/openclaw/pull/162229",
+        "number": 238100,
+        "title": "improve: keep side chats with their main chat instead of in the sidebar",
+        "url": "https://github.com/openclaw/openclaw/pull/238100",
         "state": "open",
-        "author": "Grynn",
-        "updatedAt": "2027-01-01T17:28:21Z"
+        "author": "jalehman",
+        "updatedAt": "2027-01-02T06:22:23Z"
       },
       {
         "kind": "pr",
-        "number": 238594,
-        "title": "fix: keep Changes available when opening an unread chat",
-        "url": "https://github.com/openclaw/openclaw/pull/238594",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-01T17:28:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 238511,
-        "title": "fix: finish creating an agent after the connection drops",
-        "url": "https://github.com/openclaw/openclaw/pull/238511",
-        "state": "closed",
-        "author": "obviyus",
-        "updatedAt": "2027-01-01T17:28:11Z"
-      },
-      {
-        "kind": "pr",
-        "number": 233988,
-        "title": "fix: load fewer saved messages when reconnecting to chat",
-        "url": "https://github.com/openclaw/openclaw/pull/233988",
+        "number": 239082,
+        "title": "fix(ci): run Models loading and plugin request checks on affected PRs",
+        "url": "https://github.com/openclaw/openclaw/pull/239082",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2027-01-01T17:28:06Z"
+        "updatedAt": "2027-01-02T06:22:22Z"
       },
       {
         "kind": "pr",
-        "number": 232861,
-        "title": "fix(cron): run agent-less conditions and scripts as the system agent",
-        "url": "https://github.com/openclaw/openclaw/pull/232861",
+        "number": 239148,
+        "title": "fix(ui): keep Systems steady until the machine list and readings arrive",
+        "url": "https://github.com/openclaw/openclaw/pull/239148",
         "state": "open",
-        "author": "sukhdeepjohar",
-        "updatedAt": "2027-01-01T17:28:02Z"
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2027-01-02T06:22:21Z"
       },
       {
         "kind": "pr",
-        "number": 238592,
-        "title": "fix(gateway): keep chats started by an automation in a chat running",
-        "url": "https://github.com/openclaw/openclaw/pull/238592",
+        "number": 239150,
+        "title": "fix(ui): say saved when a settings change was stored but the connection dropped",
+        "url": "https://github.com/openclaw/openclaw/pull/239150",
         "state": "open",
         "author": "obviyus",
-        "updatedAt": "2027-01-01T17:27:54Z"
+        "updatedAt": "2027-01-02T06:22:16Z"
+      },
+      {
+        "kind": "pr",
+        "number": 239133,
+        "title": "perf(ios): open chat faster and use less memory by deferring the hidden sidebar",
+        "url": "https://github.com/openclaw/openclaw/pull/239133",
+        "state": "open",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2027-01-02T06:22:13Z"
+      },
+      {
+        "kind": "pr",
+        "number": 239084,
+        "title": "Speed up opening and expanding large diffs in the Changes panel",
+        "url": "https://github.com/openclaw/openclaw/pull/239084",
+        "state": "closed",
+        "author": "vyctorbrzezowski",
+        "updatedAt": "2027-01-02T06:22:13Z"
       }
     ]
   }

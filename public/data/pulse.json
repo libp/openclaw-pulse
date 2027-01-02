@@ -1,6 +1,6 @@
 {
   "repository": "openclaw/openclaw",
-  "generatedAt": "2027-01-02T06:22:29.771Z",
+  "generatedAt": "2027-01-02T14:30:30.492Z",
   "snapshots": [
     {
       "capturedOn": "2026-03-10",
@@ -2757,18 +2757,18 @@
     },
     {
       "capturedOn": "2027-01-02",
-      "capturedAt": "2027-01-02T06:22:29.771Z",
-      "issueOpen": 6104,
-      "issueClosed": 68523,
-      "prOpen": 3619,
-      "prClosed": 158219,
-      "prMerged": 95995,
+      "capturedAt": "2027-01-02T14:30:30.492Z",
+      "issueOpen": 6039,
+      "issueClosed": 68664,
+      "prOpen": 3583,
+      "prClosed": 158508,
+      "prMerged": 96264,
       "workflowRuns": 40000,
-      "stars": 397279,
-      "forks": 83375,
+      "stars": 397303,
+      "forks": 83374,
       "subscribers": 1683,
-      "commits": 152737,
-      "contributors": 4131,
+      "commits": 153006,
+      "contributors": 4140,
       "source": "github-actions",
       "approximateDate": false
     }
@@ -3968,106 +3968,88 @@
     },
     {
       "capturedOn": "2027-01-02",
-      "stars": 397279,
-      "forks": 83375,
+      "stars": 397303,
+      "forks": 83374,
       "subscribers": 1683,
-      "commits": 152737,
-      "contributors": 4131
+      "commits": 153006,
+      "contributors": 4140
     }
   ],
   "activity": {
     "issues": [
       {
         "kind": "issue",
-        "number": 239144,
-        "title": "[Bug]: iOS: a chat link that launches the app opens the last-viewed chat instead",
-        "url": "https://github.com/openclaw/openclaw/issues/239144",
+        "number": 239477,
+        "title": "CLI: channels logout reports success or runs a local logout on malformed Gateway channels.logout replies",
+        "url": "https://github.com/openclaw/openclaw/issues/239477",
         "state": "open",
-        "author": "glocklol",
-        "updatedAt": "2027-01-02T06:22:16Z"
+        "author": "wangmiao0668000666",
+        "updatedAt": "2027-01-02T14:29:00Z"
       },
       {
         "kind": "issue",
-        "number": 239081,
-        "title": "[Bug]: Expanding or opening large diffs in the Changes panel freezes the page",
-        "url": "https://github.com/openclaw/openclaw/issues/239081",
+        "number": 239446,
+        "title": "CLI: approvals grants list/revoke render malformed Gateway replies as success",
+        "url": "https://github.com/openclaw/openclaw/issues/239446",
         "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-02T06:22:12Z"
-      },
-      {
-        "kind": "issue",
-        "number": 204225,
-        "title": "Update failure: package-install-omit-optional (2026.10.3)",
-        "url": "https://github.com/openclaw/openclaw/issues/204225",
-        "state": "open",
-        "author": "no1sette",
-        "updatedAt": "2027-01-02T06:20:59Z"
-      },
-      {
-        "kind": "issue",
-        "number": 239056,
-        "title": "Downloading large original Knowledge evidence attachments is slow",
-        "url": "https://github.com/openclaw/openclaw/issues/239056",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-02T06:20:57Z"
+        "author": "wangmiao0668000666",
+        "updatedAt": "2027-01-02T14:27:18Z"
       }
     ],
     "prs": [
       {
         "kind": "pr",
-        "number": 238100,
-        "title": "improve: keep side chats with their main chat instead of in the sidebar",
-        "url": "https://github.com/openclaw/openclaw/pull/238100",
+        "number": 239450,
+        "title": "fix: request token totals for streamed Fireworks replies",
+        "url": "https://github.com/openclaw/openclaw/pull/239450",
         "state": "open",
-        "author": "jalehman",
-        "updatedAt": "2027-01-02T06:22:23Z"
+        "author": "vincentkoc",
+        "updatedAt": "2027-01-02T14:30:24Z"
       },
       {
         "kind": "pr",
-        "number": 239082,
-        "title": "fix(ci): run Models loading and plugin request checks on affected PRs",
-        "url": "https://github.com/openclaw/openclaw/pull/239082",
+        "number": 239473,
+        "title": "fix(cli): reject malformed node.pair.list replies before reporting empty inventory",
+        "url": "https://github.com/openclaw/openclaw/pull/239473",
+        "state": "open",
+        "author": "wangmiao0668000666",
+        "updatedAt": "2027-01-02T14:30:19Z"
+      },
+      {
+        "kind": "pr",
+        "number": 239474,
+        "title": "fix: keep the Linux Gateway responsive during memory pressure checks",
+        "url": "https://github.com/openclaw/openclaw/pull/239474",
+        "state": "open",
+        "author": "yanglqangela",
+        "updatedAt": "2027-01-02T14:30:15Z"
+      },
+      {
+        "kind": "pr",
+        "number": 239451,
+        "title": "refactor(sessions): remove unused writeJsonEvent from hydration stream",
+        "url": "https://github.com/openclaw/openclaw/pull/239451",
+        "state": "closed",
+        "author": "VACInc",
+        "updatedAt": "2027-01-02T14:30:13Z"
+      },
+      {
+        "kind": "pr",
+        "number": 239430,
+        "title": "fix: keep Windows paths intact in Claude bundle commands",
+        "url": "https://github.com/openclaw/openclaw/pull/239430",
         "state": "open",
         "author": "roboclaw-bot",
-        "updatedAt": "2027-01-02T06:22:22Z"
+        "updatedAt": "2027-01-02T14:30:04Z"
       },
       {
         "kind": "pr",
-        "number": 239148,
-        "title": "fix(ui): keep Systems steady until the machine list and readings arrive",
-        "url": "https://github.com/openclaw/openclaw/pull/239148",
+        "number": 239025,
+        "title": "fix: deliver files Claude attaches before a tool call when a preview is on",
+        "url": "https://github.com/openclaw/openclaw/pull/239025",
         "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-02T06:22:21Z"
-      },
-      {
-        "kind": "pr",
-        "number": 239150,
-        "title": "fix(ui): say saved when a settings change was stored but the connection dropped",
-        "url": "https://github.com/openclaw/openclaw/pull/239150",
-        "state": "open",
-        "author": "obviyus",
-        "updatedAt": "2027-01-02T06:22:16Z"
-      },
-      {
-        "kind": "pr",
-        "number": 239133,
-        "title": "perf(ios): open chat faster and use less memory by deferring the hidden sidebar",
-        "url": "https://github.com/openclaw/openclaw/pull/239133",
-        "state": "open",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-02T06:22:13Z"
-      },
-      {
-        "kind": "pr",
-        "number": 239084,
-        "title": "Speed up opening and expanding large diffs in the Changes panel",
-        "url": "https://github.com/openclaw/openclaw/pull/239084",
-        "state": "closed",
-        "author": "vyctorbrzezowski",
-        "updatedAt": "2027-01-02T06:22:13Z"
+        "author": "Tidehyc",
+        "updatedAt": "2027-01-02T14:29:58Z"
       }
     ]
   }
